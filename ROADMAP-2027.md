@@ -1,38 +1,41 @@
 # Institutional Roadmap 2027
 
-This is a planning baseline, not a claim that milestones have been implemented.
+Planning baseline; checkboxes indicate documentation decisions, not deployed capabilities.
 
-## Phase 0 — Documentation baseline
-- [x] Confirm independent, centralized AVC architecture.
-- [x] Confirm supervised authority and approval-gated delegation.
-- [ ] Publish institutional charter and coordinator protocols.
-- [ ] Verify canonical venture repositories and project baselines.
+## Phase 0 — Governance baseline
+- [x] Independent centralized AVC architecture.
+- [x] Bounded autonomy and exception-based human approval selected by Founder (2026-12-09).
+- [x] Authorization policy, approval matrix, delegation policy and technical implementation plan documented.
+- [ ] Verify private repository visibility and publish reviewed documentation.
+- [ ] Confirm canonical venture repositories, owners, branches and supervisor baselines.
 
-## Phase 1 — Read-only portfolio visibility
-- [ ] Define supervisor status schema.
-- [ ] Define authenticated, least-privilege communication.
-- [ ] Collect status, progress, blockers, risks, costs and evidence references.
-- [ ] Produce consolidated portfolio report.
-- [ ] Record freshness, source and timestamp for every status item.
+## Phase 1 — Read-only connectivity
+- [ ] Register supervisor identities and capabilities.
+- [ ] Define versioned status and communication contracts.
+- [ ] Implement authenticated read-only adapters.
+- [ ] Consolidate status, blockers, risks, costs and evidence with freshness metadata.
 
-## Phase 2 — Supervision and recommendations
-- [ ] Detect schedule conflicts and shared dependencies.
-- [ ] Identify reusable methods and cross-venture opportunities.
-- [ ] Produce prioritized recommendations with rationale and uncertainty.
-- [ ] Escalate risks and decisions to the Founder.
+## Phase 2 — Policy and audit foundation
+- [ ] Implement venture-specific grants and policy-as-code.
+- [ ] Implement ALLOW / REQUIRE_APPROVAL / DENY decisions at tool boundary.
+- [ ] Implement approval binding, expiry and revocation.
+- [ ] Implement tamper-evident audit and secret redaction.
+- [ ] Pass negative tests for cross-venture access and privilege escalation.
 
-## Phase 3 — Approved delegation
-- [ ] Define task envelope, scope, owner, deadline and acceptance criteria.
-- [ ] Require supervisor acceptance before work starts.
-- [ ] Require approval for writes, external actions, deployments and spending.
-- [ ] Verify outputs against evidence and acceptance criteria.
-- [ ] Maintain complete audit trail.
+## Phase 3 — Sandbox bounded autonomy
+- [ ] Enable A1/A2 in sandbox with strict ceilings.
+- [ ] Require supervisor acceptance, checkpoints, tests and rollback.
+- [ ] Generate diffs and draft PRs; no auto-merge/deploy.
+- [ ] Complete security and reliability evaluation.
 
-## Phase 4 — Controlled orchestration
-- [ ] Pilot with low-risk, reversible tasks.
-- [ ] Add bounded retries, timeout handling and failure escalation.
-- [ ] Evaluate reliability, cost, quality and approval compliance.
-- [ ] Expand permissions only after documented review.
+## Phase 4 — Controlled repository operations
+- [ ] Enable per-venture branch/PR writes only under separate grants.
+- [ ] Enforce CI, code-owner review and audit evidence.
+- [ ] Keep critical actions approval-gated.
+
+## Phase 5 — Evidence-based expansion
+- [ ] Review quality, cost, reliability, incidents and policy compliance.
+- [ ] Expand one permission class at a time through Founder-approved ADRs.
 
 ## Portfolio commitments
-Use the latest approved PEC baseline as the source of truth. Historical or conflicting hour allocations must be recorded as discrepancies and resolved through an ADR; do not silently overwrite them.
+Use the latest approved PEC baseline as source of truth. Record conflicting historical allocations as discrepancies and resolve through an ADR; do not silently overwrite.

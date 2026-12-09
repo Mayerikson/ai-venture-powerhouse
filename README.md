@@ -1,10 +1,8 @@
 # AI Venture Powerhouse
 
 **Owner:** Mayerikson  
-**Visibility target:** Private  
-**Repository role:** Institutional governance, portfolio coordination, shared engineering standards and knowledge management.
-
-AI Venture Powerhouse is the institutional control plane for a portfolio of independent ventures. It does not replace their repositories, roadmaps, codebases or project-level authority.
+**Visibility:** Private (required repository setting; verify on GitHub)  
+**Role:** Institutional control plane for governance, portfolio coordination, shared engineering standards and knowledge management.
 
 ## Portfolio
 - **Biblr** — independent biblical research and audiovisual production venture.
@@ -12,26 +10,29 @@ AI Venture Powerhouse is the institutional control plane for a portfolio of inde
 - **ICS (Intelligence Commerce Studio)** — commercial intelligence, offer validation, content and distribution.
 
 ## Institutional coordinator
-The **AI Venture Coordinator (AVC)** is a centralized, independent institutional agent. It supervises the three venture supervisors through explicit communication contracts, authorized read access, status reports and auditable delegation.
+The **AI Venture Coordinator (AVC)** is a centralized, independent coordinator supervising the venture supervisors through authenticated contracts, scoped access and auditable delegation. It is not a fourth venture and does not replace project-level ownership.
 
-The AVC is not the owner of the ventures and is not a replacement for PIA. It may analyze, recommend, request status, prepare tasks and delegate only within explicitly approved permissions. Changes to roadmaps, code, deployments, spending and other consequential actions require the relevant approval.
+## Approved operating model
+**Bounded autonomy with exception-based human approval.** The AVC may execute routine, reversible tasks only when the task class, target venture, tools, data scope, limits and acceptance criteria are covered by a current written authorization policy. It must request human approval for critical actions, actions outside the granted scope, policy exceptions or uncertain risk classification. It cannot expand its own permissions.
 
-## Principles
+## Core principles
 1. Venture autonomy; institutional visibility.
 2. Canonical project information remains in each venture repository.
-3. Evidence before status claims.
-4. Least privilege and explicit authorization.
-5. Human approval for consequential actions.
-6. Cost, quality, risk and delivery are measured.
-7. No credentials, passwords, tokens, private keys or executable artifacts in this repository.
+3. Least privilege, deny by default and separation of duties.
+4. Approval by exception, not blanket authority.
+5. Code-enforced guardrails; prompts are not security boundaries.
+6. Evidence before completion claims; immutable audit trail for actions.
+7. Budgets, quality, risk and delivery are measured.
+8. No credentials, passwords, tokens, private keys or executable artifacts in this repository.
 
 ## Status
-This package is a documentation baseline for review and initial publication. It does not deploy or activate agents, create integrations, configure GitHub permissions, or change any venture repository.
+This is a documentation and design baseline. It does not activate agents, create integrations, grant repository permissions or deploy runtime services. Technical rollout remains staged and requires validation.
 
-## Suggested first milestones
-1. Publish and review this institutional documentation.
-2. Confirm canonical repository URLs, default branches and owners for all ventures.
-3. Agree on the supervisor communication contract and reporting cadence.
-4. Implement read-only status adapters and audit logging.
-5. Pilot AVC supervision without write permissions.
-6. Add approved delegation only after tests and explicit authorization.
+## Implementation sequence
+1. Publish and review governance documents; verify repository privacy.
+2. Register each venture supervisor, canonical repository and owner.
+3. Implement read-only authenticated status adapters.
+4. Implement policy engine, task envelope, approval service and audit log.
+5. Pilot bounded autonomy in a sandbox using low-risk reversible tasks.
+6. Enable narrowly scoped writes through PRs; keep merge/deploy protected.
+7. Expand permissions only after evaluation and Founder review.
