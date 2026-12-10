@@ -39,3 +39,10 @@ Planning baseline; checkboxes indicate documentation decisions, not deployed cap
 
 ## Portfolio commitments
 Use the latest approved PEC baseline as source of truth. Record conflicting historical allocations as discrepancies and resolve through an ADR; do not silently overwrite.
+
+## Proposed portfolio capabilities — documentation only
+
+- OpenPost Adoption: see `docs/OPENPOST-ADOPTION-INSTITUTIONAL.md`. Evaluation only; no account connection or publication permission.
+- Portfolio Engineering Intelligence: see `docs/PORTFOLIO-ENGINEERING-INTELLIGENCE.md`. Staged proposal aligned to the AI Engineering Harness; no agent execution or repository-write grant.
+
+Both proposals preserve venture autonomy, canonical sources, the AVC's bounded authority, target-supervisor acceptance, and Founder approval for critical actions. They do not change existing phase completion or venture commitments.
