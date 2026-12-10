@@ -11,3 +11,10 @@
 - Link to each venture's canonical repository and roadmap after verifying the URL and branch.
 - Never copy credentials, private source files or executable distributions here.
 - Record cross-venture dependencies in the institutional dependency register.
+
+## Proposed shared capabilities (not ventures)
+
+- OpenPost: candidate external distribution/scheduling capability; governed by `docs/OPENPOST-ADOPTION-INSTITUTIONAL.md`. Biblr and ICS retain canonical editorial and commercial data.
+- Portfolio Engineering Intelligence: proposed cross-venture engineering operating capability; governed by `docs/PORTFOLIO-ENGINEERING-INTELLIGENCE.md` and the existing AI Engineering Harness. AVC coordinates; PIA remains read-only portfolio intelligence; project supervisors retain local authority.
+
+These entries do not create new ventures or alter canonical repository ownership.

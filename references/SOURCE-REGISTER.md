@@ -9,3 +9,6 @@
 | User-provided newsletters, articles and course materials | Research and methods discovery | Summaries/links only; verify licensing before redistribution |
 
 Maintain provenance, date accessed, author, license and validation status for each additional source.
+
+| OpenPost upstream repository | External distribution/scheduling candidate; feature and license due diligence | Evaluation reference only; no dependency or deployment approved |
+| Greptile, Claude Code, OpenCode and comparable engineering tools | Portfolio Engineering Intelligence buy-versus-build evaluation | Candidates only; no vendor selected or access authorized |

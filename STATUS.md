@@ -23,3 +23,9 @@
 - Data classification and access scopes for each venture.
 
 Do not represent pending items as implemented.
+
+## Additional proposals recorded
+
+- OpenPost Adoption: institutional evaluation policy documented; implementation, deployment and account integrations are NOT IMPLEMENTED.
+- Portfolio Engineering Intelligence: institutional capability proposal documented; runtime, agents, connectors and write grants are NOT IMPLEMENTED.
+- These proposals do not change the current read-only-first implementation status or grant any new permissions.
