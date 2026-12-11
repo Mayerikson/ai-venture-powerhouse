@@ -44,5 +44,6 @@ Use the latest approved PEC baseline as source of truth. Record conflicting hist
 
 - OpenPost Adoption: see `docs/OPENPOST-ADOPTION-INSTITUTIONAL.md`. Evaluation only; no account connection or publication permission.
 - Portfolio Engineering Intelligence: see `docs/PORTFOLIO-ENGINEERING-INTELLIGENCE.md`. Staged proposal aligned to the AI Engineering Harness; no agent execution or repository-write grant.
+- Agent Engineering Reference: see `engineering/AGENT-ENGINEERING-REFERENCE.md`. Candidate patterns and evaluation guidance only; no Hermes/Cron/subagent/plugin/MCP adoption, new runtime, dependency or permission grant.
 
-Both proposals preserve venture autonomy, canonical sources, the AVC's bounded authority, target-supervisor acceptance, and Founder approval for critical actions. They do not change existing phase completion or venture commitments.
+These proposals preserve venture autonomy, canonical sources, the AVC's bounded authority, target-supervisor acceptance and Founder approval for critical actions. They do not change existing phase completion or venture commitments.

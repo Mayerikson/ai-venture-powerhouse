@@ -18,6 +18,7 @@ This page is the navigation entry point for the AI Venture Powerhouse documentat
 
 - [`decisions/`](../decisions/) — Architecture Decision Records.
 - [`engineering/`](../engineering/) — engineering standard, harness, implementation plan and validation/evaluation requirements.
+- [`engineering/AGENT-ENGINEERING-REFERENCE.md`](../engineering/AGENT-ENGINEERING-REFERENCE.md) — candidate agent-engineering patterns, source limitations, evaluation gates and explicit non-adoption decisions.
 - [`runtime/`](../runtime/) — local runtime source, tests and CMD scripts.
 
 ## Portfolio and knowledge
@@ -31,7 +32,7 @@ This page is the navigation entry point for the AI Venture Powerhouse documentat
 
 - [`STATUS.md`](STATUS.md) — current verified institutional status.
 - [`OPENPOST-ADOPTION-INSTITUTIONAL.md`](OPENPOST-ADOPTION-INSTITUTIONAL.md) — OpenPost evaluation proposal.
-- [`PORTFOLIO-ENGINEERING-INTELLIGENCE.md`](PORTFOLIO-ENGINEERING-INTELLIGENCE.md) — portfolio engineering intelligence proposal.
+- [`PORTFOLIO-ENGINEERING-INTELLIGENCE.md`](PORTFOLIO-ENGINEERING-INTELLIGENCE.md) — institutional engineering capability proposal.
 
 ## Maintenance
 
