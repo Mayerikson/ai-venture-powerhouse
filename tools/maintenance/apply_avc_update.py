@@ -1,8 +1,8 @@
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parent
+ROOT = Path(__file__).resolve().parents[2]
 APPENDS = {
-    "ROADMAP-2027.md": """
+    "portfolio/ROADMAP-2027.md": """
 ## Proposed portfolio capabilities — documentation only
 
 - OpenPost Adoption: see `docs/OPENPOST-ADOPTION-INSTITUTIONAL.md`. Evaluation only; no account connection or publication permission.
@@ -10,7 +10,7 @@ APPENDS = {
 
 Both proposals preserve venture autonomy, canonical sources, the AVC's bounded authority, target-supervisor acceptance, and Founder approval for critical actions. They do not change existing phase completion or venture commitments.
 """,
-    "STATUS.md": """
+    "docs/STATUS.md": """
 ## Additional proposals recorded
 
 - OpenPost Adoption: institutional evaluation policy documented; implementation, deployment and account integrations are NOT IMPLEMENTED.
@@ -36,8 +36,8 @@ for rel, addition in APPENDS.items():
     if not path.exists():
         raise SystemExit(f"Arquivo obrigatório ausente: {rel}. Nenhuma alteração aplicada.")
     text = path.read_text(encoding="utf-8")
-    marker = "## Proposed portfolio capabilities — documentation only" if rel == "ROADMAP-2027.md" else (
-        "## Additional proposals recorded" if rel == "STATUS.md" else (
+    marker = "## Proposed portfolio capabilities — documentation only" if rel == "portfolio/ROADMAP-2027.md" else (
+        "## Additional proposals recorded" if rel == "docs/STATUS.md" else (
             "## Proposed shared capabilities (not ventures)" if rel.startswith("portfolio/") else
             "| OpenPost upstream repository |"
         )

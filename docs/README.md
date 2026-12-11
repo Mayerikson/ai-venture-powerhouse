@@ -1,0 +1,38 @@
+# Documentation index
+
+This page is the navigation entry point for the AI Venture Powerhouse documentation. The root `README.md` explains the institution and portfolio; this index maps the detailed documents.
+
+## Institutional governance
+
+- [`governance/CHARTER.md`](../governance/CHARTER.md) — purpose, authority, non-goals and change control.
+- [`governance/GOVERNANCE-POLICY.md`](../governance/GOVERNANCE-POLICY.md) — institutional governance policy.
+- [`governance/AUTHORIZATION-POLICY.md`](../governance/AUTHORIZATION-POLICY.md) — authorization boundaries and policy decisions.
+- [`governance/HUMAN-APPROVALS.md`](../governance/HUMAN-APPROVALS.md) — human approval requirements.
+
+## Coordinator and supervisors
+
+- [`coordinator/`](../coordinator/) — coordinator charter, topology, delegation, communication, conflict resolution, reporting and supervision.
+- [`agent-registry/`](../agent-registry/) — supervisor contracts for Biblr, PIA and ICS.
+
+## Architecture and engineering
+
+- [`decisions/`](../decisions/) — Architecture Decision Records.
+- [`engineering/`](../engineering/) — engineering standard, harness, implementation plan and validation/evaluation requirements.
+- [`runtime/`](../runtime/) — local runtime source, tests and CMD scripts.
+
+## Portfolio and knowledge
+
+- [`portfolio/PORTFOLIO-REGISTER.md`](../portfolio/PORTFOLIO-REGISTER.md) — canonical venture register.
+- [`portfolio/ROADMAP-2027.md`](../portfolio/ROADMAP-2027.md) — institutional implementation roadmap.
+- [`knowledge/KNOWLEDGE-GOVERNANCE.md`](../knowledge/KNOWLEDGE-GOVERNANCE.md) — knowledge lifecycle and governance.
+- [`references/SOURCE-REGISTER.md`](../references/SOURCE-REGISTER.md) — external source register.
+
+## Status and proposals
+
+- [`STATUS.md`](STATUS.md) — current verified institutional status.
+- [`OPENPOST-ADOPTION-INSTITUTIONAL.md`](OPENPOST-ADOPTION-INSTITUTIONAL.md) — OpenPost evaluation proposal.
+- [`PORTFOLIO-ENGINEERING-INTELLIGENCE.md`](PORTFOLIO-ENGINEERING-INTELLIGENCE.md) — portfolio engineering intelligence proposal.
+
+## Maintenance
+
+- [`tools/README.md`](../tools/README.md) — safe use of repository maintenance scripts.
