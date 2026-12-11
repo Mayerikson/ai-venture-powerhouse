@@ -1,38 +1,63 @@
 # AI Venture Powerhouse
 
 **Owner:** Mayerikson  
-**Visibility:** Private (required repository setting; verify on GitHub)  
 **Role:** Institutional control plane for governance, portfolio coordination, shared engineering standards and knowledge management.
 
+## Purpose
+
+Coordinate independent ventures while preserving their ownership, canonical repositories, local execution authority and explicit security boundaries.
+
 ## Portfolio
+
 - **Biblr** — independent biblical research and audiovisual production venture.
 - **PIA (Portfolio Intelligence Agent)** — portfolio intelligence, evidence governance and Portfolio Execution Control.
 - **ICS (Intelligence Commerce Studio)** — commercial intelligence, offer validation, content and distribution.
 
 ## Institutional coordinator
-The **AI Venture Coordinator (AVC)** is a centralized, independent coordinator supervising the venture supervisors through authenticated contracts, scoped access and auditable delegation. It is not a fourth venture and does not replace project-level ownership.
+
+The **AI Venture Coordinator (AVC)** is a centralized, independent coordinator supervising venture supervisors through authenticated contracts, scoped access and auditable delegation. It is not a fourth venture and does not replace project-level ownership.
 
 ## Approved operating model
+
 **Bounded autonomy with exception-based human approval.** The AVC may execute routine, reversible tasks only when the task class, target venture, tools, data scope, limits and acceptance criteria are covered by a current written authorization policy. It must request human approval for critical actions, actions outside the granted scope, policy exceptions or uncertain risk classification. It cannot expand its own permissions.
 
 ## Core principles
+
 1. Venture autonomy; institutional visibility.
 2. Canonical project information remains in each venture repository.
 3. Least privilege, deny by default and separation of duties.
 4. Approval by exception, not blanket authority.
 5. Code-enforced guardrails; prompts are not security boundaries.
-6. Evidence before completion claims; immutable audit trail for actions.
+6. Evidence before completion claims; tamper-evident audit trail for actions.
 7. Budgets, quality, risk and delivery are measured.
-8. No credentials, passwords, tokens, private keys or executable artifacts in this repository.
+8. No credentials, passwords, tokens, private keys, generated binaries or build artifacts in this repository.
 
-## Status
-This is a documentation and design baseline. It does not activate agents, create integrations, grant repository permissions or deploy runtime services. Technical rollout remains staged and requires validation.
+## Current implementation status
 
-## Implementation sequence
-1. Publish and review governance documents; verify repository privacy.
-2. Register each venture supervisor, canonical repository and owner.
-3. Implement read-only authenticated status adapters.
-4. Implement policy engine, task envelope, approval service and audit log.
-5. Pilot bounded autonomy in a sandbox using low-risk reversible tasks.
-6. Enable narrowly scoped writes through PRs; keep merge/deploy protected.
-7. Expand permissions only after evaluation and Founder review.
+This repository contains the institutional documentation baseline and the first local runtime foundation. Integrations and autonomous external execution must not be considered active unless explicitly implemented, tested and recorded in `docs/STATUS.md`.
+
+## Navigation
+
+| Area | Location | Purpose |
+|---|---|---|
+| Institutional charter and governance | `governance/` | Authority, authorization, approvals and governance rules |
+| Coordinator | `coordinator/` | Topology, delegation, communication and supervision contracts |
+| Agent registry | `agent-registry/` | Biblr, PIA and ICS supervisor definitions |
+| Architecture decisions | `decisions/` | Versioned ADRs and institutional decisions |
+| Portfolio | `portfolio/` | Portfolio register and institutional roadmap |
+| Engineering | `engineering/` | Engineering standards, harness, implementation plan and evaluations |
+| Runtime | `runtime/` | Local AVC application, policy engine, storage and tests |
+| Documentation | `docs/` | Status, adoption studies and cross-portfolio proposals |
+| Knowledge | `knowledge/` | Knowledge governance |
+| References | `references/` | External source register |
+| Maintenance tools | `tools/` | Explicitly invoked repository maintenance utilities |
+
+Start with [`docs/README.md`](docs/README.md) for the full documentation map and [`docs/STATUS.md`](docs/STATUS.md) for the verified implementation status.
+
+## Change control
+
+Institutional policies are versioned through pull requests and Architecture Decision Records (ADRs). Venture-specific decisions remain in the relevant venture repository unless they materially affect the whole portfolio.
+
+## Security
+
+Do not commit credentials, access tokens, passwords, private keys, production data or local runtime databases. Keep repository visibility and GitHub permissions under owner control.
