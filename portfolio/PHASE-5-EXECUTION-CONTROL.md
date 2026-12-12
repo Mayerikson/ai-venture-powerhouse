@@ -1,5 +1,37 @@
 # Fase 5 — Quadro central de execução e controle
 
+## Fase 7 · Índice de continuidade · 12/12/2026
+
+**Decisão vigente do proprietário** — manter quatro repositórios independentes. ICS e Biblr são as ventures comerciais. PIA e AVP fornecem inteligência e governança. O AVP centraliza a continuidade. A integração será gradual, sem acoplamento antecipado. Este índice complementa os planos locais. Os links externos fixam os commits documentais em revisão.
+
+**Próxima ação única · P0** — conferir o HEAD da [PR ICS #27](https://github.com/Mayerikson/intelligence-commerce-studio/pull/27) e o resultado Windows 10 de 41 testes no candidato atual. Registrar o aceite ou a pendência antes de decidir a integração na #25. A #29 já foi integrada na #27.
+
+| Prioridade e checkpoint | Estado da próxima entrega | Entregue | Dependência e critério de aprovação |
+|---|---|---|---|
+| P0 · [ICS](https://github.com/Mayerikson/intelligence-commerce-studio/blob/7247f267c4d4d87133ed93ce61a9013f00d0ea6f/docs/HANDOFF-2026-12-12.md) · [PR #30](https://github.com/Mayerikson/intelligence-commerce-studio/pull/30) | IN PROGRESS | Correção #29 homologada em quatro ambientes e incorporada somente à #27. Roadmap #26 na main. | Revalidar a cadeia #27 → #25 e reconciliar a #28, que testa SHA antigo. Exigir evidência do candidato, isolamento de três titulares, pausa, recuperação e ausência de duplicação. |
+| P1 · [Biblr](https://github.com/Mayerikson/Biblr/blob/6d7750e2bab0f49117ff452a61a01ba4e559ce19/docs/HANDOFF-2026-12-12.md) · [PR #86](https://github.com/Mayerikson/Biblr/pull/86) | BLOCKED | Pipeline disponível e revisão editorial proposta para DSS001. Evidências nas PRs #82–#84. | Aprovação humana, direitos e consentimento de voz, imagens e orçamento. Validar as cenas 1–4 e depois o episódio completo nos gates C0–C7. |
+| P1 · [PIA](https://github.com/Mayerikson/Portfolio-Intelligence-Agent/blob/9793a0db3e2afcd65400cdfe4d117ae35c792f7a/docs/HANDOFF-2026-12-12.md) · [PR #40](https://github.com/Mayerikson/Portfolio-Intelligence-Agent/pull/40) | BLOCKED | S0–S2 implementados na main. CI aprovada e 71 testes registrados. | Homologar PostgreSQL 17 real e decidir ADR-010. Validar isolamento e auditoria antes do aceite. S3 permanece sem autorização. |
+| P1 · [AVP](#checkpoint-avp) | BLOCKED | Quadro institucional e AVC Runtime Foundation 001 na main. | Evidência de instalação, testes e verificação da trilha local. Manter as três ventures registradas como NOT_CONNECTED. |
+
+### Checkpoint AVP
+
+[Main de referência b422b23](https://github.com/Mayerikson/ai-venture-powerhouse/commit/b422b2354f3e84dfffc51396fbb77bd84165ab9d) · [Handoff do runtime](../runtime/HANDOFF.md) · [Registro de conexões](../runtime/src/avc/registry.py).
+
+**DONE** — fundação local FastAPI, chave obrigatória nas rotas protegidas, política ALLOW / REQUIRE_APPROVAL / DENY, aprovação vinculada ao digest e auditoria SQLite encadeada por hash. O registro de uma aprovação não executa ações. Em sessão autorizada, conferir instalação, testes, /health e /v1/audit/verify no loopback. Preservar os limites de autoridade. Nenhum adaptador externo, alteração de conta ou execução autônoma foi autorizado.
+
+### Decisões comerciais e limites da retomada
+
+- **P0 · Affiliate Pilot 001 · NOT STARTED** na operação real. A decisão posterior prioriza Amazon e Mercado Livre. Validar P02 e P01 por titular, oferta, direitos, comissão e atribuição. Preservar P01–P10 e X1–X3. Shopee e TikTok Shop aguardam elegibilidade sem impedir o primeiro experimento.
+- A, B e C passam a representar Econômico, Custo-benefício e Premium. São hipóteses de oferta, sem inferir renda da audiência. Preservar o histórico das nove oportunidades sem declarar finalistas aprovados. Primeira publicação manual com aprovação, publicidade identificada e R$ 0 incremental. Distinguir interesse, compra atribuída e comissão recebida.
+- **P2 · NOT STARTED** — expansão entre projetos e automação comercial. AI Commerce Studio e eventual reutilização modular do Biblr ficam para avaliação futura. Riscos de direitos e atribuição impedem reutilização automática.
+- Revalidar bases, checks e evidências antes de cada decisão. Cada merge depende de autorização individual. O encerramento documental não libera execução técnica ou comercial.
+
+---
+
+## Histórico preservado da Fase 5
+
+As prioridades e próximas ações abaixo registram o corte anterior. Para retomar, usar o índice da Fase 7 acima.
+
 **Corte de 12/12/2026 UTC · Responsável pelas decisões: proprietário do portfólio.** Este quadro acompanha o [veredito da Fase 5](https://github.com/Mayerikson/Portfolio-Intelligence-Agent/blob/8db55a96e785889244c5c8f9750e4b528c4b04a2/docs/audits/2026-12-12-FASE-5-PORTFOLIO-VERDICT.md) e o [contrato de execução do PIA](https://github.com/Mayerikson/Portfolio-Intelligence-Agent/blob/8db55a96e785889244c5c8f9750e4b528c4b04a2/docs/portfolio/PORTFOLIO-EXECUTION-CONTROL.md). O [registro institucional](PORTFOLIO-REGISTER.md), o [roadmap AVP](ROADMAP-2027.md) e os planos de cada projeto permanecem canônicos. A fase de expansão de permissões do roadmap AVP tem escopo próprio. Este quadro não concede permissões.
 
 > **Próxima ação única — ICS-04.** Confirmar a lista original P01–P10 do Pacote 003 na ficha de decisão abaixo. Ranking e piloto bloqueados.
