@@ -23,6 +23,8 @@ This page is the navigation entry point for the AI Venture Powerhouse documentat
 
 ## Portfolio and knowledge
 
+- [Phase 5 execution control](../portfolio/PHASE-5-EXECUTION-CONTROL.md) — priorities, evidence, owner decisions and handoff.
+
 - [`portfolio/PORTFOLIO-REGISTER.md`](../portfolio/PORTFOLIO-REGISTER.md) — canonical venture register.
 - [`portfolio/ROADMAP-2027.md`](../portfolio/ROADMAP-2027.md) — institutional implementation roadmap.
 - [`knowledge/KNOWLEDGE-GOVERNANCE.md`](../knowledge/KNOWLEDGE-GOVERNANCE.md) — knowledge lifecycle and governance.
