@@ -14,7 +14,7 @@
 - **Objective:** Deliver an evidence-backed, human-approved ICS commercial workflow from the owner's already selected products through product intelligence, content preparation, approval, distribution draft/manual fallback and affiliate outcome reconciliation.
 - **Approved calendar window:** 2026-12-16 through 2026-12-30; operational readiness target 2027-01-02.
 - **Repository:** https://github.com/Mayerikson/intelligence-commerce-studio
-- **Next action:** Reconcile the unexpected merged states of PR #49/#44 against Issue #51, then continue Workstream A/Product Intelligence with the already-selected products and preserve the WhatsApp experiment; do not reselect products or start a separate infrastructure delivery.
+- **Next action:** Run the recovered original six-tab workbook through the existing campaign intake preview in the actual ICS runtime, confirm six source links plus 17 schedule rows are preserved with zero catalog promotions, and surface the conflicting simple schedule without silently choosing one.
 
 ## Evidence and linked PRs
 
@@ -31,6 +31,7 @@
 | Manus audit | Original report recovered in Library; P2 authorization documentation PASS; P2 partial re-import PASS; P2 Windows ACL PARTIAL; P3 smoke evidence PARTIAL. | Not linked |
 | Windows 10 native evidence | 175/175 tests, MVP/Research integration and smoke PASS; ACL verifier TRUE. Tested SHA 0297fe90... is DIVERGED from main snapshot 0dfe646... (3 commits ahead, 39 behind, 54 changed paths); cannot attribute to integrated tree. Windows 11 NOT_RUN. | [link](https://github.com/Mayerikson/intelligence-commerce-studio/blob/feat/opportunity-radar-001-local-mvp/docs/validation/evidence/ics-affiliate-001/windows-10-2026-12-15.md) |
 | Owner-reported WhatsApp experiment | RUNNING_15_DAY_MANUAL_EXPERIMENT; preserve; exact dates/results not independently verified. | Not linked |
+| Original ICS campaign workbook — source intake verified | FOUND_IN_LIBRARY; ICS_Campanha_Afiliados_15-31_Dez_2026.xlsx; SHA-256 d7eaf58ca04f943a868ca55a5b795620e0b310d30bd9af9ec48658cc93a7ac31; 18,547 bytes; six tabs; six affiliate source links (4 Mercado Livre, 2 Amazon); 17 schedule rows; 1 Amazon Beauty ranking reference (not a product). All six product names, prices, commission percentages and sellers blank; category is provisional 'Beleza (confirmar)'. No product identities resolved and no catalog promotion authorized. A second 'Plano Simples' workbook has a different 3-post/week schedule and same six short links; preserve both schedules as conflicting source artifacts pending owner decision. | Not linked |
 
 ## Acceptance gates
 
@@ -42,7 +43,7 @@
 | Manus P2 Windows ACL | PARTIAL — implementation/hosted CI and Windows 10 verifier PASS; tested SHA is divergent from main; Windows 11 NOT_RUN; raw SDDL evidence incomplete. |
 | Manus P3 HTTP smoke evidence | PARTIAL — expanded CI evidence records SHA/environment/endpoints/status/exit code and no DB without token; exact command/manifest chain incomplete. |
 | Native Windows 10/11 on integrated current head | NOT_VERIFIED — Windows 10 evidence belongs to a divergent snapshot; Windows 11 NOT_RUN. |
-| Product Intelligence — selected products imported with provenance | BLOCKED_RUNTIME_ACCESS — intake implementation exists; original workbook and owner-selected products not yet imported into actual runtime; preserve UNKNOWN fields. |
+| Product Intelligence — selected products imported with provenance | PARTIAL — original workbook recovered and structurally inspected; six source links/17 schedule rows are known, but product identities are blank and the workbook has not yet been imported into the actual runtime. Expected import is source-only/candidate-blocked with zero catalog promotions. |
 | Sourced, versioned content package with claims and asset provenance | NOT_STARTED |
 | Human approval bound to content hash/version and destination | NOT_STARTED |
 | OpenPost draft flow or documented manual fallback | NOT_STARTED |
