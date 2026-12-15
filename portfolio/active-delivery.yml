@@ -147,6 +147,11 @@
           "item": "Original ICS campaign workbook — source intake verified",
           "url": null,
           "state": "FOUND_IN_LIBRARY; ICS_Campanha_Afiliados_15-31_Dez_2026.xlsx; SHA-256 d7eaf58ca04f943a868ca55a5b795620e0b310d30bd9af9ec48658cc93a7ac31; 18,547 bytes; six tabs; six affiliate source links (4 Mercado Livre, 2 Amazon); 17 schedule rows; 1 Amazon Beauty ranking reference (not a product). All six product names, prices, commission percentages and sellers blank; category is provisional 'Beleza (confirmar)'. No product identities resolved and no catalog promotion authorized. A second 'Plano Simples' workbook has a different 3-post/week schedule and same six short links; preserve both schedules as conflicting source artifacts pending owner decision."
+        },
+        {
+          "item": "Original workbook parser validation + PR #56 CI",
+          "url": "https://github.com/Mayerikson/intelligence-commerce-studio/pull/56",
+          "state": "PASS — exact original XLSX bytes parsed: 6 tabs, 6 source links, 17 schedule rows, 1 ranking reference, 8 scripts, 3 partner messages; six product names/prices/commissions UNKNOWN; zero catalog promotions. PR #56 hosted CI: Ubuntu + Windows Python 3.12 jobs both PASS. Persistent local runtime import remains NOT RUN because it requires operator session/upload/confirmation."
         }
       ],
       "pending_verification": [
@@ -191,7 +196,7 @@
         }
       ],
       "next_action": {
-        "description": "Run the recovered original six-tab workbook through the existing campaign intake preview in the actual ICS runtime, confirm six source links plus 17 schedule rows are preserved with zero catalog promotions, and surface the conflicting simple schedule without silently choosing one.",
+        "description": "Operator imports the original workbook through Products → Importar workbook original da campanha ICS, reviews the preview and confirms source-only persistence. Then verify each of the six listing identities with direct marketplace listing evidence before candidate creation. Preserve both conflicting schedules until owner selects the canonical plan.",
         "owner": "Implementation agent under Founder authorization",
         "status": "READY"
       },
@@ -222,7 +227,7 @@
         },
         {
           "gate": "Product Intelligence — selected products imported with provenance",
-          "status": "PARTIAL — original workbook recovered and structurally inspected; six source links/17 schedule rows are known, but product identities are blank and the workbook has not yet been imported into the actual runtime. Expected import is source-only/candidate-blocked with zero catalog promotions."
+          "status": "PARTIAL — actual original workbook parsed successfully and hosted Windows/Linux CI passed; source intake path is merged. Six records remain unresolved and blocked; persistent runtime database import still requires operator upload/confirmation."
         },
         {
           "gate": "Sourced, versioned content package with claims and asset provenance",
