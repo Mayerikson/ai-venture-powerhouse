@@ -226,11 +226,11 @@
   ],
   "supporting_governance_change": {
     "authorized": true,
-    "scope": "Record the Founder-approved ICS-AFFILIATE-001 reprioritization in the canonical portfolio state, issue and generated board.",
+    "scope": "The previously approved portfolio governance-board implementation remains bounded supporting control-plane work only.",
     "does_not_change_active_delivery": true,
     "does_not_release_wip_slot": true,
     "does_not_authorize_merges": true,
-    "does_not_authorize_new_project_delivery": false
+    "does_not_authorize_new_project_delivery": true
   },
   "transitions": {
     "allowed_statuses": [
@@ -249,5 +249,14 @@
       "external_activation"
     ],
     "rule": "WAITING_EXTERNAL and BLOCKED retain WIP. Exactly one principal delivery remains active until owner-accepted completion or explicit owner reprioritization."
+  },
+  "reprioritization": {
+    "date": "2026-12-15",
+    "owner_approved": true,
+    "previous_delivery": "ICS-OR-001-HOMOLOGATION",
+    "new_delivery": "ICS-AFFILIATE-001",
+    "reason": "The three-day emergency commercial preparation is already launched as a bounded manual experiment; the owner approved a 15-day software delivery to prepare the complete commercial workflow for 2027-01-02.",
+    "tradeoff": "Opportunity Radar remediation/homologation remains a required dependency within the ICS delivery, but is no longer the standalone principal delivery. PR #44 remains independent; neither #44 nor #49 is authorized to merge.",
+    "canonical_issue": "https://github.com/Mayerikson/intelligence-commerce-studio/issues/51"
   }
 }
