@@ -77,7 +77,7 @@
 
 ## Governance maintenance
 
-The approved governance-board implementation is supporting control-plane work only. It does not replace the active ICS delivery, release WIP, change priority or authorize merges.
+The portfolio governance board is the control plane for the active delivery. It does not authorize merges, spending, external activation or actions outside the recorded scope.
 
 ## Update protocol
 
