@@ -24,7 +24,6 @@ This page is the navigation entry point for the AI Venture Powerhouse documentat
 ## Portfolio and knowledge
 
 - [Phase 5 execution control](../portfolio/PHASE-5-EXECUTION-CONTROL.md) — priorities, evidence, owner decisions and handoff.
-
 - [`portfolio/PORTFOLIO-REGISTER.md`](../portfolio/PORTFOLIO-REGISTER.md) — canonical venture register.
 - [`portfolio/ROADMAP-2027.md`](../portfolio/ROADMAP-2027.md) — institutional implementation roadmap.
 - [`knowledge/KNOWLEDGE-GOVERNANCE.md`](../knowledge/KNOWLEDGE-GOVERNANCE.md) — knowledge lifecycle and governance.
@@ -35,6 +34,7 @@ This page is the navigation entry point for the AI Venture Powerhouse documentat
 - [Portfolio Innovation Review 2027](PORTFOLIO-INNOVATION-REVIEW-2027.md) — first Perplexity batch, repository-fit review and owner decisions.
 - [Portfolio Innovation Review 2027 — Second Batch and Operating Cadence](PORTFOLIO-INNOVATION-REVIEW-2027-SECOND-BATCH.md) — second Perplexity batch, tool dispositions, sales-based campaign metrics and continuous-flow/weekly-review proposal.
 - [Portfolio Innovation Review 2027 — Third Batch](PORTFOLIO-INNOVATION-REVIEW-2027-THIRD-BATCH.md) — new opportunities across ICS, Biblr, PIA and AVP; repository-fit constraints; Agentic Solo Business and GEO concepts; proposed priorities and non-authorization gates.
+- [Evidence-First Delivery Model](PORTFOLIO-EVIDENCE-FIRST-DELIVERY-MODEL.md) — proposal for reducing speculative architecture/tool adoption and increasing evidence-backed homologation, demonstrations, commercial validation and completed deliveries without interrupting authorized work.
 
 - [`STATUS.md`](STATUS.md) — current verified institutional status.
 - [`OPENPOST-ADOPTION-INSTITUTIONAL.md`](OPENPOST-ADOPTION-INSTITUTIONAL.md) — OpenPost evaluation proposal.
