@@ -12,7 +12,7 @@
 
 - **Status:** ACTIVE
 - **Objective:** Deliver an evidence-backed, human-approved ICS commercial workflow from the owner's already selected products through product intelligence, content preparation, approval, distribution draft/manual fallback and affiliate outcome reconciliation.
-- **Effort target:** 15 hours / 15 days; not a calendar deadline.
+- **Approved calendar window:** 2026-12-16 through 2026-12-30; operational readiness target 2027-01-02.
 - **Repository:** https://github.com/Mayerikson/intelligence-commerce-studio
 - **Next action:** Start Day 1 by reconciling PR #49 and PR #44 against current main, verifying the four authorized corrections and preserving PR #44; then map existing ICS services and the owner's already selected product data before implementation.
 
