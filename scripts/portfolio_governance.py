@@ -62,7 +62,7 @@ def render_board(state):
         "### " + d["id"] + " — " + d["project"], "",
         "- **Status:** " + d["status"],
         "- **Objective:** " + d["objective"],
-        "- **Effort target:** " + str(deadline["target_hours"]) + " hours / " + str(deadline["target_days"]) + " days; not a calendar deadline.",
+        ("- **Approved calendar window:** " + deadline["calendar_start_date"] + " through " + deadline["calendar_due_date"] + "; operational readiness target " + deadline["operational_readiness_date"] + ".") if deadline.get("type") == "calendar_window" else "- **Effort target:** " + str(deadline["target_hours"]) + " hours / " + str(deadline["target_days"]) + " days; not a calendar deadline.",
         "- **Repository:** https://github.com/" + d["repository"],
         "- **Next action:** " + d["next_action"]["description"], "",
         "## Evidence and linked PRs", "",
