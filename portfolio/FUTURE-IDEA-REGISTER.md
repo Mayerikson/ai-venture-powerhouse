@@ -1,0 +1,31 @@
+# Future Idea Register — Parking Lot Only
+
+**Purpose:** preserve potentially useful ideas without converting them into active work.  
+**Rule:** this is not a backlog, sprint plan or authorization to implement. Portfolio execution is governed by [FOCUS-LOCK-AND-DELIVERY-CONTROL.md](FOCUS-LOCK-AND-DELIVERY-CONTROL.md).
+
+## Intake rule
+
+Capture only a concise note:
+- **Idea / venture**
+- **Problem or opportunity**
+- **Source / evidence** (or mark as assumption)
+- **Expected value**
+- **Why it is not required for the active delivery**
+
+Default state: `CAPTURED`.
+
+Do not create estimates, due dates, issues, branches, PRs, implementation plans or dependencies from a captured idea. Do not automatically re-rank the register. Promote at most one idea after the active delivery is accepted and only through an explicit owner decision.
+
+## Existing research records
+
+The following documents already preserve previous research. They remain reference material, not implementation queues:
+
+- [Portfolio Innovation Review — first batch](../docs/PORTFOLIO-INNOVATION-REVIEW-2027.md)
+- [Portfolio Innovation Review — second batch](../docs/PORTFOLIO-INNOVATION-REVIEW-2027-SECOND-BATCH.md)
+- [Portfolio Innovation Review — third batch](../docs/PORTFOLIO-INNOVATION-REVIEW-2027-THIRD-BATCH.md)
+
+## New captured ideas
+
+| Date | Idea / venture | Problem or opportunity | Source / evidence | Expected value | Why not active now | State |
+|---|---|---|---|---|---|---|
+| — | No new ideas recorded in this register yet. | — | — | — | The existing research records above remain preserved. | — |
