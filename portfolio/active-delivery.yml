@@ -35,148 +35,218 @@
   },
   "active_deliveries": [
     {
-      "id": "ICS-OR-001-HOMOLOGATION",
+      "id": "ICS-AFFILIATE-001",
       "project": "ICS",
       "repository": "Mayerikson/intelligence-commerce-studio",
       "priority": "P0",
       "status": "ACTIVE",
-      "status_reason": "PR #49 (Opportunity Radar) and PR #44 (Gate Hardening) are closed as merged; PR #56 (Campaign Source Intake) is also merged. The four Manus findings now have a documented disposition: P2 authorization documentation PASS; P2 partial re-import PASS; P2 Windows ACL PARTIAL (implementation/hosted CI and Windows 10 verifier pass, Windows 11 NOT_RUN and raw ACL evidence/SHA provenance incomplete); P3 smoke PARTIAL (expanded CI evidence exists, but the report still lacks the full reproducible command/hash-manifest chain). Windows 10 native test report passes on local snapshot 0297fe90..., but a GitHub compare against the pre-Campaign-Intake main snapshot returned DIVERGED (3 commits ahead, 39 behind, 54 changed paths), so the Windows 10 run cannot be attributed to the integrated tree. Original workbook import and authenticated owner-facing end-to-end demonstration remain NOT_RUN. Keep the delivery ACTIVE pending evidence reconciliation and explicit Founder acceptance.",
-      "objective": "Reconcile the merged Opportunity Radar, Gate Hardening and Campaign Source Intake work against their approved acceptance criteria, preserve the zero-cost/offline boundary, and obtain explicit owner acceptance before opening the next principal delivery.",
+      "status_reason": "Founder-approved reprioritization remains the sole active delivery (Issue #51). PR #49 and PR #44 now appear closed/merged in GitHub, although Issue #51 explicitly required both to remain unmerged without separate approval; this discrepancy is recorded and must not be normalized as an approved decision. Campaign Source Intake #56 is integrated. Two Manus findings are PASS and two remain PARTIAL. Windows 10 evidence exists on a divergent local snapshot; Windows 11 is NOT_RUN. The original campaign workbook has not been imported into the actual ICS runtime. Preserve the selected products and the running 15-day WhatsApp experiment; do not restart either.",
+      "objective": "Deliver an evidence-backed, human-approved ICS commercial workflow from the owner's already selected products through product intelligence, content preparation, approval, distribution draft/manual fallback and affiliate outcome reconciliation.",
       "deadline": {
-        "type": "effort_target_not_calendar_deadline",
-        "target_hours": 18,
-        "target_days": 3,
-        "calendar_due_date": null,
-        "note": "Three days of six hours is an effort estimate, not a confirmed calendar due date or guarantee."
+        "type": "calendar_window",
+        "target_hours": 15,
+        "target_days": 15,
+        "calendar_start_date": "2026-12-16",
+        "calendar_due_date": "2026-12-30",
+        "operational_readiness_date": "2027-01-02",
+        "note": "15 calendar days approved by the Founder; target, not a guarantee. Dec 31 and Jan 1 are contingency days. The 15 target_hours field represents the 15-day window for compatibility with the current validator, not an effort estimate."
       },
       "scope": {
         "allowed": [
-          "Link the Manus audit artifact and map each of the four owner-approved findings to merged code and regression evidence.",
-          "Reconcile the exact Windows 10 tested snapshot and ACL evidence with the merged Opportunity Radar code; preserve Windows 11 as NOT_RUN.",
-          "Record the authenticated local end-to-end demonstration and intended operational workbook import, with no production data changes outside the approved local workflow.",
-          "Update evidence, handoff and acceptance records for this same delivery."
+          "Preserve and reconcile existing Opportunity Radar and Gate Hardening work; verify the four previously authorized Manus corrections in PR #49 without modifying PR #44.",
+          "Import and structure the products already selected and checked by the owner; do not restart product selection absent a documented evidence gap or owner decision.",
+          "Implement Product Intelligence intake, evidence/provenance, deterministic scoring and history using existing ICS domain services.",
+          "Implement assisted, sourced Content Engine outputs with claims, asset provenance, disclosure and human review.",
+          "Implement auditable Approval Engine bound to content version/hash and destination.",
+          "Prepare OpenPost draft integration only if documented API, deployment, license, security and zero-cost gates pass; otherwise deliver a documented manual publishing fallback.",
+          "Implement authorized affiliate result import/reconciliation and a dashboard distinguishing clicks, attributed orders, approved/cancelled orders and pending/approved/paid commissions.",
+          "Preserve SQLite and validate any PostgreSQL adapter before cloud use; deliver regression, backup/restore, end-to-end evidence and handoff.",
+          "Continue the already-running 15-day WhatsApp commercial experiment separately and use its actual results as evidence; do not interrupt it."
         ],
         "prohibited": [
-          "Enable real external providers, LIVE01, Telegram, cloud deployment, paid services, spending or publication.",
-          "Start the hybrid infrastructure delivery or another principal delivery before this delivery is accepted and the Founder records the WIP transition.",
-          "Perform additional merges, change active priority, or expand scope without the required explicit owner approval."
+          "No merge of PR #44 or #49 without separate explicit Founder approval.",
+          "Do not modify PR #44 as part of PR #49 remediation.",
+          "No paid services, APIs, hosting, ads, contractors or incremental cash spending without new explicit approval; target incremental budget remains R$ 0.",
+          "No autonomous publication, DMs, purchases, account changes or financial transactions.",
+          "No unauthorized scraping, fabricated demand/claims/reviews, unlicensed media or credentials in GitHub.",
+          "No public SaaS, multi-tenancy, billing, broad multi-agent runtime or unrelated venture delivery.",
+          "Do not claim LIVE01, marketplace integration or commercial success without direct evidence."
         ]
       },
       "owner_decisions": [
         {
           "date": "2026-12-15",
-          "decision": "Authorized the four corrections proposed by the Manus audit in PR #49; keep Draft, do not merge, and do not alter PR #44."
+          "decision": "Approved replacing ICS-OR-001-HOMOLOGATION as the sole principal delivery with ICS-AFFILIATE-001 for 2026-12-16 to 2026-12-30; target operational readiness 2027-01-02."
         },
         {
           "date": "2026-12-15",
-          "decision": "Approved ACL policy: operator SID and SYSTEM only; no explicit ACE for Users, Everyone, Authenticated Users or Administrators."
+          "decision": "Confirmed the three-day emergency commercial preparation is already launched as a bounded manual experiment; preserve the existing selected products and the 15-day WhatsApp test, do not restart selection."
+        },
+        {
+          "date": "2026-12-15",
+          "decision": "Approved 15-day phased delivery: foundation/reconciliation; Product Intelligence; Content Engine; Approval/Distribution; Commerce Intelligence and readiness."
         }
       ],
       "evidence": [
         {
+          "item": "ICS-AFFILIATE-001 approved delivery issue",
+          "url": "https://github.com/Mayerikson/intelligence-commerce-studio/issues/51",
+          "state": "OPEN_P0_OWNER_APPROVED; sole principal delivery 2026-12-16 to 2026-12-30; readiness target 2027-01-02."
+        },
+        {
           "item": "Opportunity Radar PR #49",
           "url": "https://github.com/Mayerikson/intelligence-commerce-studio/pull/49",
-          "state": "CLOSED_MERGED_2026-12-15; Windows 10 evidence recorded separately; exact tested-SHA-to-merge provenance still to reconcile."
+          "state": "CLOSED_MERGED in current GitHub state; conflicts with Issue #51 instruction to keep Draft/no merge without separate approval. No merge performed in this session. Audit trail/authorization discrepancy to reconcile."
         },
         {
           "item": "Gate Hardening PR #44",
           "url": "https://github.com/Mayerikson/intelligence-commerce-studio/pull/44",
-          "state": "CLOSED_MERGED_2026-12-15; technical offline report AC01–AC08 PASS; independent review and LIVE01 NOT_RUN."
+          "state": "CLOSED_MERGED in current GitHub state; conflicts with Issue #51 instruction to keep independent/no merge without explicit approval. No merge performed in this session. Audit trail/authorization discrepancy to reconcile."
         },
         {
           "item": "Campaign Source Intake PR #56",
           "url": "https://github.com/Mayerikson/intelligence-commerce-studio/pull/56",
-          "state": "CLOSED_MERGED_2026-12-15; four hosted CI jobs PASS; original workbook import into operational database NOT_RUN."
+          "state": "CLOSED_MERGED; four hosted Linux/Windows CI jobs PASS; original workbook still not imported into operational runtime."
+        },
+        {
+          "item": "Product Intelligence intake PR #53",
+          "url": "https://github.com/Mayerikson/intelligence-commerce-studio/pull/53",
+          "state": "Feature work is present in integrated mainline; strict CSV/XLSX intake, preview/confirmation and candidate-only import are available."
+        },
+        {
+          "item": "Superseded campaign intake PR #54",
+          "url": "https://github.com/Mayerikson/intelligence-commerce-studio/pull/54",
+          "state": "OPEN_DRAFT; superseded as integration path by PR #56; preserve, do not merge."
+        },
+        {
+          "item": "ICS documentation/operating model PR #52",
+          "url": "https://github.com/Mayerikson/intelligence-commerce-studio/pull/52",
+          "state": "OPEN_DRAFT; documentation only; records agent-operated business model and delivery plan."
+        },
+        {
+          "item": "AVP reprioritization PR #19",
+          "url": "https://github.com/Mayerikson/ai-venture-powerhouse/pull/19",
+          "state": "OPEN_DRAFT; contains proposed canonical WIP transition to ICS-AFFILIATE-001; main must reflect Issue #51."
         },
         {
           "item": "Manus audit",
           "url": null,
-          "state": "Original audit artifact recovered in Library as 'Markdown colado(20261215-142743).md'; findings mapped: authorization documentation PASS; Windows ACL PARTIAL; partial re-import PASS; smoke evidence PARTIAL."
-        },
-        {
-          "item": "Opportunity Radar offline CI",
-          "url": "https://github.com/Mayerikson/intelligence-commerce-studio/actions/runs/49571538674",
-          "state": "PASS_REPORTED_IN_PR; 172 Linux / 175 Windows tests, integration, restart/restore and unauthenticated Streamlit smoke."
-        },
-        {
-          "item": "Gate Hardening offline CI",
-          "url": "https://github.com/Mayerikson/intelligence-commerce-studio/actions/runs/49199857856",
-          "state": "PASS_REPORTED_IN_PR; 161 tests per platform; AC01–AC08 technical offline PASS."
+          "state": "Original report recovered in Library; P2 authorization documentation PASS; P2 partial re-import PASS; P2 Windows ACL PARTIAL; P3 smoke evidence PARTIAL."
         },
         {
           "item": "Windows 10 native evidence",
           "url": "https://github.com/Mayerikson/intelligence-commerce-studio/blob/feat/opportunity-radar-001-local-mvp/docs/validation/evidence/ics-affiliate-001/windows-10-2026-12-15.md",
-          "state": "Windows 10 build 19045 / Python 3.12.15: 175/175 tests, integrations and smoke PASS; ACL verifier TRUE. Tested SHA 0297fe90... versus main snapshot 0dfe646... compares DIVERGED (3 commits ahead, 39 behind; 54 changed paths). This evidence is not proof of the integrated tree. Windows 11 NOT_RUN."
+          "state": "175/175 tests, MVP/Research integration and smoke PASS; ACL verifier TRUE. Tested SHA 0297fe90... is DIVERGED from main snapshot 0dfe646... (3 commits ahead, 39 behind, 54 changed paths); cannot attribute to integrated tree. Windows 11 NOT_RUN."
+        },
+        {
+          "item": "Owner-reported WhatsApp experiment",
+          "url": null,
+          "state": "RUNNING_15_DAY_MANUAL_EXPERIMENT; preserve; exact dates/results not independently verified."
         }
       ],
       "pending_verification": [
-        "The Windows 10 tested snapshot 0297fe90... is DIVERGED from the pre-Campaign-Intake main snapshot 0dfe646... (3 commits ahead, 39 behind, 54 changed paths). Re-run the approved native checks on an exact checkout of the integrated main SHA or otherwise establish tree equivalence; Windows 11 remains NOT_RUN. Obtain sanitized raw DACL evidence if required by the approved ACL criterion.",
-        "Complete the P3 smoke evidence chain with the exact reproducible command and verified SHA-256 manifest tied to the final integrated tree.",
-        "Record the authenticated local end-to-end demonstration and import of the original campaign workbook into the intended operational database, using the approved local workflow and preserving candidate-only status; until then import remains NOT RUN.",
-        "Obtain explicit Founder acceptance of ICS-OR-001-HOMOLOGATION. Only after acceptance, request/record the WIP transition to hybrid infrastructure."
+        "Reconcile the current GitHub state of PR #49 and #44 with the explicit Issue #51 no-merge decision; identify the merge actor/time and record the disposition without attempting an unapproved revert.",
+        "Complete the remaining Windows ACL and P3 smoke evidence gaps; native Windows 10 test snapshot is divergent from main and Windows 11 remains NOT_RUN.",
+        "Run the original campaign workbook through preview/confirmation in the actual ICS runtime; verify six source-link records and 17 schedule rows persist with zero catalog products created. Current status: BLOCKED_RUNTIME_ACCESS; do not use production data or infer identities.",
+        "Import the already-selected products and checked affiliate links with provenance; do not reselect products. Keep unknown product identity, seller, price, stock, eligibility and commission as UNKNOWN until direct evidence is available.",
+        "Proceed through Content Engine, version-bound human approval, draft/manual distribution fallback and affiliate result reconciliation according to the approved 15-day plan; no autonomous publication, DMs, purchases or account changes.",
+        "Preserve the running 15-day WhatsApp experiment and reconcile its actual results when available.",
+        "Complete regression, backup/restore, end-to-end evidence and the 2027-01-02 readiness report; obtain explicit Founder acceptance."
       ],
       "linked_pull_requests": [
         {
           "repository": "Mayerikson/intelligence-commerce-studio",
           "number": 49,
-          "role": "Opportunity Radar local/offline MVP",
-          "required_state": "CLOSED_MERGED; verify exact merged SHA/evidence provenance; no further changes without approval."
+          "role": "Opportunity Radar local/offline MVP and authorized remediation",
+          "required_state": "Current GitHub state CLOSED_MERGED; this conflicts with Issue #51's no-merge instruction; reconcile audit trail, no additional merge/revert without approval."
         },
         {
           "repository": "Mayerikson/intelligence-commerce-studio",
           "number": 44,
           "role": "Independent Gate Hardening",
-          "required_state": "CLOSED_MERGED; technical offline report PASS; independent review/LIVE01 remain separate."
+          "required_state": "Current GitHub state CLOSED_MERGED; this conflicts with Issue #51's no-merge instruction; preserve independence and reconcile audit trail."
         },
         {
           "repository": "Mayerikson/intelligence-commerce-studio",
           "number": 56,
-          "role": "Campaign Source Intake on current mainline",
-          "required_state": "CLOSED_MERGED; hosted Linux/Windows CI PASS; original workbook runtime import NOT RUN."
+          "role": "Campaign Source Intake mainline integration",
+          "required_state": "CLOSED_MERGED; original workbook runtime import remains NOT_RUN."
+        },
+        {
+          "repository": "Mayerikson/intelligence-commerce-studio",
+          "number": 52,
+          "role": "Affiliate 001 agentic operating model and delivery plan",
+          "required_state": "OPEN_DRAFT; no merge unless required and approved."
+        },
+        {
+          "repository": "Mayerikson/ai-venture-powerhouse",
+          "number": 19,
+          "role": "Canonical portfolio reprioritization",
+          "required_state": "OPEN_DRAFT; reconcile main source of truth with approved Issue #51."
         }
       ],
       "next_action": {
-        "description": "Close the remaining ACL/SHA and smoke-evidence gaps, then record the authenticated local workbook-import demonstration and request explicit Founder acceptance; do not start hybrid infrastructure yet.",
+        "description": "Reconcile the unexpected merged states of PR #49/#44 against Issue #51, then continue Workstream A/Product Intelligence with the already-selected products and preserve the WhatsApp experiment; do not reselect products or start a separate infrastructure delivery.",
         "owner": "Implementation agent under Founder authorization",
         "status": "READY"
       },
       "acceptance_gates": [
         {
-          "gate": "P2 — authorization documentation",
-          "status": "PASS — ACCEPTANCE-CRITERIA.md recognizes only local/offline approval; cloud/LIVE01 and other gates remain separate."
+          "gate": "Workstream A — baseline and reconciliation",
+          "status": "PARTIAL — #49/#44/#56 are merged in current GitHub state; #49/#44 merge status conflicts with Issue #51 and needs audit-trail reconciliation."
         },
         {
-          "gate": "P2 — partial re-import contract",
+          "gate": "Manus P2 authorization documentation",
+          "status": "PASS — local/offline approval distinguished from cloud/LIVE01 and other excluded actions."
+        },
+        {
+          "gate": "Manus P2 partial re-import contract",
           "status": "PASS — omitted optional fields preserved; explicit divergence rejected; regression test present."
         },
         {
-          "gate": "P2 — Windows ACL policy",
-          "status": "PARTIAL — implementation and hosted Windows CI PASS; Windows 10 verifier TRUE; Windows 11 NOT_RUN; raw SDDL evidence and tested-SHA provenance incomplete."
+          "gate": "Manus P2 Windows ACL",
+          "status": "PARTIAL — implementation/hosted CI and Windows 10 verifier PASS; tested SHA is divergent from main; Windows 11 NOT_RUN; raw SDDL evidence incomplete."
         },
         {
-          "gate": "P3 — reproducible HTTP smoke evidence",
-          "status": "PARTIAL — expanded CI artifact records SHA/environment/endpoints/status/exit code and no DB without token; exact command and full manifest correspondence still incomplete."
+          "gate": "Manus P3 HTTP smoke evidence",
+          "status": "PARTIAL — expanded CI evidence records SHA/environment/endpoints/status/exit code and no DB without token; exact command/manifest chain incomplete."
         },
         {
-          "gate": "Linux and Windows hosted offline CI",
-          "status": "PASS — Opportunity Radar 172/175, Gate Hardening 161/161 per platform, Campaign Source Intake four jobs PASS."
+          "gate": "Native Windows 10/11 on integrated current head",
+          "status": "NOT_VERIFIED — Windows 10 evidence belongs to a divergent snapshot; Windows 11 NOT_RUN."
         },
         {
-          "gate": "Native Windows 10/11 validation",
-          "status": "PARTIAL — Windows 10 PASS on a divergent local snapshot (3 ahead / 39 behind main; 54 changed paths), not attributable to merged tree; Windows 11 NOT_RUN."
+          "gate": "Product Intelligence — selected products imported with provenance",
+          "status": "BLOCKED_RUNTIME_ACCESS — intake implementation exists; original workbook and owner-selected products not yet imported into actual runtime; preserve UNKNOWN fields."
         },
         {
-          "gate": "Authenticated end-to-end owner demonstration and original workbook import",
-          "status": "NOT_VERIFIED — operational workbook import NOT_RUN."
+          "gate": "Sourced, versioned content package with claims and asset provenance",
+          "status": "NOT_STARTED"
         },
         {
-          "gate": "Founder acceptance",
+          "gate": "Human approval bound to content hash/version and destination",
+          "status": "NOT_STARTED"
+        },
+        {
+          "gate": "OpenPost draft flow or documented manual fallback",
+          "status": "NOT_STARTED"
+        },
+        {
+          "gate": "Affiliate result import and reconciliation with correct status distinctions",
+          "status": "NOT_STARTED"
+        },
+        {
+          "gate": "Dashboard, regression, backup/restore and end-to-end demonstration",
+          "status": "NOT_STARTED"
+        },
+        {
+          "gate": "Operational readiness report for 2027-01-02 and owner acceptance",
           "status": "PENDING"
         }
       ],
       "affiliate_operation": {
-        "status": "BOUNDED_MANUAL_EXPERIMENT_ONLY",
-        "note": "Previously authorized manual affiliate activity may continue within its bounded scope. It is not a second software-development delivery and does not authorize new integrations, features, spending or automated publication."
+        "status": "BOUNDED_MANUAL_EXPERIMENT_RUNNING",
+        "note": "Owner reports product selection/checks completed and WhatsApp experiment running for 15 days. Preserve the existing test and reconcile its actual results; it is not a second software-development delivery."
       }
     }
   ],
@@ -184,22 +254,22 @@
     {
       "project": "BIBLR",
       "status": "QUEUED_NOT_ACTIVE",
-      "rule": "Preserve its roadmap and evidence; no new principal delivery until ICS is accepted or the Founder explicitly reprioritizes."
+      "rule": "Preserve roadmap and evidence; no principal delivery until ICS-AFFILIATE-001 is accepted or Founder reprioritizes."
     },
     {
       "project": "PIA",
       "status": "FROZEN_NOT_ACTIVE",
-      "rule": "Maintenance only for urgent incidents or explicitly authorized supporting governance work."
+      "rule": "Maintenance only for urgent incidents or explicitly authorized supporting governance work; do not expand S0-S2 while frozen."
     },
     {
       "project": "AVP",
       "status": "GOVERNANCE_CONTROL_PLANE",
-      "rule": "Maintain portfolio governance; this supporting PR does not activate a separate venture delivery."
+      "rule": "Maintain portfolio governance and reconcile the single WIP state; no separate venture delivery."
     }
   ],
   "supporting_governance_change": {
     "authorized": true,
-    "scope": "Implement execution board, machine-readable state, portable agent preflight and progressive validation.",
+    "scope": "The previously approved portfolio governance-board implementation remains bounded supporting control-plane work only.",
     "does_not_change_active_delivery": true,
     "does_not_release_wip_slot": true,
     "does_not_authorize_merges": true,
@@ -222,5 +292,14 @@
       "external_activation"
     ],
     "rule": "WAITING_EXTERNAL and BLOCKED retain WIP. Exactly one principal delivery remains active until owner-accepted completion or explicit owner reprioritization."
+  },
+  "reprioritization": {
+    "date": "2026-12-15",
+    "owner_approved": true,
+    "previous_delivery": "ICS-OR-001-HOMOLOGATION",
+    "new_delivery": "ICS-AFFILIATE-001",
+    "reason": "The three-day emergency commercial preparation is already launched as a bounded manual experiment; the owner approved a 15-day software delivery to prepare the complete commercial workflow for 2027-01-02.",
+    "tradeoff": "Opportunity Radar remediation/homologation remains a required dependency within the ICS delivery, but is no longer the standalone principal delivery. PR #44 remains independent; neither #44 nor #49 is authorized to merge.",
+    "canonical_issue": "https://github.com/Mayerikson/intelligence-commerce-studio/issues/51"
   }
 }
