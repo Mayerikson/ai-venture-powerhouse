@@ -1,6 +1,6 @@
 # Portfolio Execution Board
 
-> Generated from portfolio/active-delivery.yml. Edit the YAML source, not this file.
+ > Generated from portfolio/active-delivery.yml. Edit the YAML source, not this file.
 
 **Last reconciled:** 2026-12-15  
 **Portfolio WIP:** 1 principal delivery  
@@ -14,7 +14,7 @@
 - **Objective:** Deliver an evidence-backed, human-approved ICS commercial workflow from the owner's already selected products through product intelligence, content preparation, approval, distribution draft/manual fallback and affiliate outcome reconciliation.
 - **Approved calendar window:** 2026-12-16 through 2026-12-30; operational readiness target 2027-01-02.
 - **Repository:** https://github.com/Mayerikson/intelligence-commerce-studio
-- **Next action:** Implement and test a non-destructive Product Intelligence campaign-intake path for the six existing unresolved affiliate-link records, preserving each original link, marketplace, campaign assignment/date and source provenance; keep unresolved listing identity, name, category, price and commission as UNKNOWN and block catalog promotion until each destination is verified.
+- **Next action:** Implement the evidence-backed destination identity verification workflow for the six preserved campaign links. Require a manually confirmed destination URL, observed product name/variant, observation timestamp and source evidence; preserve the original affiliate URL and keep catalog candidate creation as a separate gated action.
 
 ## Evidence and linked PRs
 
@@ -29,6 +29,7 @@
 | Gate Hardening PR #44 | OPEN_DRAFT; unchanged at head 336fe263; independent; no merge | [link](https://github.com/Mayerikson/intelligence-commerce-studio/pull/44) |
 | Product Intelligence intake PR #53 | MERGED INTO PR #49 FEATURE BRANCH ONLY; strict XLSX/CSV intake, preview/confirmation and shared Studio import service; not merged to main | [link](https://github.com/Mayerikson/intelligence-commerce-studio/pull/53) |
 | Recovered campaign source artifacts | FOUND IN LIBRARY; six original affiliate-link records preserved; names and destination identities unresolved; category provisional; price/commission/seller UNKNOWN; conflicting schedules retained separately | Not linked |
+| Product Intelligence campaign source intake PR #54 | OPEN_DRAFT_STACKED_ON_PR49; parser, preview/confirmation and SQLite source persistence implemented; code snapshot d888cc4 hosted Linux/Windows CI PASS; latest docs-only commit f20ff32 Linux PASS and Windows CI pending; no merge | [link](https://github.com/Mayerikson/intelligence-commerce-studio/pull/54) |
 
 ## Acceptance gates
 
@@ -36,8 +37,8 @@
 |---|---|
 | Four authorized PR #49 remediation areas present and verified by current-head hosted CI; PR #44 preserved | PASS — current PR #49 head 01f02c3c; both offline workflows passed; PR #44 head unchanged |
 | Native Windows 10/11 ACL validation on current PR #49 head | PARTIAL — earlier Windows 10 snapshot only; current head and Windows 11 NOT_RUN |
-| Existing selected products imported with provenance and no destructive deduplication | BLOCKED_IDENTITY — six source links recovered; listing names/destinations unresolved; no real catalog import |
-| Product Intelligence intake and deterministic score/evidence handling | PARTIAL — generic XLSX/CSV intake implemented and CI-tested; campaign-source adapter pending |
+| Existing selected products imported with provenance and no destructive deduplication | BLOCKED_IDENTITY — six source links preserved in intake code; actual database import not yet performed; names/destinations unresolved; no catalog records created |
+| Product Intelligence intake and deterministic score/evidence handling | PARTIAL — original six-tab workbook parser, preview/confirmation, idempotent SQLite source persistence and tamper checks implemented in PR #54; hosted Linux/Windows code-snapshot CI PASS; destination identity verification workflow pending |
 | Sourced, versioned content package with claims and asset provenance | NOT_STARTED |
 | Human approval bound to content hash/version and destination | NOT_STARTED |
 | OpenPost draft flow or documented manual fallback | NOT_STARTED |
