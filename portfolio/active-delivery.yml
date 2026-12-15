@@ -51,10 +51,9 @@
       },
       "scope": {
         "allowed": [
-          "Review the Manus audit findings and preserve their exact disposition.",
-          "Implement and verify the four owner-approved corrections in PR #49.",
-          "Verify the owner-approved Windows ACL policy exactly as recorded in PR #49.",
-          "Run focused regression, complete offline CI and native Windows 10/11 validation where available.",
+          "Link the Manus audit artifact and map each of the four owner-approved findings to merged code and regression evidence.",
+          "Reconcile the exact Windows 10 tested snapshot and ACL evidence with the merged Opportunity Radar code; preserve Windows 11 as NOT_RUN.",
+          "Record the authenticated local end-to-end demonstration and intended operational workbook import, with no production data changes outside the approved local workflow.",
           "Update evidence, handoff and acceptance records for this same delivery."
         ],
         "prohibited": [
