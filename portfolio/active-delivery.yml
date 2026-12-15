@@ -40,7 +40,7 @@
       "repository": "Mayerikson/intelligence-commerce-studio",
       "priority": "P0",
       "status": "ACTIVE",
-      "status_reason": "Founder-approved reprioritization remains active. PR #49 current-head hosted CI passed; the non-destructive campaign workbook intake is implemented in stacked Draft PR #54 with hosted Linux/Windows code-snapshot CI passing. Product identities remain unresolved and no catalog products have been created.",
+      "status_reason": "Founder-approved reprioritization remains active. PR #49 current-head hosted CI passed; the non-destructive campaign intake, evidence-backed identity verification and separately gated candidate creation are implemented in stacked Draft PR #54. Current code snapshot passed Studio offline tests on Linux and Windows hosted; full baseline/integration Windows validation remains in progress.",
       "objective": "Deliver an evidence-backed, human-approved ICS commercial workflow from the owner's already selected products through product intelligence, content preparation, approval, distribution draft/manual fallback and affiliate outcome reconciliation.",
       "deadline": {
         "type": "calendar_window",
@@ -136,14 +136,15 @@
         {
           "item": "Product Intelligence campaign source intake PR #54",
           "url": "https://github.com/Mayerikson/intelligence-commerce-studio/pull/54",
-          "state": "OPEN_DRAFT_STACKED_ON_PR49; parser, preview/confirmation and SQLite source persistence implemented; code snapshot d888cc4 hosted Linux/Windows CI PASS; latest docs-only commit f20ff32 Linux PASS and Windows CI pending; no merge"
+          "state": "OPEN_DRAFT_STACKED_ON_PR49; current head 66ed51c56e8457689f50b27726d88098455306e1; six-tab workbook intake, immutable source provenance, manual destination verification and candidate-only gate implemented; Studio offline CI PASS Linux/Windows on code snapshot 72cfd526; full baseline/integration Ubuntu PASS, Windows pending; no merge"
         }
       ],
       "pending_verification": [
         "Obtain native Windows 10/11 ACL validation for the current PR #49 head; earlier Windows 10 evidence belongs to a prior tested snapshot and Windows 11 remains NOT_RUN.",
-        "Implement an evidence-backed destination identity verification workflow for the six existing affiliate-link records; preserve original links and require manually confirmed destination URL, observed product name/variant, source timestamp and evidence before changing identity state.",
-        "Keep catalog candidate creation as a separate explicit action after destination identity is verified; do not infer or approve names, category, price, seller or commission.",
-        "Validate the original workbook source import against the actual ICS runtime database after the source-intake PR is reviewed; preserve the PDF simplified schedule as a distinct conflicting source.",
+        "Run the original campaign workbook through the import preview/confirmation in the actual ICS runtime; verify six source rows and 17 schedule rows persist without creating catalog products.",
+        "Resolve each selected affiliate URL only from an accessible direct listing page; record verified destination, product name/variant, category, observation timestamp and evidence. The six short links are currently inaccessible through available web access.",
+        "Create catalog candidates only after each source identity is verified; preserve UNKNOWN price, seller, stock and commission until independently observed. Keep approval and offer creation separate.",
+        "Preserve the PDF simplified schedule as a distinct conflicting source; do not overwrite the workbook's 17-day schedule by assumption.",
         "Verify OpenPost deployment, license, security, API capability and free-tier capacity before any integration; keep manual fallback.",
         "Record actual WhatsApp experiment results when the 15-day run completes.",
         "Complete end-to-end tests, backup/restore and readiness report before 2027-01-02."
@@ -169,9 +170,9 @@
         }
       ],
       "next_action": {
-        "description": "Implement the evidence-backed destination identity verification workflow for the six preserved campaign links. Require a manually confirmed destination URL, observed product name/variant, observation timestamp and source evidence; preserve the original affiliate URL and keep catalog candidate creation as a separate gated action.",
+        "description": "Run the original campaign workbook through the new preview/confirmation flow in the actual ICS runtime; verify that six source-link records and 17 schedule rows persist with zero catalog products created, then record destination identity evidence only where direct listings are accessible.",
         "owner": "Implementation agent under Founder authorization",
-        "status": "READY"
+        "status": "BLOCKED_RUNTIME_ACCESS"
       },
       "acceptance_gates": [
         {
@@ -184,11 +185,11 @@
         },
         {
           "gate": "Existing selected products imported with provenance and no destructive deduplication",
-          "status": "BLOCKED_IDENTITY — six source links preserved in intake code; actual database import not yet performed; names/destinations unresolved; no catalog records created"
+          "status": "BLOCKED_RUNTIME_ACCESS — source importer implemented; original workbook not yet imported into actual ICS runtime; six destination identities remain UNKNOWN; no catalog records created"
         },
         {
           "gate": "Product Intelligence intake and deterministic score/evidence handling",
-          "status": "PARTIAL — original six-tab workbook parser, preview/confirmation, idempotent SQLite source persistence and tamper checks implemented in PR #54; hosted Linux/Windows code-snapshot CI PASS; destination identity verification workflow pending"
+          "status": "PASS — source workbook intake, idempotent provenance persistence, evidence-backed identity verification and separate candidate-only gate implemented; hosted Studio tests PASS Linux/Windows; full baseline Windows pending"
         },
         {
           "gate": "Sourced, versioned content package with claims and asset provenance",
