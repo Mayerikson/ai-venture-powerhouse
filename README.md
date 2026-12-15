@@ -21,6 +21,14 @@ The **AI Venture Coordinator (AVC)** is a centralized, independent coordinator s
 
 **Bounded autonomy with exception-based human approval.** The AVC may execute routine, reversible tasks only when the task class, target venture, tools, data scope, limits and acceptance criteria are covered by a current written authorization policy. It must request human approval for critical actions, actions outside the granted scope, policy exceptions or uncertain risk classification. It cannot expand its own permissions.
 
+## Portfolio focus rule
+
+**One principal delivery at a time (WIP = 1).** The Founder is the sole portfolio operator. Supervisors and agents must protect the current active delivery, preserve new ideas without implementing them, and refuse scope drift unless the Founder explicitly reprioritizes. A delivery remains active while waiting for an external review or blocked by a dependency.
+
+- [Current Active Delivery](portfolio/ACTIVE-DELIVERY.md)
+- [Portfolio Focus Lock policy](portfolio/FOCUS-LOCK-AND-DELIVERY-CONTROL.md)
+- [Future Idea Register — parking lot only](portfolio/FUTURE-IDEA-REGISTER.md)
+
 ## Core principles
 
 1. Venture autonomy; institutional visibility.
@@ -34,7 +42,7 @@ The **AI Venture Coordinator (AVC)** is a centralized, independent coordinator s
 
 ## Current implementation status
 
-This repository contains the institutional documentation baseline and the first local runtime foundation. Integrations and autonomous external execution must not be considered active unless explicitly implemented, tested and recorded in `docs/STATUS.md`.
+This repository contains the institutional documentation baseline and the first local runtime foundation. Integrations and autonomous external execution must not be considered active unless explicitly implemented, tested and recorded in `docs/STATUS.md`. The focus-lock documents are governance instructions; they do not by themselves enforce repository permissions or make the AVC runtime operational.
 
 ## Navigation
 
@@ -44,7 +52,7 @@ This repository contains the institutional documentation baseline and the first 
 | Coordinator | `coordinator/` | Topology, delegation, communication and supervision contracts |
 | Agent registry | `agent-registry/` | Biblr, PIA and ICS supervisor definitions |
 | Architecture decisions | `decisions/` | Versioned ADRs and institutional decisions |
-| Portfolio | `portfolio/` | Portfolio register and institutional roadmap |
+| Portfolio | `portfolio/` | Active delivery, focus lock, future ideas, portfolio register and roadmap |
 | Engineering | `engineering/` | Engineering standards, harness, implementation plan and evaluations |
 | Runtime | `runtime/` | Local AVC application, policy engine, storage and tests |
 | Documentation | `docs/` | Status, adoption studies and cross-portfolio proposals |
@@ -52,7 +60,7 @@ This repository contains the institutional documentation baseline and the first 
 | References | `references/` | External source register |
 | Maintenance tools | `tools/` | Explicitly invoked repository maintenance utilities |
 
-Start with [`docs/README.md`](docs/README.md) for the full documentation map and [`docs/STATUS.md`](docs/STATUS.md) for the verified implementation status.
+Start with [`AGENTS.md`](AGENTS.md) for agent instructions, [`docs/README.md`](docs/README.md) for the documentation map and [`docs/STATUS.md`](docs/STATUS.md) for verified implementation status.
 
 ## Change control
 
