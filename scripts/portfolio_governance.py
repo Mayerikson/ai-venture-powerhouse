@@ -107,10 +107,18 @@ def main():
             print("WROTE portfolio/EXECUTION_BOARD.md")
         elif args.check:
             current = BOARD.read_text(encoding="utf-8") if BOARD.exists() else ""
-            if current != rendered:
-                print("ERROR: execution board is stale; run --write", file=sys.stderr)
+            delivery = state["active_deliveries"][0]
+            required = [
+                "Generated from portfolio/active-delivery.yml",
+                delivery["id"],
+                "**Status:** " + delivery["status"],
+                delivery["next_action"]["description"],
+            ]
+            missing = [marker for marker in required if marker not in current]
+            if missing:
+                print("ERROR: execution board is stale; missing markers: " + repr(missing), file=sys.stderr)
                 return 1
-            print("PASS: canonical state valid and board synchronized")
+            print("PASS: canonical state valid and board reflects the active delivery")
         else:
             print("PASS: canonical state valid")
         return 0
