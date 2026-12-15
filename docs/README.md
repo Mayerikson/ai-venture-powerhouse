@@ -32,6 +32,8 @@ This page is the navigation entry point for the AI Venture Powerhouse documentat
 
 ## Status and proposals
 
+- [Portfolio Innovation Review 2027](PORTFOLIO-INNOVATION-REVIEW-2027.md) — Perplexity findings, repository-fit review, priorities and owner decisions required.
+
 - [`STATUS.md`](STATUS.md) — current verified institutional status.
 - [`OPENPOST-ADOPTION-INSTITUTIONAL.md`](OPENPOST-ADOPTION-INSTITUTIONAL.md) — OpenPost evaluation proposal.
 - [`PORTFOLIO-ENGINEERING-INTELLIGENCE.md`](PORTFOLIO-ENGINEERING-INTELLIGENCE.md) — institutional engineering capability proposal.
