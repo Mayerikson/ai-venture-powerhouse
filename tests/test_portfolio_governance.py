@@ -30,8 +30,13 @@ class PortfolioGovernanceTests(unittest.TestCase):
 
     def test_board_renders_delivery_and_pending_state(self):
         board = MODULE.render_board(self.state)
-        self.assertIn("ICS-OR-001-HOMOLOGATION", board)
-        self.assertIn("NOT_VERIFIED", board)
+        self.assertIn("ICS-AFFILIATE-001", board)
+        self.assertIn("NOT_STARTED", board)
+        self.assertIn("2027-01-02", board)
+
+    def test_reprioritization_preserves_previous_delivery(self):
+        self.assertEqual(self.state["reprioritization"]["previous_delivery"], "ICS-OR-001-HOMOLOGATION")
+        self.assertEqual(self.state["reprioritization"]["new_delivery"], "ICS-AFFILIATE-001")
 
 if __name__ == "__main__":
     unittest.main()
