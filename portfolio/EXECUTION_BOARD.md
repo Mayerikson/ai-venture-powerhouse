@@ -26,7 +26,7 @@
 | Manus audit | Original audit artifact recovered in Library as 'Markdown colado(20261215-142743).md'; findings mapped: authorization documentation PASS; Windows ACL PARTIAL; partial re-import PASS; smoke evidence PARTIAL. | Not linked |
 | Opportunity Radar offline CI | PASS_REPORTED_IN_PR; 172 Linux / 175 Windows tests, integration, restart/restore and unauthenticated Streamlit smoke. | [link](https://github.com/Mayerikson/intelligence-commerce-studio/actions/runs/49571538674) |
 | Gate Hardening offline CI | PASS_REPORTED_IN_PR; 161 tests per platform; AC01–AC08 technical offline PASS. | [link](https://github.com/Mayerikson/intelligence-commerce-studio/actions/runs/49199857856) |
-| Windows 10 native evidence | Windows 10 build 19045 / Python 3.12.15: 175/175 tests, MVP integration, Research integration and Streamlit smoke PASS; isolated ACL verifier TRUE for directory and SQLite. Tested local SHA 0297fe90... differs from then-reported PR head c9f6b950...; exact correspondence to merged code not established. Windows 11 NOT_RUN. | [link](https://github.com/Mayerikson/intelligence-commerce-studio/blob/feat/opportunity-radar-001-local-mvp/docs/validation/evidence/ics-affiliate-001/windows-10-2026-12-15.md) |
+| Windows 10 native evidence | Windows 10 build 19045 / Python 3.12.15: 175/175 tests, integrations and smoke PASS; ACL verifier TRUE. Tested SHA 0297fe90... versus main snapshot 0dfe646... compares DIVERGED (3 commits ahead, 39 behind; 54 changed paths). This evidence is not proof of the integrated tree. Windows 11 NOT_RUN. | [link](https://github.com/Mayerikson/intelligence-commerce-studio/blob/feat/opportunity-radar-001-local-mvp/docs/validation/evidence/ics-affiliate-001/windows-10-2026-12-15.md) |
 
 ## Acceptance gates
 
@@ -37,7 +37,7 @@
 | P2 — Windows ACL policy | PARTIAL — implementation and hosted Windows CI PASS; Windows 10 verifier TRUE; Windows 11 NOT_RUN; raw SDDL evidence and tested-SHA provenance incomplete. |
 | P3 — reproducible HTTP smoke evidence | PARTIAL — expanded CI artifact records SHA/environment/endpoints/status/exit code and no DB without token; exact command and full manifest correspondence still incomplete. |
 | Linux and Windows hosted offline CI | PASS — Opportunity Radar 172/175, Gate Hardening 161/161 per platform, Campaign Source Intake four jobs PASS. |
-| Native Windows 10/11 validation | PARTIAL — Windows 10 local report PASS on snapshot 0297fe90...; exact merged-SHA provenance pending; Windows 11 NOT_RUN. |
+| Native Windows 10/11 validation | PARTIAL — Windows 10 PASS on a divergent local snapshot (3 ahead / 39 behind main; 54 changed paths), not attributable to merged tree; Windows 11 NOT_RUN. |
 | Authenticated end-to-end owner demonstration and original workbook import | NOT_VERIFIED — operational workbook import NOT_RUN. |
 | Founder acceptance | PENDING |
 
