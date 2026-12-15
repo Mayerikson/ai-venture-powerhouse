@@ -21,51 +21,50 @@ The **AI Venture Coordinator (AVC)** is a centralized, independent coordinator s
 
 **Bounded autonomy with exception-based human approval.** The AVC may execute routine, reversible tasks only when the task class, target venture, tools, data scope, limits and acceptance criteria are covered by a current written authorization policy. It must request human approval for critical actions, actions outside the granted scope, policy exceptions or uncertain risk classification. It cannot expand its own permissions.
 
-## Portfolio focus rule
+## Portfolio execution control
 
-**One principal delivery at a time (WIP = 1).** The Founder is the sole portfolio operator. Supervisors and agents must protect the current active delivery, preserve new ideas without implementing them, and refuse scope drift unless the Founder explicitly reprioritizes. A delivery remains active while waiting for an external review or blocked by a dependency.
+**One principal delivery at a time (WIP = 1).** The machine-readable source of truth is [portfolio/active-delivery.yml](portfolio/active-delivery.yml); [portfolio/EXECUTION_BOARD.md](portfolio/EXECUTION_BOARD.md) is generated from it.
 
-- [Current Active Delivery](portfolio/ACTIVE-DELIVERY.md)
+- [Current execution board](portfolio/EXECUTION_BOARD.md)
+- [Machine-readable active delivery](portfolio/active-delivery.yml)
 - [Portfolio Focus Lock policy](portfolio/FOCUS-LOCK-AND-DELIVERY-CONTROL.md)
-- [Future Idea Register — parking lot only](portfolio/FUTURE-IDEA-REGISTER.md)
+- [Future Idea Register](portfolio/FUTURE-IDEA-REGISTER.md)
+- [Portable agent instructions](docs/PORTFOLIO-FOCUS-LOCK-AGENT-INSTRUCTION.md)
 
-## Core principles
+## Principles
 
 1. Venture autonomy; institutional visibility.
 2. Canonical project information remains in each venture repository.
 3. Least privilege, deny by default and separation of duties.
 4. Approval by exception, not blanket authority.
 5. Code-enforced guardrails; prompts are not security boundaries.
-6. Evidence before completion claims; tamper-evident audit trail for actions.
+6. Evidence before completion claims.
 7. Budgets, quality, risk and delivery are measured.
 8. No credentials, passwords, tokens, private keys, generated binaries or build artifacts in this repository.
 
 ## Current implementation status
 
-This repository contains the institutional documentation baseline and the first local runtime foundation. Integrations and autonomous external execution must not be considered active unless explicitly implemented, tested and recorded in `docs/STATUS.md`. The focus-lock documents are governance instructions; they do not by themselves enforce repository permissions or make the AVC runtime operational.
+The focus-lock documents and portable agent instructions guide behavior; they do not by themselves enforce repository permissions or make the AVC runtime operational. GitHub Actions in this repository validates the machine-readable state and generated board. Cross-repository enforcement remains progressive and requires local repository adoption and appropriate branch protections.
 
 ## Navigation
 
 | Area | Location | Purpose |
 |---|---|---|
-| Institutional charter and governance | `governance/` | Authority, authorization, approvals and governance rules |
-| Coordinator | `coordinator/` | Topology, delegation, communication and supervision contracts |
-| Agent registry | `agent-registry/` | Biblr, PIA and ICS supervisor definitions |
-| Architecture decisions | `decisions/` | Versioned ADRs and institutional decisions |
-| Portfolio | `portfolio/` | Active delivery, focus lock, future ideas, portfolio register and roadmap |
-| Engineering | `engineering/` | Engineering standards, harness, implementation plan and evaluations |
-| Runtime | `runtime/` | Local AVC application, policy engine, storage and tests |
-| Documentation | `docs/` | Status, adoption studies and cross-portfolio proposals |
-| Knowledge | `knowledge/` | Knowledge governance |
-| References | `references/` | External source register |
-| Maintenance tools | `tools/` | Explicitly invoked repository maintenance utilities |
+| Institutional governance | governance/ | Authority, authorization and approvals |
+| Coordinator | coordinator/ | Delegation and supervision contracts |
+| Agent registry | agent-registry/ | Biblr, PIA and ICS supervisor definitions |
+| Decisions | decisions/ | Versioned ADRs |
+| Portfolio | portfolio/ | Active delivery, execution board, focus lock and future ideas |
+| Engineering | engineering/ | Standards and implementation plans |
+| Runtime | runtime/ | AVC application and policy engine |
+| Documentation | docs/ | Status and operating model |
 
-Start with [`AGENTS.md`](AGENTS.md) for agent instructions, [`docs/README.md`](docs/README.md) for the documentation map and [`docs/STATUS.md`](docs/STATUS.md) for verified implementation status.
+Start with AGENTS.md, docs/README.md and docs/STATUS.md.
 
 ## Change control
 
-Institutional policies are versioned through pull requests and Architecture Decision Records (ADRs). Venture-specific decisions remain in the relevant venture repository unless they materially affect the whole portfolio.
+Institutional policies are versioned through pull requests and ADRs. Venture-specific decisions remain in their canonical repositories unless they materially affect the portfolio.
 
 ## Security
 
-Do not commit credentials, access tokens, passwords, private keys, production data or local runtime databases. Keep repository visibility and GitHub permissions under owner control.
+Do not commit credentials, access tokens, passwords, private keys, production data or local runtime databases.
