@@ -62,7 +62,7 @@ def render_board(state):
         "### " + d["id"] + " — " + d["project"], "",
         "- **Status:** " + d["status"],
         "- **Objective:** " + d["objective"],
-        "- **Effort target:** " + str(deadline["target_hours"]) + " hours / " + str(deadline["target_days"]) + " days; not a calendar deadline.",
+        ("- **Approved calendar window:** " + deadline["calendar_start_date"] + " through " + deadline["calendar_due_date"] + "; operational readiness target " + deadline["operational_readiness_date"] + ".") if deadline.get("type") == "calendar_window" else "- **Effort target:** " + str(deadline["target_hours"]) + " hours / " + str(deadline["target_days"]) + " days; not a calendar deadline.",
         "- **Repository:** https://github.com/" + d["repository"],
         "- **Next action:** " + d["next_action"]["description"], "",
         "## Evidence and linked PRs", "",
@@ -82,7 +82,7 @@ def render_board(state):
     for item in state.get("portfolio_states", []):
         lines.append("| " + item["project"] + " | " + item["status"] + " | " + item["rule"] + " |")
     lines.extend(["", "## Governance maintenance", "",
-        "The approved governance-board implementation is supporting control-plane work only. It does not replace the active ICS delivery, release WIP, change priority or authorize merges.", "",
+        "The portfolio governance board is the control plane for the active delivery. It does not authorize merges, spending, external activation or actions outside the recorded scope.", "",
         "## Update protocol", "",
         "1. Update portfolio/active-delivery.yml only when supported by evidence or an explicit owner decision.",
         "2. Run python scripts/portfolio_governance.py --write to regenerate this board.",
