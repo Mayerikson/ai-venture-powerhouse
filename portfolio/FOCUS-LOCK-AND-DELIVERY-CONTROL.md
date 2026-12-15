@@ -2,129 +2,79 @@
 
 **Owner:** Founder / portfolio owner  
 **Authority:** Mandatory operating policy for portfolio coordination and venture supervisors  
-**Effective on merge:** This policy becomes the default focus-control rule after owner approval through merge.  
 **Scope:** ICS, Biblr, PIA and AVP  
-**Canonical state:** [ACTIVE-DELIVERY.md](ACTIVE-DELIVERY.md)  
-**Idea parking lot:** [FUTURE-IDEA-REGISTER.md](FUTURE-IDEA-REGISTER.md)
+**Canonical machine-readable state:** active-delivery.yml  
+**Human-readable board:** EXECUTION_BOARD.md, generated from YAML  
+**Idea parking lot:** FUTURE-IDEA-REGISTER.md
 
 ## 1. Non-negotiable operating rule
 
-The Founder is the sole active portfolio operator and primary source of investment. Portfolio execution therefore uses **WIP = 1 at the delivery level**:
+The Founder is the sole active portfolio operator and primary source of investment. Portfolio execution uses WIP = 1 at the delivery level:
 
 > Only one principal delivery may be ACTIVE across the four ventures at a time. Finish and obtain acceptance for that delivery before starting another principal delivery.
 
-This is a focus-control rule, not a prohibition on recording ideas or maintaining already-authorized, bounded operations.
+A bounded supporting governance change explicitly authorized by the Founder may improve the control plane without replacing the active principal delivery. It must be recorded as supporting work, must not release the WIP slot and must not activate another venture delivery.
 
-- A delivery remains ACTIVE while implementation, validation, homologation, review or a required external response is pending.
-- WAITING_EXTERNAL and BLOCKED do **not** release the active-delivery slot.
-- A different venture does not become active merely because the current delivery is waiting, difficult or temporarily blocked.
-- Work by multiple agents may be parallelized only when it is a subordinate part of the same active delivery, with compatible scope and authorization.
-- Existing authorized, bounded operational activity that is not a new software-development delivery may continue if it does not displace the active delivery. The manual affiliate publishing experiment under ICS is an example: it is a commercial learning activity, not permission to open a second software build track.
+- A delivery remains active while implementation, validation, homologation, review or a required external response is pending.
+- WAITING_EXTERNAL and BLOCKED do not release the active-delivery slot.
+- A different venture does not become active merely because the current delivery is waiting or blocked.
+- Parallel agents may work only on compatible subordinate tasks within the same authorized delivery.
+- Existing bounded manual affiliate activity may continue under its prior authorization; it does not authorize a second software build track.
 
 ## 2. Authority and source of truth
 
-The Founder is the only person who can change the active delivery, its priority, or the approved sequence of principal deliveries.
+The Founder alone changes the active delivery, its priority or the approved sequence.
 
-The supervisor must read, before accepting work:
-1. this policy;
-2. [ACTIVE-DELIVERY.md](ACTIVE-DELIVERY.md);
-3. the latest owner-approved portfolio execution control and the target venture's canonical roadmap/handoff.
+The single source of truth is portfolio/active-delivery.yml. The Markdown board is a generated read model and must not be edited manually. Validate and regenerate with:
 
-Priority order comes from the latest owner-approved portfolio/project records. This policy does not silently rewrite those priorities. If records conflict or are stale, the supervisor must report the conflict and ask the Founder; it must not invent a new sequence.
+    python scripts/portfolio_governance.py --check
+    python scripts/portfolio_governance.py --write
+    python -m unittest discover -s tests -p "test_portfolio_governance.py" -v
 
-A casual idea, brainstorm, question, tool suggestion, research result, or request to “look into” something is **not** a priority change.
+Before accepting work, every supervisor reads this policy, the YAML, the generated board and the target venture's canonical README, roadmap and latest handoff.
+
+If records conflict or are stale, report the conflict and ask the Founder; do not invent a sequence. A casual idea, brainstorm, question, tool suggestion or research result is not a priority change.
 
 ## 3. Mandatory request gate
 
-Before starting any new task, branch, issue, PR, implementation, tool installation, integration or experiment, the supervisor must classify it:
+Classify every new task before acting:
 
-- **IN-SCOPE:** directly required to complete the active delivery and its acceptance criteria.
-- **CAPTURE-ONLY:** useful idea that is not required for the active delivery.
-- **URGENT-EXCEPTION:** immediate security incident, data loss/corruption, production outage, legal/compliance deadline or comparable material threat.
-- **OWNER-REPRIORITIZATION:** explicit instruction from the Founder to replace or interrupt the active delivery.
+- IN-SCOPE: directly required by the active delivery or explicitly authorized bounded supporting governance work.
+- CAPTURE-ONLY: useful idea not required now; preserve it without implementation.
+- URGENT-EXCEPTION: immediate security incident, data loss/corruption, production outage, legal/compliance deadline or comparable material threat.
+- OWNER-REPRIORITIZATION: explicit Founder instruction to replace or interrupt the active delivery.
 
-Only IN-SCOPE work may proceed under the active delivery's existing authorization. CAPTURE-ONLY work is recorded but not started. URGENT-EXCEPTION work is escalated immediately and limited to containment/necessary response. OWNER-REPRIORITIZATION requires the trade-off and new active delivery to be recorded.
+Only IN-SCOPE work may proceed under its authorization. CAPTURE-ONLY does not create an issue, branch, PR, estimate or deadline automatically. URGENT-EXCEPTION is escalated and limited to necessary response. OWNER-REPRIORITIZATION requires the trade-off and new active delivery to be recorded.
 
-Do not treat a broad request, enthusiasm, repeated discussion, or an agent's recommendation as authorization to switch.
+## 4. Idea capture
 
-## 4. Required response when a new idea appears
+Use FUTURE-IDEA-REGISTER.md as a parking lot, not a task queue. Capture only title/venture, problem, source/evidence, expected value and why it is not required now. Default state is CAPTURED. Do not create an issue, branch, PR, estimate, deadline or implementation plan automatically. Promote at most one idea after active delivery acceptance and explicit owner approval.
 
-The supervisor should be direct and should not argue, over-plan or create extra ceremony. Use this response pattern:
+## 5. Delivery completion gate
 
-> “Essa ideia pode ser válida, mas está fora da entrega ativa **[ID — nome]**. Vou registrá-la como **CAPTURED** no registro de ideias, sem abrir issue, branch, PR ou implementação. A prioridade continua sendo **[entrega ativa]**. Retomamos essa ideia somente depois de concluir a entrega atual ou se você decidir explicitamente trocar a prioridade.”
+A delivery is not DONE merely because code was written, tests passed, a PR was opened/merged or documentation was created. Record applicable gates as PASS, PARTIAL, BLOCKED or NOT RUN:
 
-If the request is ambiguous, ask only whether the Founder is proposing an idea for later or explicitly changing the active delivery. Do not ask when the instruction is clearly capture-only.
+1. Approved implementation scope.
+2. Relevant tests and regression checks with exact evidence.
+3. Integration and persistence/recovery checks where required.
+4. Reproducible end-to-end demonstration using synthetic or authorized data.
+5. Security, permissions, licensing and operational checks.
+6. Known limitations, rollback/recovery and handoff.
+7. Owner/reviewer acceptance.
+8. Commercial validation, or explicit NOT APPLICABLE.
 
-## 5. How the Founder changes focus
+After acceptance, update the YAML to DONE and propose the next already-approved delivery. Do not start it until the Founder records the transition.
 
-The Founder may interrupt or replace the active delivery at any time. Before doing so, the supervisor must show the consequence in one concise statement:
+## 6. Handoff and session continuity
 
-- current delivery and its exact state;
-- work/evidence that would remain unfinished;
-- proposed new delivery;
-- impact of pausing the current delivery;
-- whether any external dependency or approval would be abandoned.
+Every agent/session reads the canonical YAML before work and leaves a handoff update before stopping. Record active delivery ID/status, task classification, changed files/PRs/commits, exact tests and evidence, approvals, remaining blockers, limitations and exactly one next action. Update the YAML and regenerate the board only when actual portfolio state changes. Never infer hours worked from commits.
 
-Record the decision in [ACTIVE-DELIVERY.md](ACTIVE-DELIVERY.md), including the Founder instruction and date. Then, and only then, release the old WIP slot and activate the new delivery.
+## 7. Progressive enforcement and limitations
 
-An explicit Founder instruction that clearly says to stop/pause the current delivery and start another counts as reprioritization. Brainstorming or asking for an assessment does not.
+GitHub Actions in this repository validates the machine-readable state, the WIP invariant and generated-board synchronization. This first rollout does not technically enforce the policy across every external repository or agent runtime.
 
-## 6. Idea capture without backlog inflation
+Repository-level AGENTS.md files point agents to this policy. Branch protections, required checks, CODEOWNERS and human approval remain effective merge controls. Prompts and Markdown alone are not security boundaries.
 
-Ideas must not be lost, but they must not become an infinite active backlog.
+## 8. Success measure
 
-Use [FUTURE-IDEA-REGISTER.md](FUTURE-IDEA-REGISTER.md) as a **parking lot**, not as a task queue.
-
-For each new idea, capture only:
-- short title and target venture;
-- problem/opportunity in one or two sentences;
-- source/evidence or mark it as an assumption;
-- expected value;
-- why it is not required for the active delivery.
-
-Default status is `CAPTURED`. Do not automatically create an issue, estimate, deadline, branch, PR, implementation plan or acceptance commitment. Do not repeatedly re-rank the parking lot.
-
-At the completion of the active delivery, the Founder and supervisor may review the existing approved priorities and, if useful, promote **at most one** parked idea into a future delivery. Existing approved work takes precedence over speculative ideas unless the Founder decides otherwise.
-
-The innovation-review documents remain the historical record of research. They are not an authorization to implement every idea they contain.
-
-## 7. Delivery completion gate
-
-A delivery is not DONE merely because code was written, tests passed, a PR was opened/merged or documentation was created.
-
-The supervisor must verify the applicable acceptance criteria and record:
-1. implementation completed within approved scope;
-2. relevant tests and regression checks, with exact evidence;
-3. integration and persistence/recovery checks where required;
-4. a reproducible end-to-end demonstration using synthetic or authorized data;
-5. security, permission, licensing and operational checks applicable to the delivery;
-6. known limitations, rollback/recovery and handoff;
-7. owner/reviewer acceptance;
-8. commercial validation or an explicit statement that it is not applicable to this delivery.
-
-Report each gate as `PASS`, `PARTIAL`, `BLOCKED` or `NOT RUN`. Never turn missing evidence into PASS. After the delivery is accepted, update [ACTIVE-DELIVERY.md](ACTIVE-DELIVERY.md) to DONE and propose the next already-approved delivery; do not start it until the Founder/supervisor transition is recorded.
-
-## 8. Current active delivery
-
-The current focus is recorded separately in [ACTIVE-DELIVERY.md](ACTIVE-DELIVERY.md). On the effective date of this policy, it is the existing ICS Opportunity Radar homologation/review path, including the pending Manus independent audit and the PR #44/PR #49 dependency. No new feature or unrelated venture delivery may displace it while the audit is pending.
-
-This statement records the current focus; it does not change PR states, authorize a merge, or grant new external API permissions.
-
-## 9. Exceptions and guardrails
-
-Only the following may justify immediate interruption:
-- active security incident or suspected credential compromise;
-- data loss, corruption or imminent irreversible damage;
-- production outage affecting users;
-- legal/compliance deadline or immediate material risk;
-- explicit Founder reprioritization.
-
-A supervisor may recommend an exception but cannot silently change the roadmap. Stop unrelated writes while escalating.
-
-This is a work-prioritization policy, not a security boundary. Prompts and Markdown do not replace repository permissions, code-enforced authorization, protected branches or explicit human approvals.
-
-## 10. Success measure
-
-The portfolio succeeds by completing accepted deliveries and proving user, operational or commercial value—not by the number of ideas, tools, branches, PRs, commits or documents produced.
-
-The supervisor's job is to protect the Founder's focus, preserve useful ideas without activating them, and repeatedly bring execution back to the one approved delivery.
+Success is measured by accepted deliveries and demonstrated user, operational or commercial value—not by ideas, tools, branches, PRs, commits or documents.

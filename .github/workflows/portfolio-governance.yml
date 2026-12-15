@@ -1,0 +1,34 @@
+name: Portfolio Governance Validation
+
+on:
+  pull_request:
+    paths:
+      - "portfolio/active-delivery.yml"
+      - "portfolio/EXECUTION_BOARD.md"
+      - "scripts/portfolio_governance.py"
+      - "tests/test_portfolio_governance.py"
+      - ".github/workflows/portfolio-governance.yml"
+  push:
+    branches: [main]
+    paths:
+      - "portfolio/active-delivery.yml"
+      - "portfolio/EXECUTION_BOARD.md"
+      - "scripts/portfolio_governance.py"
+      - "tests/test_portfolio_governance.py"
+      - ".github/workflows/portfolio-governance.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Validate canonical state and generated board
+        run: python scripts/portfolio_governance.py --check
+      - name: Run governance unit tests
+        run: python -m unittest discover -s tests -p "test_portfolio_governance.py" -v

@@ -2,16 +2,23 @@
 
 Before accepting or starting any portfolio-related task:
 
-1. Read `portfolio/FOCUS-LOCK-AND-DELIVERY-CONTROL.md`.
-2. Read `portfolio/ACTIVE-DELIVERY.md`.
-3. Check the latest approved project priority and the target venture's canonical roadmap.
+1. Read portfolio/FOCUS-LOCK-AND-DELIVERY-CONTROL.md.
+2. Read the canonical state portfolio/active-delivery.yml.
+3. Read the generated board portfolio/EXECUTION_BOARD.md.
+4. Check the target venture's canonical README, roadmap and latest handoff.
 
-**Portfolio WIP is 1 principal delivery.** Do not switch projects, open unrelated issues/branches/PRs, install tools, expand architecture or begin speculative implementation while the active delivery is ACTIVE, WAITING_EXTERNAL or BLOCKED.
+Portfolio WIP is one principal delivery. Do not switch projects, open unrelated issues/branches/PRs, install tools, expand architecture or begin speculative implementation while the active delivery is ACTIVE, WAITING_EXTERNAL or BLOCKED.
 
-When a new idea appears, record it only in `portfolio/FUTURE-IDEA-REGISTER.md` as CAPTURED. Do not create an implementation task or treat a research document as authorization.
+The YAML is the only authoritative execution state. The Markdown board is generated; never edit it directly. Run the governance validator and unit tests after state changes.
 
-If a request is outside the active delivery, explain briefly that it is being preserved for later and return to the active delivery. Only the Founder may explicitly reprioritize. If asked to switch, state what will be paused and the trade-off before recording the transition.
+For every request, state the active delivery ID/status, classify it as IN-SCOPE, CAPTURE-ONLY, URGENT-EXCEPTION or OWNER-REPRIORITIZATION, and identify the one next action.
 
-Urgent security incidents, data loss/corruption, production outages and immediate legal/compliance risks must be escalated.
+A Founder-authorized bounded governance maintenance task may proceed as supporting work only when the canonical YAML records that it does not replace the active delivery, release WIP or authorize a merge.
 
-Do not claim the AVP runtime enforces this policy automatically. Markdown instructions guide agent behavior; actual permissions remain governed by repository controls and code-enforced authorization.
+When a new idea appears, record it only in portfolio/FUTURE-IDEA-REGISTER.md as CAPTURED. Do not create an implementation task, issue, branch or PR automatically.
+
+Only the Founder may reprioritize. Before switching, state what will be paused and the trade-off, then record the decision in YAML. Escalate urgent security incidents, data loss/corruption, production outages and immediate legal/compliance risks.
+
+At session end, update the canonical state only when supported by evidence and leave a handoff with changed files/PRs/commits, tests, limitations, approvals and exactly one next action.
+
+Do not claim the AVC runtime or Markdown instructions technically enforce this policy. Actual merge controls require repository permissions, branch protection, required checks and human approvals.
