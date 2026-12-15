@@ -13,7 +13,7 @@ Generated from portfolio/active-delivery.yml. Edit the YAML source, not this fil
 - **Status:** ACTIVE
 - **Objective:** Complete the approved remediation and homologation of Opportunity Radar 001, preserve the independent Gate Hardening PR, and obtain explicit owner acceptance.
 - **Effort target:** 18 hours / 3 days; not a calendar deadline.
-- **Next action:** Inspect the latest PR #49 head and map the four approved remediations to the Manus findings; verify each correction before opening further scope.
+- **Next action:** Inspect the latest PR #49 head and audit evidence; map the four approved remediations to the Manus findings and verify each correction before opening further scope.
 
 ## Evidence
 
