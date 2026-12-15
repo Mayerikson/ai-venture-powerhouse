@@ -40,7 +40,7 @@
       "repository": "Mayerikson/intelligence-commerce-studio",
       "priority": "P0",
       "status": "ACTIVE",
-      "status_reason": "Explicit Founder reprioritization approved 2026-12-15. The prior three-day emergency preparation is treated as a bounded manual commercial experiment already launched; the 15-day software delivery now targets a complete assisted commercial vertical slice and readiness for 2027-01-02.",
+      "status_reason": "Founder-approved reprioritization remains active. Foundation reconciliation and current-head hosted CI verification completed on 2026-12-15; Product Intelligence intake is partial, with original product identities still unresolved.",
       "objective": "Deliver an evidence-backed, human-approved ICS commercial workflow from the owner's already selected products through product intelligence, content preparation, approval, distribution draft/manual fallback and affiliate outcome reconciliation.",
       "deadline": {
         "type": "calendar_window",
@@ -94,16 +94,6 @@
           "state": "OPEN_P0_OWNER_APPROVED"
         },
         {
-          "item": "Opportunity Radar PR #49",
-          "url": "https://github.com/Mayerikson/intelligence-commerce-studio/pull/49",
-          "state": "OPEN_DRAFT; 37 commits; 7 commits behind main at audit; CI reported PASS; no formal review; no merge authorized"
-        },
-        {
-          "item": "Gate Hardening PR #44",
-          "url": "https://github.com/Mayerikson/intelligence-commerce-studio/pull/44",
-          "state": "OPEN_DRAFT; 2 commits; 9 commits behind main at audit; no formal review; preserve independent"
-        },
-        {
           "item": "Affiliate Engine prior PR #25",
           "url": "https://github.com/Mayerikson/intelligence-commerce-studio/pull/25",
           "state": "OPEN_DRAFT_STALE; 8 commits ahead and 47 behind main at audit; inspect selectively, never merge blindly"
@@ -122,14 +112,33 @@
           "item": "Owner-reported WhatsApp experiment",
           "url": null,
           "state": "RUNNING_15_DAY_MANUAL_EXPERIMENT; owner-reported on 2026-12-15; detailed outcome and exact run dates pending"
+        },
+        {
+          "item": "Opportunity Radar PR #49",
+          "url": "https://github.com/Mayerikson/intelligence-commerce-studio/pull/49",
+          "state": "OPEN_DRAFT; current head 01f02c3c; 57 commits ahead and 0 behind main; both offline workflows PASS on current head; no merge; native Win10/11 current-head validation pending"
+        },
+        {
+          "item": "Gate Hardening PR #44",
+          "url": "https://github.com/Mayerikson/intelligence-commerce-studio/pull/44",
+          "state": "OPEN_DRAFT; unchanged at head 336fe263; independent; no merge"
+        },
+        {
+          "item": "Product Intelligence intake PR #53",
+          "url": "https://github.com/Mayerikson/intelligence-commerce-studio/pull/53",
+          "state": "MERGED INTO PR #49 FEATURE BRANCH ONLY; strict XLSX/CSV intake, preview/confirmation and shared Studio import service; not merged to main"
+        },
+        {
+          "item": "Recovered campaign source artifacts",
+          "url": null,
+          "state": "FOUND IN LIBRARY; six original affiliate-link records preserved; names and destination identities unresolved; category provisional; price/commission/seller UNKNOWN; conflicting schedules retained separately"
         }
       ],
       "pending_verification": [
-        "Inspect PR #49 current head and verify each of the four owner-authorized Manus corrections; do not assume they are implemented.",
-        "Reconcile PR #49 and PR #44 against current main without rewriting history or changing #44.",
-        "Obtain native Windows 10/11 validation; Windows Server 2025 CI is not equivalent.",
-        "Inspect the already selected product records and import them with evidence; do not reselect by default.",
-        "Validate real input formats (individual, batch, CSV and spreadsheet) against owner data.",
+        "Obtain native Windows 10/11 ACL validation for the current PR #49 head; earlier Windows 10 evidence belongs to a prior tested snapshot and Windows 11 remains NOT_RUN.",
+        "Resolve and verify the destination listing identity for each of the six existing affiliate links using authorized, accessible paths; do not infer or replace the selected products.",
+        "Implement a non-destructive campaign-intake adapter that preserves marketplace, original affiliate URL, campaign assignment/date, and source provenance while retaining unknown product fields as UNKNOWN.",
+        "Validate the source campaign workbook and simplified schedule separately; preserve both and resolve schedule conflicts from owner/source records rather than assumptions.",
         "Verify OpenPost deployment, license, security, API capability and free-tier capacity before any integration; keep manual fallback.",
         "Record actual WhatsApp experiment results when the 15-day run completes.",
         "Complete end-to-end tests, backup/restore and readiness report before 2027-01-02."
@@ -155,26 +164,26 @@
         }
       ],
       "next_action": {
-        "description": "Start Day 1 by reconciling PR #49 and PR #44 against current main, verifying the four authorized corrections and preserving PR #44; then map existing ICS services and the owner's already selected product data before implementation.",
+        "description": "Implement and test a non-destructive Product Intelligence campaign-intake path for the six existing unresolved affiliate-link records, preserving each original link, marketplace, campaign assignment/date and source provenance; keep unresolved listing identity, name, category, price and commission as UNKNOWN and block catalog promotion until each destination is verified.",
         "owner": "Implementation agent under Founder authorization",
         "status": "READY"
       },
       "acceptance_gates": [
         {
-          "gate": "PR #49 audit corrections mapped to findings and verified; PR #44 preserved",
-          "status": "NOT_STARTED"
+          "gate": "Four authorized PR #49 remediation areas present and verified by current-head hosted CI; PR #44 preserved",
+          "status": "PASS — current PR #49 head 01f02c3c; both offline workflows passed; PR #44 head unchanged"
         },
         {
-          "gate": "Native Windows 10/11 ACL validation",
-          "status": "NOT_RUN"
+          "gate": "Native Windows 10/11 ACL validation on current PR #49 head",
+          "status": "PARTIAL — earlier Windows 10 snapshot only; current head and Windows 11 NOT_RUN"
         },
         {
           "gate": "Existing selected products imported with provenance and no destructive deduplication",
-          "status": "NOT_STARTED"
+          "status": "BLOCKED_IDENTITY — six source links recovered; listing names/destinations unresolved; no real catalog import"
         },
         {
           "gate": "Product Intelligence intake and deterministic score/evidence handling",
-          "status": "NOT_STARTED"
+          "status": "PARTIAL — generic XLSX/CSV intake implemented and CI-tested; campaign-source adapter pending"
         },
         {
           "gate": "Sourced, versioned content package with claims and asset provenance",
