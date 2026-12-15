@@ -142,16 +142,21 @@
           "item": "Owner-reported WhatsApp experiment",
           "url": null,
           "state": "RUNNING_15_DAY_MANUAL_EXPERIMENT; preserve; exact dates/results not independently verified."
+        },
+        {
+          "item": "Original ICS campaign workbook — source intake verified",
+          "url": null,
+          "state": "FOUND_IN_LIBRARY; ICS_Campanha_Afiliados_15-31_Dez_2026.xlsx; SHA-256 d7eaf58ca04f943a868ca55a5b795620e0b310d30bd9af9ec48658cc93a7ac31; 18,547 bytes; six tabs; six affiliate source links (4 Mercado Livre, 2 Amazon); 17 schedule rows; 1 Amazon Beauty ranking reference (not a product). All six product names, prices, commission percentages and sellers blank; category is provisional 'Beleza (confirmar)'. No product identities resolved and no catalog promotion authorized. A second 'Plano Simples' workbook has a different 3-post/week schedule and same six short links; preserve both schedules as conflicting source artifacts pending owner decision."
         }
       ],
       "pending_verification": [
-        "Reconcile the current GitHub state of PR #49 and #44 with the explicit Issue #51 no-merge decision; identify the merge actor/time and record the disposition without attempting an unapproved revert.",
-        "Complete the remaining Windows ACL and P3 smoke evidence gaps; native Windows 10 test snapshot is divergent from main and Windows 11 remains NOT_RUN.",
-        "Run the original campaign workbook through preview/confirmation in the actual ICS runtime; verify six source-link records and 17 schedule rows persist with zero catalog products created. Current status: BLOCKED_RUNTIME_ACCESS; do not use production data or infer identities.",
-        "Import the already-selected products and checked affiliate links with provenance; do not reselect products. Keep unknown product identity, seller, price, stock, eligibility and commission as UNKNOWN until direct evidence is available.",
-        "Proceed through Content Engine, version-bound human approval, draft/manual distribution fallback and affiliate result reconciliation according to the approved 15-day plan; no autonomous publication, DMs, purchases or account changes.",
-        "Preserve the running 15-day WhatsApp experiment and reconcile its actual results when available.",
-        "Complete regression, backup/restore, end-to-end evidence and the 2027-01-02 readiness report; obtain explicit Founder acceptance."
+        "Reconcile unexpected CLOSED/MERGED states of PR #49/#44 against explicit Issue #51 no-merge decision; inspect merge commit/actor and record disposition without unapproved revert.",
+        "Complete remaining Windows ACL and P3 smoke-evidence gaps; Windows 10 test snapshot is divergent from main; Windows 11 remains NOT_RUN.",
+        "Run the original six-tab campaign workbook through the existing campaign_import parser and preview/confirmation path in the actual ICS runtime. Expected non-destructive result: six campaign_product_source records, 17 campaign_schedule_source records, one ranking reference; zero product catalog promotions. Runtime import remains NOT_RUN/BLOCKED_RUNTIME_ACCESS.",
+        "Resolve the conflict between the 17-day daily rotation workbook and the simpler Monday/Wednesday/Friday schedule before treating either as the active publishing calendar; preserve both original artifacts.",
+        "Resolve each shortened affiliate URL to a verified destination using permitted/manual verification; keep product identity, seller, price, stock, eligibility and commission UNKNOWN until directly evidenced. Do not reselect products.",
+        "Preserve the existing 15-day WhatsApp experiment; capture its actual posts/results when available without restarting it.",
+        "Continue Workstream B Product Intelligence with the six existing source records; proceed to content only for verified identities and authorized channels. Obtain explicit approval for any public publication, DMs, purchases, spending or account changes."
       ],
       "linked_pull_requests": [
         {
@@ -186,7 +191,7 @@
         }
       ],
       "next_action": {
-        "description": "Reconcile the unexpected merged states of PR #49/#44 against Issue #51, then continue Workstream A/Product Intelligence with the already-selected products and preserve the WhatsApp experiment; do not reselect products or start a separate infrastructure delivery.",
+        "description": "Run the recovered original six-tab workbook through the existing campaign intake preview in the actual ICS runtime, confirm six source links plus 17 schedule rows are preserved with zero catalog promotions, and surface the conflicting simple schedule without silently choosing one.",
         "owner": "Implementation agent under Founder authorization",
         "status": "READY"
       },
@@ -217,7 +222,7 @@
         },
         {
           "gate": "Product Intelligence — selected products imported with provenance",
-          "status": "BLOCKED_RUNTIME_ACCESS — intake implementation exists; original workbook and owner-selected products not yet imported into actual runtime; preserve UNKNOWN fields."
+          "status": "PARTIAL — original workbook recovered and structurally inspected; six source links/17 schedule rows are known, but product identities are blank and the workbook has not yet been imported into the actual runtime. Expected import is source-only/candidate-blocked with zero catalog promotions."
         },
         {
           "gate": "Sourced, versioned content package with claims and asset provenance",
