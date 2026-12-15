@@ -40,8 +40,8 @@
       "repository": "Mayerikson/intelligence-commerce-studio",
       "priority": "P0",
       "status": "ACTIVE",
-      "status_reason": "Manus audit received as READY WITH CONDITIONS (three P2 and one P3). Owner authorized four proposed corrections and approved the exact Windows ACL policy. The latest remote PR #49 head has not yet been verified to contain the four newly authorized remediations.",
-      "objective": "Complete the approved remediation and homologation of Opportunity Radar 001, preserve the independent Gate Hardening PR, and obtain explicit owner acceptance.",
+      "status_reason": "The Opportunity Radar (#49) and independent Gate Hardening (#44) PRs are now closed as merged on 2026-12-15, contrary to the earlier recorded Draft/no-merge state. Their integration is factual repository state, not owner acceptance. Offline CI is reported PASS; Windows 10 evidence is recorded on a local tested snapshot, but exact provenance to the merged PR head still requires reconciliation. Windows 11 remains NOT_RUN. The Manus audit artifact is not linked in the canonical record, so exact one-to-one mapping of all four approved remediations remains PARTIAL. Campaign Source Intake #56 is also merged. Keep this delivery active until evidence traceability, end-to-end owner demonstration and explicit Founder acceptance are recorded.",
+      "objective": "Reconcile the merged Opportunity Radar, Gate Hardening and Campaign Source Intake work against their approved acceptance criteria, preserve the zero-cost/offline boundary, and obtain explicit owner acceptance before opening the next principal delivery.",
       "deadline": {
         "type": "effort_target_not_calendar_deadline",
         "target_hours": 18,
@@ -58,10 +58,9 @@
           "Update evidence, handoff and acceptance records for this same delivery."
         ],
         "prohibited": [
-          "Merge PR #49 or PR #44 without later explicit owner approval.",
-          "Modify PR #44 as part of the #49 remediation.",
           "Enable real external providers, LIVE01, Telegram, cloud deployment, paid services, spending or publication.",
-          "Start unrelated features or another principal delivery."
+          "Start the hybrid infrastructure delivery or another principal delivery before this delivery is accepted and the Founder records the WIP transition.",
+          "Perform additional merges, change active priority, or expand scope without the required explicit owner approval."
         ]
       },
       "owner_decisions": [
@@ -78,79 +77,93 @@
         {
           "item": "Opportunity Radar PR #49",
           "url": "https://github.com/Mayerikson/intelligence-commerce-studio/pull/49",
-          "state": "OPEN_DRAFT",
-          "verified_head": "c9f6b95082b648798da1c4ac302f162dc51d32a0"
+          "state": "CLOSED_MERGED_2026-12-15; Windows 10 evidence recorded separately; exact tested-SHA-to-merge provenance still to reconcile."
         },
         {
           "item": "Gate Hardening PR #44",
           "url": "https://github.com/Mayerikson/intelligence-commerce-studio/pull/44",
-          "state": "OPEN_DRAFT_UNCHANGED",
-          "verified_head": "336fe2636bc3d5404c9a94abb45923f8083af5c6"
+          "state": "CLOSED_MERGED_2026-12-15; technical offline report AC01–AC08 PASS; independent review and LIVE01 NOT_RUN."
+        },
+        {
+          "item": "Campaign Source Intake PR #56",
+          "url": "https://github.com/Mayerikson/intelligence-commerce-studio/pull/56",
+          "state": "CLOSED_MERGED_2026-12-15; four hosted CI jobs PASS; original workbook import into operational database NOT_RUN."
         },
         {
           "item": "Manus audit",
           "url": null,
-          "state": "READY_WITH_CONDITIONS; three P2 and one P3; report artifact URL not yet linked in central record."
+          "state": "READY_WITH_CONDITIONS; three P2 and one P3. Exact report artifact is not linked; one-to-one remediation mapping remains PARTIAL."
         },
         {
-          "item": "PR #49 complete offline CI",
+          "item": "Opportunity Radar offline CI",
           "url": "https://github.com/Mayerikson/intelligence-commerce-studio/actions/runs/49571538674",
-          "state": "PASS_REPORTED_IN_PR; Linux 172 tests and Windows 175 tests; runner Windows Server 2025, not native operator Windows 10/11."
+          "state": "PASS_REPORTED_IN_PR; 172 Linux / 175 Windows tests, integration, restart/restore and unauthenticated Streamlit smoke."
         },
         {
-          "item": "Market Intelligence offline CI",
-          "url": "https://github.com/Mayerikson/intelligence-commerce-studio/actions/runs/49571538628",
-          "state": "PASS_REPORTED_IN_PR"
+          "item": "Gate Hardening offline CI",
+          "url": "https://github.com/Mayerikson/intelligence-commerce-studio/actions/runs/49199857856",
+          "state": "PASS_REPORTED_IN_PR; 161 tests per platform; AC01–AC08 technical offline PASS."
+        },
+        {
+          "item": "Windows 10 native evidence",
+          "url": "https://github.com/Mayerikson/intelligence-commerce-studio/blob/feat/opportunity-radar-001-local-mvp/docs/validation/evidence/ics-affiliate-001/windows-10-2026-12-15.md",
+          "state": "175/175 tests and integration/smoke PASS; isolated ACL verifier checks TRUE. Evidence reports local tested SHA 0297fe90...; exact correspondence to merged PR head must be reconciled. Windows 11 NOT_RUN."
         }
       ],
       "pending_verification": [
-        "Confirm the four approved remediations are present in the latest remote PR #49 head and map each to an audit finding.",
-        "Reverify exact ACL behavior and tests after remediation.",
-        "Obtain native Windows 10/11 operator-machine validation; do not substitute Windows Server 2025 CI.",
-        "Record reproducible end-to-end demonstration and final owner acceptance."
+        "Link the original Manus audit artifact and map each of its four approved corrections to a specific merged implementation and regression test; do not infer completion from PR merge alone.",
+        "Reconcile the Windows 10 tested snapshot SHA 0297fe90... and evidence commit e7994eaf... with the actual merged PR #49 head; retain Windows 11 as NOT_RUN.",
+        "Record an owner-facing end-to-end demonstration of authenticated local startup, workbook preview/import into the intended operational database, and audit/history behavior; original workbook import remains NOT RUN.",
+        "Obtain explicit Founder acceptance of ICS-OR-001-HOMOLOGATION. Only after acceptance, request/record the WIP transition to hybrid infrastructure."
       ],
       "linked_pull_requests": [
         {
           "repository": "Mayerikson/intelligence-commerce-studio",
           "number": 49,
           "role": "Opportunity Radar local/offline MVP",
-          "required_state": "OPEN_DRAFT; no merge without explicit owner approval"
+          "required_state": "CLOSED_MERGED; verify exact merged SHA/evidence provenance; no further changes without approval."
         },
         {
           "repository": "Mayerikson/intelligence-commerce-studio",
           "number": 44,
           "role": "Independent Gate Hardening",
-          "required_state": "OPEN_DRAFT; unchanged and separate"
+          "required_state": "CLOSED_MERGED; technical offline report PASS; independent review/LIVE01 remain separate."
+        },
+        {
+          "repository": "Mayerikson/intelligence-commerce-studio",
+          "number": 56,
+          "role": "Campaign Source Intake on current mainline",
+          "required_state": "CLOSED_MERGED; hosted Linux/Windows CI PASS; original workbook runtime import NOT RUN."
         }
       ],
       "next_action": {
-        "description": "Inspect the latest PR #49 head and audit evidence; map the four approved remediations to the Manus findings and verify each correction before opening further scope.",
+        "description": "Reconcile the four Manus audit findings and Windows 10 tested SHA against the merged #49 code, then record the authenticated end-to-end workbook-import demonstration and request explicit Founder acceptance; do not start hybrid infrastructure yet.",
         "owner": "Implementation agent under Founder authorization",
         "status": "READY"
       },
       "acceptance_gates": [
         {
-          "gate": "Four audit remediations",
-          "status": "NOT_VERIFIED"
+          "gate": "Four audit remediations mapped to Manus findings and tests",
+          "status": "PARTIAL — merged implementation exists; exact audit artifact/mapping not linked"
         },
         {
-          "gate": "Exact ACL policy and regression tests",
-          "status": "PASS_REPORTED; reverify after remediation"
+          "gate": "Exact Windows ACL policy and regression tests",
+          "status": "PASS_REPORTED — CI and Windows 10 verifier checks TRUE; raw SDDL/ACE evidence not captured in the Windows report"
         },
         {
-          "gate": "Linux and Windows CI",
-          "status": "PASS_REPORTED; rerun after remediation"
+          "gate": "Linux and Windows hosted offline CI",
+          "status": "PASS — #49 and #44 reports; #56 four hosted jobs PASS"
         },
         {
-          "gate": "Native Windows 10/11 operator validation",
-          "status": "NOT_RUN"
+          "gate": "Native Windows 10/11 validation",
+          "status": "PARTIAL — Windows 10 report PASS on local snapshot; exact merged-SHA provenance pending; Windows 11 NOT_RUN"
         },
         {
-          "gate": "End-to-end demonstration and handoff",
-          "status": "NOT_VERIFIED"
+          "gate": "Authenticated end-to-end owner demonstration and original workbook import",
+          "status": "NOT_VERIFIED — unauthenticated smoke PASS; operational workbook import NOT_RUN"
         },
         {
-          "gate": "Owner acceptance",
+          "gate": "Founder acceptance",
           "status": "PENDING"
         }
       ],
