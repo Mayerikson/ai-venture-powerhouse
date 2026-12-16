@@ -1,7 +1,7 @@
 # Reconciliação Git local × GitHub — Biblr e ICS
 **Data de corte:** 16/12/2026  
 **Repositório central desta documentação:** [AI Venture Powerhouse](https://github.com/Mayerikson/ai-venture-powerhouse)  
-**Escopo desta página:** exclusivamente Biblr e Intelligence Commerce Studio (ICS). PIA e AVP não foram auditados localmente nesta etapa.  
+**Escopo desta página:** auditoria consolidada dos quatro repositórios — Biblr, ICS, PIA e AVP. A coleta local foi fornecida pelo usuário via CMD; as consultas de branches, PRs e comparações remotas foram realizadas no GitHub.  
 **Natureza:** consolidação das evidências já coletadas no chat/CMD e consultas read-only ao GitHub. Não é uma declaração de sincronização concluída.
 
 ## 1. Resumo executivo
@@ -145,7 +145,87 @@ Links canônicos:
 - [Pull requests](https://github.com/Mayerikson/intelligence-commerce-studio/pulls)
 - [Issues](https://github.com/Mayerikson/intelligence-commerce-studio/issues)
 
-## 4. O que está confirmado e o que não está
+## 4. PIA — evidências locais e remotas
+
+### 4.1 Checkout e referências
+
+Caminho informado: `C:\\Users\\Mayerikson\\Portfolio-Intelligence-Agent`
+
+| Verificação | Resultado |
+|---|---|
+| Remote origin | `https://github.com/Mayerikson/Portfolio-Intelligence-Agent.git` |
+| Branch atual | `docs/pia-s3-spec-and-validation` |
+| HEAD local | `d5b3acddf05b9b49cd4ed563048a0527adc395f6` |
+| main local | `c9b3c0bed169c71e25f2a34ad2ce1c079ce64705` |
+| origin/main local | `c9b3c0bed169c71e25f2a34ad2ce1c079ce64705` |
+| main real no GitHub | `6100d0197c173f88d5abf1a23daedfaeef5ff42c` |
+| Status local | Limpo; upstream indica `+0 -0` contra tracking local |
+| Worktrees | Uma |
+
+Comparações GitHub: a `main` local está 8 commits atrás da `main` remota; a branch atual está 7 commits atrás da `main` remota. O commit `d5b3acd` já foi incorporado ao histórico remoto pela PR #37. Portanto, a branch atual não contém commits exclusivos em relação à `main` remota.
+
+### 4.2 Branches locais
+
+Foram identificadas nove branches locais. Os nove SHAs locais foram comparados diretamente com os respectivos heads remotos, e todos coincidem exatamente:
+
+| Branch | SHA local e remoto | Resultado |
+|---|---|---|
+| `docs/pia-adr-011-supervisor-role` | `4011b6959571e85656a25547bfccf1ce8a5fb130` | Igual |
+| `docs/pia-s1-19-identity-gate` | `8964c126feb2e5b6f7daaf44c641ecc46083f03d` | Igual |
+| `docs/pia-s3-spec-and-validation` | `d5b3acddf05b9b49cd4ed563048a0527adc395f6` | Igual |
+| `feat/pia-s1-20-auth-session` | `6bb9934559e50834be6c1300d0fece6465238884` | Igual |
+| `feat/pia-s1-21-policy-layer` | `6fa4a06dbe0cf4725b41d0d121f60cf1d65a271c` | Igual |
+| `feat/pia-s1-22-audit-trail` | `145351359e427b887aafe83bcb01c0e2160f33c6` | Igual |
+| `feat/pia-s2-23-catalog` | `ade0fe0767e21cc0cdcfd2beb6daa9fe1f64550b` | Igual |
+| `fix/pia-s0-hardening-18` | `c4026a5869d0f01340998ac79a28d05662e6d22b` | Igual |
+| `fix/pia-test-typing` | `988a80e793c3edddd192fa8e029490d0cfd92538` | Igual |
+
+**Conclusão:** as nove branches locais verificadas estão publicadas no GitHub e seus heads coincidem. A pendência é a referência `main` local desatualizada, não a republicação dessas branches.
+
+### 4.3 PRs e Issues
+
+Na consulta realizada foram identificadas quatro PRs abertas: #34, #40, #41 e #42. A #41 e a #42 estavam em Draft; a #41 contém o trabalho de hardening PostgreSQL e auditoria S0–S2, com homologação PostgreSQL ainda pendente segundo a evidência de CI examinada anteriormente. A consulta retornou zero Issues abertas naquele momento.
+
+Links: [PIA](https://github.com/Mayerikson/Portfolio-Intelligence-Agent), [PRs](https://github.com/Mayerikson/Portfolio-Intelligence-Agent/pulls), [Issues](https://github.com/Mayerikson/Portfolio-Intelligence-Agent/issues).
+
+## 5. AVP — evidências locais e remotas
+
+### 5.1 Checkout e referências
+
+Caminho informado: `C:\\Users\\Mayerikson\\ai-venture-powerhouse`
+
+| Verificação | Resultado |
+|---|---|
+| Remote origin | `https://github.com/Mayerikson/ai-venture-powerhouse.git` |
+| Branch atual | `docs/pia-supervisor-registry` |
+| HEAD local | `46b8db83d0e8a6d349ac368635611527c582994b` |
+| main local | `c7f1291287da4075ad1ab4b8e55168d5023f0161` |
+| origin/main local | `c7f1291287da4075ad1ab4b8e55168d5023f0161` |
+| main real no GitHub | `4447011a99cc1465d287eb37353468136ff3e90a` |
+| Status local | Limpo; upstream indica `+0 -0` contra tracking local |
+| Worktrees | Uma |
+
+Comparações GitHub: a `main` local está 70 commits atrás da `main` remota; a branch atual está 69 commits atrás da `main` remota. Ambas são ancestrais da `main` remota e não possuem commits exclusivos em relação a ela. A branch `docs/pia-supervisor-registry` também foi conferida diretamente: seu head remoto é exatamente `46b8db83d0e8a6d349ac368635611527c582994b`.
+
+A comparação local `main...HEAD` retornou `0 1`: a branch atual tem um commit além da `main` local, alterando `agent-registry/PIA-SUPERVISOR.md`. Esse commit corresponde à PR #6, já mesclada em 12/12/2026, e está contido no histórico remoto atual.
+
+### 5.2 Branches e PRs
+
+Foram identificadas duas branches locais (`main` e `docs/pia-supervisor-registry`) e 22 branches remotas na consulta. Portanto, o inventário local não contém todas as branches existentes no servidor; isso não significa perda, pois as branches remotas permanecem no GitHub.
+
+PRs consultadas:
+
+| PR | Assunto | Estado observado |
+|---|---|---|
+| #6 | Registro do supervisor PIA | Mesclada |
+| #17 | Governança e foco de execução | Mesclada |
+| #21 | Auditoria Biblr + ICS | Mesclada em 16/12/2026 |
+| #11 | Continuidade da Fase 7 | Aberta |
+| #12 | Realinhamento de prioridades 2027 | Aberta |
+
+A consulta retornou zero Issues abertas naquele momento. Links: [AVP](https://github.com/Mayerikson/ai-venture-powerhouse), [Branches](https://github.com/Mayerikson/ai-venture-powerhouse/branches), [PRs](https://github.com/Mayerikson/ai-venture-powerhouse/pulls), [Issues](https://github.com/Mayerikson/ai-venture-powerhouse/issues).
+
+## 6. O que está confirmado e o que não está
 
 | Afirmação | Estado | Base |
 |---|---|---|
@@ -161,7 +241,7 @@ Links canônicos:
 | A PR #87 está homologada | NÃO | CI do SHA registrado não foi aprovado integralmente |
 | Repositórios Biblr e ICS foram sincronizados nesta etapa | NÃO | Nenhum fetch/pull/push/reset foi executado como parte desta consolidação |
 
-## 5. Plano seguro de reconciliação local × remoto
+## 7. Plano seguro de reconciliação local × remoto
 
 Executar somente em etapa posterior, checkout por checkout, com autorização e backup:
 
@@ -191,19 +271,19 @@ git log -10 --oneline --decorate
 
 O comando `git fetch` é uma etapa posterior de atualização das referências; não faz parte da coleta read-only estrita acima.
 
-## 6. Próxima sequência de trabalho
+## 8. Próxima sequência de trabalho
 
 1. Concluir a coleta faltante do checkout Biblr em Downloads e identificar sua relação com `C:\Users\Mayerikson\Biblr`.
 2. Fazer fetch controlado e comparação detalhada de Biblr, preservando DSS001 e demais arquivos ignorados.
 3. Fazer fetch controlado nas cinco worktrees ICS e classificar cada uma, sem integrar branches automaticamente.
-4. Registrar um plano de sincronização individual com os SHAs exatos e backups.
-5. Só depois da reconciliação, retornar à entrega prioritária ICS Issue #51. A auditoria não reinicia nem substitui o roadmap de 15 dias.
+4. Fazer fetch controlado no PIA e AVP para atualizar referências de tracking locais, depois comparar cada branch local e decidir individualmente se alguma branch remota precisa ser trazida para o computador. As nove branches do PIA e a branch atual do AVP já tiveram seus heads comparados diretamente com o servidor.
+5. Registrar um plano de sincronização individual com os SHAs exatos e backups. Não usar `reset --hard`, `clean -fdx`, rebase ou merge em lote.\n6. Só depois da reconciliação, retornar à entrega prioritária ICS Issue #51. A auditoria não reinicia nem substitui o roadmap de 15 dias.
 
-## 7. Limites desta página
+## 9. Limites desta página
 
-- Esta página consolida evidências fornecidas e leituras remotas anteriores; não substitui a nova coleta local.
+- Esta página consolida evidências fornecidas e leituras remotas feitas em 16/12/2026; não substitui uma nova coleta caso haja commits posteriores.
 - Os dados locais são provenientes de saídas CMD compartilhadas no chat, não de acesso direto a este computador.
 - Não foram executados testes locais nesta etapa.
-- Não foram alterados os repositórios Biblr ou ICS.
+- Não foram alterados os repositórios de código Biblr, ICS, PIA ou AVP durante as auditorias locais. A documentação central é versionada separadamente no AVP.
 - Não foi feito merge, deploy, publicação, alteração de banco ou operação externa.
-- A página central no AVP é um índice de auditoria; Biblr e ICS continuam sendo os repositórios canônicos de código, issues e PRs.
+- A página central no AVP é o índice de auditoria; cada projeto continua com seu próprio repositório canônico de código, issues e PRs.
