@@ -1,4 +1,4 @@
-# Reconciliação Git local × GitHub — Biblr e ICS
+# Reconciliação Git local × GitHub — Biblr, ICS, PIA e AVP
 **Data de corte:** 16/12/2026  
 **Repositório central desta documentação:** [AI Venture Powerhouse](https://github.com/Mayerikson/ai-venture-powerhouse)  
 **Escopo desta página:** auditoria consolidada dos quatro repositórios — Biblr, ICS, PIA e AVP. A coleta local foi fornecida pelo usuário via CMD; as consultas de branches, PRs e comparações remotas foram realizadas no GitHub.  
@@ -8,12 +8,14 @@
 
 A auditoria encontrou divergências reais entre referências Git locais e os heads remotos do GitHub. O principal risco é confiar em `origin/main` local sem atualizá-la: em ambos os casos há evidência de que a referência de tracking local não representava o head real no servidor no momento da coleta.
 
-**Nenhum repositório foi sincronizado nesta etapa.** Não foram executados fetch, pull, reset, rebase, checkout, push, merge ou limpeza local. A página registra o diagnóstico e define uma sequência segura para reconciliar depois, com backup e comparação antes de qualquer atualização.
+**Nenhum dos quatro repositórios de projeto foi sincronizado nesta etapa.** Foi executado `git fetch origin` no checkout central AVP para atualizar referências remotas locais; isso não integrou alterações à branch de trabalho. Não foram executados pull, reset, rebase, checkout, push, merge ou limpeza local. A documentação central está sendo corrigida nesta branch de auditoria; os repositórios Biblr, ICS e PIA permanecem sem operações de integração nesta etapa.
 
 | Projeto | Evidência local | Head remoto consultado | Diagnóstico |
 |---|---|---|---|
 | Biblr | `C:\Users\Mayerikson\Biblr`: HEAD/main e origin/main local em `a9f2169` | `main` real: `fbc1820` | Referência local atrasada em relação ao servidor; divergência confirmada |
 | ICS | HEAD em `dbc1527`; main local `152405f`; origin/main local `ad230e6` | `main` real: `ed0e48b` | Três referências distintas; tracking local não confiável como prova do head remoto |
+| PIA | HEAD da branch `docs/pia-s3-spec-and-validation` em `d5b3acd`; main local `c9b3c0b` | `main` real: `6100d01` | Main local 8 commits atrás; branch atual 7 commits atrás; nove heads locais comparados e iguais aos remotos |
+| AVP | HEAD da branch `docs/pia-supervisor-registry` em `46b8db8`; main local `c7f1291` | `main` real: `4447011` | Main local 70 commits atrás; branch atual 69 commits atrás; commit da branch já incorporado ao histórico remoto. Branch de auditoria central `85f9278` está 1 commit à frente da main remota |
 
 Os hashes curtos da tabela são abreviações dos SHA completos abaixo. A comparação definitiva de ancestralidade e conteúdo precisa ser refeita após um `git fetch` controlado em cada checkout, sem integrar nada.
 
@@ -101,7 +103,7 @@ A branch atual contém sete arquivos de documentação com diferença em relaç�
 
 ### 3.2 Worktrees observadas
 
-`git worktree list --porcelain` retornou cinco worktrees:
+`git worktree list --porcelain` retornou seis worktrees no total, contando o checkout principal:
 
 | Caminho | HEAD | Estado |
 |---|---|---|
@@ -112,7 +114,7 @@ A branch atual contém sete arquivos de documentação com diferença em relaç�
 | `C:\Users\Mayerikson\ics-pr40-main-homologation` | `ad230e630...` | detached |
 | `C:\Users\Mayerikson\ics-research-evidence-win` | `d663362c...` | detached |
 
-A saída lista cinco caminhos além do checkout principal? **Não:** são cinco worktrees no total, contando o checkout principal. As pastas `ics-kokoro`, `ics-piper-poc` e `.ics-lab` não retornaram como repositórios Git independentes nos comandos fornecidos.
+A listagem contém seis caminhos no total, incluindo o checkout principal. Portanto, a contagem correta é **seis worktrees**, não cinco. As pastas `ics-kokoro`, `ics-piper-poc` e `.ics-lab` não retornaram como repositórios Git independentes nos comandos fornecidos.
 
 ### 3.3 Patch local antigo
 
@@ -234,7 +236,7 @@ A consulta retornou zero Issues abertas naquele momento. Links: [AVP](https://gi
 | Arquivos DSS001 existem no checkout Downloads | CONFIRMADO | `dir /s /b` e hashes SHA-256 fornecidos |
 | Arquivos DSS001 são ignorados por `workspace/` | CONFIRMADO | `git check-ignore -v` |
 | Checkout Downloads é a mesma raiz Git de `C:\Users\Mayerikson\Biblr` | NÃO VERIFICADO | Faltam remote/HEAD/status do checkout Downloads |
-| ICS possui cinco worktrees | CONFIRMADO | `git worktree list --porcelain` |
+| ICS possui seis worktrees no total, incluindo o checkout principal | CONFIRMADO | A tabela de `git worktree list --porcelain` contém seis caminhos distintos |
 | Main remota ICS difere da main local e do tracking local | CONFIRMADO | hashes CMD e `git ls-remote` |
 | Patch antigo pode ser aplicado à branch atual | REFUTADO | `git apply --check` falhou em sete arquivos |
 | Todas as alterações locais ICS estão preservadas em remoto | NÃO VERIFICADO | Falta comparação pós-fetch por worktree e branch |
@@ -275,15 +277,16 @@ O comando `git fetch` é uma etapa posterior de atualização das referências; 
 
 1. Concluir a coleta faltante do checkout Biblr em Downloads e identificar sua relação com `C:\Users\Mayerikson\Biblr`.
 2. Fazer fetch controlado e comparação detalhada de Biblr, preservando DSS001 e demais arquivos ignorados.
-3. Fazer fetch controlado nas cinco worktrees ICS e classificar cada uma, sem integrar branches automaticamente.
-4. Fazer fetch controlado no PIA e AVP para atualizar referências de tracking locais, depois comparar cada branch local e decidir individualmente se alguma branch remota precisa ser trazida para o computador. As nove branches do PIA e a branch atual do AVP já tiveram seus heads comparados diretamente com o servidor.
-5. Registrar um plano de sincronização individual com os SHAs exatos e backups. Não usar `reset --hard`, `clean -fdx`, rebase ou merge em lote.\n6. Só depois da reconciliação, retornar à entrega prioritária ICS Issue #51. A auditoria não reinicia nem substitui o roadmap de 15 dias.
+3. Fazer fetch controlado no repositório ICS e inspecionar individualmente as seis worktrees; classificar cada uma, sem integrar branches automaticamente.
+4. No PIA, fazer fetch controlado e comparar cada branch local com seu head remoto. As nove branches identificadas tiveram SHAs coincidentes na coleta anterior, mas a main local estava desatualizada. No AVP, o fetch já foi executado; revisar a main e as branches locais/remotas com base nas referências atualizadas.
+5. Registrar um plano de sincronização individual com os SHAs exatos e backups. Não usar `reset --hard`, `clean -fdx`, rebase ou merge em lote.
+6. Só depois da reconciliação, retornar à entrega prioritária ICS Issue #51. A auditoria não reinicia nem substitui o roadmap de 15 dias.
 
 ## 9. Limites desta página
 
 - Esta página consolida evidências fornecidas e leituras remotas feitas em 16/12/2026; não substitui uma nova coleta caso haja commits posteriores.
 - Os dados locais são provenientes de saídas CMD compartilhadas no chat, não de acesso direto a este computador.
 - Não foram executados testes locais nesta etapa.
-- Não foram alterados os repositórios de código Biblr, ICS, PIA ou AVP durante as auditorias locais. A documentação central é versionada separadamente no AVP.
+- Não foram alterados os repositórios de código Biblr, ICS ou PIA durante a consolidação documental. No AVP, a documentação central é versionada separadamente; esta revisão ocorre exclusivamente na branch de auditoria.
 - Não foi feito merge, deploy, publicação, alteração de banco ou operação externa.
 - A página central no AVP é o índice de auditoria; cada projeto continua com seu próprio repositório canônico de código, issues e PRs.
