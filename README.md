@@ -1,70 +1,54 @@
-# AI Venture Powerhouse
+# Documentation index
 
-**Owner:** Mayerikson  
-**Role:** Institutional control plane for governance, portfolio coordination, shared engineering standards and knowledge management.
+This page is the navigation entry point for the AI Venture Powerhouse documentation. The root `README.md` explains the institution and portfolio; this index maps the detailed documents.
 
-## Purpose
+## Institutional governance
 
-Coordinate independent ventures while preserving their ownership, canonical repositories, local execution authority and explicit security boundaries.
+- [`governance/CHARTER.md`](../governance/CHARTER.md) — purpose, authority, non-goals and change control.
+- [`governance/GOVERNANCE-POLICY.md`](../governance/GOVERNANCE-POLICY.md) — institutional governance policy.
+- [`governance/AUTHORIZATION-POLICY.md`](../governance/AUTHORIZATION-POLICY.md) — authorization boundaries and policy decisions.
+- [`governance/HUMAN-APPROVALS.md`](../governance/HUMAN-APPROVALS.md) — human approval requirements.
 
-## Portfolio
+## Coordinator and supervisors
 
-- **Biblr** — independent biblical research and audiovisual production venture.
-- **PIA (Portfolio Intelligence Agent)** — portfolio intelligence, evidence governance and Portfolio Execution Control.
-- **ICS (Intelligence Commerce Studio)** — commercial intelligence, offer validation, content and distribution.
+- [`coordinator/`](../coordinator/) — topology, delegation, communication, conflict resolution, reporting and supervision.
+- [`agent-registry/`](../agent-registry/) — supervisor contracts for Biblr, PIA and ICS.
+- [`AGENTS.md`](../AGENTS.md) — repository-level agent preflight and focus-lock instructions.
 
-## Institutional coordinator
+## Architecture and engineering
 
-The **AI Venture Coordinator (AVC)** is a centralized, independent coordinator supervising venture supervisors through authenticated contracts, scoped access and auditable delegation. It is not a fourth venture and does not replace project-level ownership.
+- [`decisions/`](../decisions/) — Architecture Decision Records.
+- [`engineering/`](../engineering/) — engineering standard, harness, implementation plan and validation/evaluation requirements.
+- [`engineering/AGENT-ENGINEERING-REFERENCE.md`](../engineering/AGENT-ENGINEERING-REFERENCE.md) — candidate agent-engineering patterns, source limitations, evaluation gates and explicit non-adoption decisions.
+- [`runtime/`](../runtime/) — local runtime source, tests and CMD scripts.
 
-## Approved operating model
+## Portfolio and knowledge
 
-**Bounded autonomy with exception-based human approval.** The AVC may execute routine, reversible tasks only when the task class, target venture, tools, data scope, limits and acceptance criteria are covered by a current written authorization policy. It must request human approval for critical actions, actions outside the granted scope, policy exceptions or uncertain risk classification. It cannot expand its own permissions.
+- [Portfolio Focus Lock — WIP 1](../portfolio/FOCUS-LOCK-AND-DELIVERY-CONTROL.md) — mandatory one-delivery-at-a-time policy and supervisor response to scope drift.
+- [Current Active Delivery](../portfolio/ACTIVE-DELIVERY.md) — the single delivery currently holding the portfolio WIP slot.
+- [Future Idea Register](../portfolio/FUTURE-IDEA-REGISTER.md) — parking lot for ideas; not an implementation backlog.
+- [Phase 5 execution control](../portfolio/PHASE-5-EXECUTION-CONTROL.md) — existing priorities, evidence, owner decisions and handoff.
+- [`portfolio/PORTFOLIO-REGISTER.md`](../portfolio/PORTFOLIO-REGISTER.md) — canonical venture register.
+- [`portfolio/ROADMAP-2027.md`](../portfolio/ROADMAP-2027.md) — institutional implementation roadmap.
+- [`knowledge/KNOWLEDGE-GOVERNANCE.md`](../knowledge/KNOWLEDGE-GOVERNANCE.md) — knowledge lifecycle and governance.
+- [`references/SOURCE-REGISTER.md`](../references/SOURCE-REGISTER.md) — external source register.
 
-## Portfolio execution control
+## Agent instructions
 
-**One principal delivery at a time (WIP = 1).** The machine-readable source of truth is [portfolio/active-delivery.yml](portfolio/active-delivery.yml); [portfolio/EXECUTION_BOARD.md](portfolio/EXECUTION_BOARD.md) is generated from it.
+- [Portable Portfolio Focus-Lock Instruction](PORTFOLIO-FOCUS-LOCK-AGENT-INSTRUCTION.md) — mandatory preflight text to include in Codex, Manus and other agent tasks when they work in a venture repository.
 
-- [Current execution board](portfolio/EXECUTION_BOARD.md)
-- [Machine-readable active delivery](portfolio/active-delivery.yml)
-- [Portfolio Focus Lock policy](portfolio/FOCUS-LOCK-AND-DELIVERY-CONTROL.md)
-- [Future Idea Register](portfolio/FUTURE-IDEA-REGISTER.md)
-- [Portable agent instructions](docs/PORTFOLIO-FOCUS-LOCK-AGENT-INSTRUCTION.md)
+## Status and proposals
 
-## Principles
+- [Portfolio Innovation Review 2027](PORTFOLIO-INNOVATION-REVIEW-2027.md) — first Perplexity batch, repository-fit review and owner decisions.
+- [Portfolio Innovation Review 2027 — Second Batch and Operating Cadence](PORTFOLIO-INNOVATION-REVIEW-2027-SECOND-BATCH.md) — second Perplexity batch, tool dispositions, sales-based campaign metrics and continuous-flow/weekly-review proposal.
+- [Portfolio Innovation Review 2027 — Third Batch](PORTFOLIO-INNOVATION-REVIEW-2027-THIRD-BATCH.md) — new opportunities across ICS, Biblr, PIA and AVP; repository-fit constraints; Agentic Solo Business and GEO concepts; proposed priorities and non-authorization gates.
+- [Portfolio Innovation Review 2027 — Fourth Batch](PORTFOLIO-INNOVATION-REVIEW-2027-FOURTH-BATCH.md) — capture-only record of the 2026-12-16 idea batch: model attribute registry, evidence dispersion in scores, free OpenCode model test, tool dispositions and non-authorization gates.
+- [Evidence-First Delivery Model](PORTFOLIO-EVIDENCE-FIRST-DELIVERY-MODEL.md) — evidence-backed homologation, demonstrations, commercial validation and completed deliveries without interrupting authorized work.
 
-1. Venture autonomy; institutional visibility.
-2. Canonical project information remains in each venture repository.
-3. Least privilege, deny by default and separation of duties.
-4. Approval by exception, not blanket authority.
-5. Code-enforced guardrails; prompts are not security boundaries.
-6. Evidence before completion claims.
-7. Budgets, quality, risk and delivery are measured.
-8. No credentials, passwords, tokens, private keys, generated binaries or build artifacts in this repository.
+- [`STATUS.md`](STATUS.md) — current verified institutional status.
+- [`OPENPOST-ADOPTION-INSTITUTIONAL.md`](OPENPOST-ADOPTION-INSTITUTIONAL.md) — OpenPost evaluation proposal.
+- [`PORTFOLIO-ENGINEERING-INTELLIGENCE.md`](PORTFOLIO-ENGINEERING-INTELLIGENCE.md) — institutional engineering capability proposal.
 
-## Current implementation status
+## Maintenance
 
-The focus-lock documents and portable agent instructions guide behavior; they do not by themselves enforce repository permissions or make the AVC runtime operational. GitHub Actions in this repository validates the machine-readable state and generated board. Cross-repository enforcement remains progressive and requires local repository adoption and appropriate branch protections.
-
-## Navigation
-
-| Area | Location | Purpose |
-|---|---|---|
-| Institutional governance | governance/ | Authority, authorization and approvals |
-| Coordinator | coordinator/ | Delegation and supervision contracts |
-| Agent registry | agent-registry/ | Biblr, PIA and ICS supervisor definitions |
-| Decisions | decisions/ | Versioned ADRs |
-| Portfolio | portfolio/ | Active delivery, execution board, focus lock and future ideas |
-| Engineering | engineering/ | Standards and implementation plans |
-| Runtime | runtime/ | AVC application and policy engine |
-| Documentation | docs/ | Status and operating model |
-
-Start with AGENTS.md, docs/README.md and docs/STATUS.md.
-
-## Change control
-
-Institutional policies are versioned through pull requests and ADRs. Venture-specific decisions remain in their canonical repositories unless they materially affect the portfolio.
-
-## Security
-
-Do not commit credentials, access tokens, passwords, private keys, production data or local runtime databases.
+- [`tools/README.md`](../tools/README.md) — safe use of repository maintenance scripts.
