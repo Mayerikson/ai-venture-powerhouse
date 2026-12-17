@@ -175,6 +175,7 @@ Documentos:
 - [Prompt operacional GPT](../../governance/prompts/PROMPT-OPERACIONAL-GPT-AUDITORIA-E-REVISAO.md)
 - [Modo GPT-only, sem Codex](../../governance/prompts/MODO-GPT-ONLY-AUDITORIA-SEM-CODEX.md)
 - [Prompt Mestre base original recuperado, 609 linhas](../../governance/prompts/PROMPT-MESTRE-BASE-ORIGINAL-RECUPERADO.md)
+- [Registro de decisões V3.1](../../governance/prompts/DECISION-REGISTER-V3.1.md)
 
 O índice também foi adicionado ao README do repositório.
 
