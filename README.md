@@ -52,3 +52,12 @@ This page is the navigation entry point for the AI Venture Powerhouse documentat
 ## Maintenance
 
 - [`tools/README.md`](../tools/README.md) — safe use of repository maintenance scripts.
+
+## Portfolio audit prompt system — V3.1
+
+- [Prompt Library — Codex + GPT + GPT-only](governance/prompts/README.md) — canonical entry point for the complete audit prompt set.
+- [Prompt Mestre V3.1 — Consolidado](governance/prompts/PROMPT-MESTRE-V3.1-CONSOLIDADO.md) — shared rules, evidence standards, AI cost/quality controls, 15-day reviews and six audit deliverables.
+- [Codex forensic audit prompt](governance/prompts/PROMPT-OPERACIONAL-CODEX-AUDITORIA.md) — technical repository investigation, read-only.
+- [GPT business and adversarial audit prompt](governance/prompts/PROMPT-OPERACIONAL-GPT-AUDITORIA-E-REVISAO.md) — business, product, viability and independent review.
+- [GPT-only fallback](governance/prompts/MODO-GPT-ONLY-AUDITORIA-SEM-CODEX.md) — same audit methodology when Codex is unavailable.
+- [Recovered original master prompt](governance/prompts/PROMPT-MESTRE-BASE-ORIGINAL-RECUPERADO.md) — preserved source text, 609 lines, prior to V3.1 consolidation.
