@@ -1,6 +1,6 @@
 # Portfolio Execution Board
 
- > Generated from portfolio/active-delivery.yml. Edit the YAML source, not this file.
+> Generated from portfolio/active-delivery.yml. Edit the YAML source, not this file.
 
 **Last reconciled:** 2026-12-17  
 **Portfolio WIP:** 1 principal delivery  

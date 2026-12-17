@@ -110,8 +110,8 @@ This is a GitHub-backed code/documentation/CI review. It is not a pentest, produ
 
 ## 10. Execution update — 2026-12-17
 
-- AVP PR #23 (`fix/governance`) is open at `d99db7fc8ce29d40297671ca6369b98651aa3db5`.
-- AVP governance CI completed successfully on that exact head: generated-board validation PASS and all 8 governance unit tests PASS.
+- AVP PR #23 (`fix/governance`) is open. The validator implementation commit `d99db7fc8ce29d40297671ca6369b98651aa3db5` passed generated-board validation and all 8 governance unit tests.
+- A follow-up documentation synchronization commit is now the PR head `31b458305b77656a38656ec6d620920b2e4b5337`; its exact-HEAD CI rerun is pending.
 - ICS PR #161 completed all five exact-HEAD checks successfully. It remains open pending independent review and merge.
 - ICS PR #162 remains open and stacked on #161; no exact-HEAD checks were available at the last query.
 - PIA PR #47 remains open; its single Lint/typecheck/test/build check passed. No merge performed.
