@@ -7,6 +7,7 @@ SPEC = importlib.util.spec_from_file_location("portfolio_governance", SCRIPT)
 MODULE = importlib.util.module_from_spec(SPEC)
 SPEC.loader.exec_module(MODULE)
 
+
 class PortfolioGovernanceTests(unittest.TestCase):
     def setUp(self):
         self.state = MODULE.load_state()
@@ -28,15 +29,25 @@ class PortfolioGovernanceTests(unittest.TestCase):
         self.state["active_deliveries"][0]["next_action"]["description"] = ""
         self.assertTrue(any("next_action" in e for e in MODULE.validate_state(self.state)))
 
-    def test_board_renders_delivery_and_pending_state(self):
+    def test_board_renders_current_delivery_and_pending_state(self):
         board = MODULE.render_board(self.state)
-        self.assertIn("ICS-AFFILIATE-001", board)
-        self.assertIn("NOT_STARTED", board)
-        self.assertIn("2027-01-02", board)
+        active_id = self.state["active_deliveries"][0]["id"]
+        self.assertIn(active_id, board)
+        self.assertIn("NOT_RUN", board)
+        self.assertIn("PAUSED_NOT_ACTIVE", board)
+        self.assertNotIn("### ICS-AFFILIATE-001 — ICS", board)
 
-    def test_reprioritization_preserves_previous_delivery(self):
-        self.assertEqual(self.state["reprioritization"]["previous_delivery"], "ICS-OR-001-HOMOLOGATION")
-        self.assertEqual(self.state["reprioritization"]["new_delivery"], "ICS-AFFILIATE-001")
+    def test_reprioritization_preserves_full_previous_delivery_history(self):
+        transition = self.state["reprioritization"]
+        self.assertEqual(transition["previous_delivery"], "ICS-AFFILIATE-001")
+        self.assertEqual(transition["new_delivery"], "BIBLR-CORE-001")
+        history = self.state.get("reprioritization_history", [])
+        self.assertTrue(any(
+            item.get("previous_delivery") == "ICS-OR-001-HOMOLOGATION"
+            and item.get("new_delivery") == "ICS-AFFILIATE-001"
+            for item in history
+        ))
+
 
 if __name__ == "__main__":
     unittest.main()
