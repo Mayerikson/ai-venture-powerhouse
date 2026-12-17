@@ -22,12 +22,12 @@
 | Current main | `79d4ea4ad393af1cf080335c994147ba82f72d01` |
 | Current objective | Deliver an evidence-backed, human-approved affiliate workflow from preserved source offers through product intelligence, content preparation, approval, draft/manual distribution and outcome reconciliation. |
 | Current PRs | [#159 merged](https://github.com/Mayerikson/intelligence-commerce-studio/pull/159) · [#161 open](https://github.com/Mayerikson/intelligence-commerce-studio/pull/161) · [#162 open](https://github.com/Mayerikson/intelligence-commerce-studio/pull/162) |
-| Next action | Finish exact-HEAD validation of #161, then validate #162 after its prerequisite. Keep all six offers UNRESOLVED until owner-led verification and separate evidence are complete. |
+| Next action | Complete independent review and merge of #161 through the approved PR process, then validate #162 after its prerequisite. Keep all six offers UNRESOLVED until owner-led verification and separate evidence are complete. |
 
 ## Current acceptance boundaries
 
 - PR #159 is integrated; its six exact-HEAD checks passed.
-- PR #161 is open; four of five checks passed at the latest check. The Windows complete-baseline/integration check remains in progress.
+- PR #161 is open; all five exact-HEAD checks passed; PR remains open pending independent review and merge.
 - PR #162 is open and stacked on #161; it requires timezone-aware verification timestamps. Exact-HEAD CI is pending.
 - All six affiliate offers remain UNRESOLVED. Identity verification does not establish price, seller, commission, program eligibility, channel eligibility or media rights.
 - OpenPost remains draft-only. No publication, DMs, purchases, financial transactions or provider provisioning.

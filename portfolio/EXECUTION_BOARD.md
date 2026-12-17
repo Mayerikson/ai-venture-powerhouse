@@ -1,6 +1,6 @@
 # Portfolio Execution Board
 
-> Generated from portfolio/active-delivery.yml. Edit the YAML source, not this file.
+ > Generated from portfolio/active-delivery.yml. Edit the YAML source, not this file.
 
 **Last reconciled:** 2026-12-17  
 **Portfolio WIP:** 1 principal delivery  
@@ -14,7 +14,7 @@
 - **Objective:** Deliver an evidence-backed, human-approved ICS commercial workflow from the owner's already selected products through product intelligence, content preparation, approval, distribution draft/manual fallback and affiliate outcome reconciliation.
 - **Approved calendar window:** 2026-12-16 through 2026-12-30; operational readiness target 2027-01-02.
 - **Repository:** https://github.com/Mayerikson/intelligence-commerce-studio
-- **Next action:** Finish exact-HEAD validation for PR #161 (currently 4/5 checks passed; Windows complete-baseline check is still running). Then validate PR #162 after its prerequisite is integrated, including rejection of naive timestamps without mutating source records. Preserve all six offers as UNRESOLVED until the owner manually verifies each official listing and separate evidence supports price, seller, commission, program/channel eligibility and media rights. Keep the existing experiment intact, maintain R$ 0 incremental spend, and do not publish or provision providers.
+- **Next action:** PR #161 has completed all five exact-HEAD checks successfully. Complete the independent review and merge through the approved PR process; then validate PR #162 after its prerequisite is integrated, including rejection of naive timestamps without mutating source records. Preserve all six offers as UNRESOLVED until the owner manually verifies each official listing and separate evidence supports price, seller, commission, program/channel eligibility and media rights. Keep the existing experiment intact, maintain R$ 0 incremental spend, and do not publish or provision providers.
 
 ## Evidence and linked PRs
 
@@ -34,14 +34,14 @@
 | Original ICS campaign workbook — source intake verified | FOUND_IN_LIBRARY; ICS_Campanha_Afiliados_15-31_Dez_2026.xlsx; SHA-256 d7eaf58ca04f943a868ca55a5b795620e0b310d30bd9af9ec48658cc93a7ac31; 18,547 bytes; six tabs; six affiliate source links (4 Mercado Livre, 2 Amazon); 17 schedule rows; 1 Amazon Beauty ranking reference (not a product). All six product names, prices, commission percentages and sellers blank; category is provisional 'Beleza (confirmar)'. No product identities resolved and no catalog promotion authorized. A second 'Plano Simples' workbook has a different 3-post/week schedule and same six short links; preserve both schedules as conflicting source artifacts pending owner decision. | Not linked |
 | Original workbook parser validation + PR #56 CI | PASS — exact original XLSX bytes parsed: 6 tabs, 6 source links, 17 schedule rows, 1 ranking reference, 8 scripts, 3 partner messages; six product names/prices/commissions UNKNOWN; zero catalog promotions. PR #56 hosted CI: Ubuntu + Windows Python 3.12 jobs both PASS. Persistent local runtime import remains NOT RUN because it requires operator session/upload/confirmation. | [link](https://github.com/Mayerikson/intelligence-commerce-studio/pull/56) |
 | Owner-scoped Product Evidence Intake API — PR #159 | MERGED into main 79d4ea4ad393af1cf080335c994147ba82f72d01; exact-HEAD Studio Linux/Windows, complete baseline/integration Linux/Windows, PostgreSQL contract and cloud smoke: 6/6 PASS. Read-only Owner Workspace intake; no product promotion. | [link](https://github.com/Mayerikson/intelligence-commerce-studio/pull/159) |
-| Owner verification navigation — PR #161 | OPEN, HEAD 715b0f27eeb52ad4353c653b6d0bdd39f958d50a; 4/5 checks PASS, Windows complete baseline/integration still IN_PROGRESS. Links each canonical intake row to the exact imported source record and existing manual verification dialog. No automatic redirect resolution or product promotion. | [link](https://github.com/Mayerikson/intelligence-commerce-studio/pull/161) |
+| Owner verification navigation — PR #161 | OPEN, HEAD 715b0f27eeb52ad4353c653b6d0bdd39f958d50a; all five exact-HEAD checks PASS (Studio Linux/Windows, complete baseline/integration Linux/Windows, fail-closed smoke). PR remains open pending independent review and merge. Links each canonical intake row to the exact imported source record and existing manual verification dialog. No automatic redirect resolution or product promotion. | [link](https://github.com/Mayerikson/intelligence-commerce-studio/pull/161) |
 | Timezone-aware campaign verification — PR #162 | OPEN, HEAD ccff00dd5c38d6869046eb08a14ad1e3d48906db; stacked on PR #161. Requires explicit UTC offset for manual identity-verification timestamps and rejects naive timestamps without source mutation. Exact-HEAD CI pending. | [link](https://github.com/Mayerikson/intelligence-commerce-studio/pull/162) |
 
 ## Acceptance gates
 
 | Gate | Status |
 |---|---|
-| Workstream A — baseline and reconciliation | PARTIAL — PRs #155–#159 are integrated; PR #159 exact-HEAD validation passed 6/6. PR #161 has 4/5 checks passed with one Windows baseline check still running; PR #162 is stacked and awaits its prerequisite and exact-HEAD CI. |
+| Workstream A — baseline and reconciliation | PARTIAL — PRs #155–#159 are integrated; PR #159 exact-HEAD validation passed 6/6. PR #161 exact-HEAD validation is now 5/5 PASS; PR remains open pending independent review/merge. PR #162 is stacked and awaits its prerequisite and exact-HEAD CI. |
 | Manus P2 authorization documentation | PASS — local/offline approval distinguished from cloud/LIVE01 and other excluded actions. |
 | Manus P2 partial re-import contract | PASS — omitted optional fields preserved; explicit divergence rejected; regression test present. |
 | Manus P2 Windows ACL | PARTIAL — implementation/hosted CI and Windows 10 verifier PASS; tested SHA is divergent from main; Windows 11 NOT_RUN; raw SDDL evidence incomplete. |
@@ -55,7 +55,7 @@
 | Dashboard, regression, backup/restore and end-to-end demonstration | NOT_STARTED |
 | Operational readiness report for 2027-01-02 and owner acceptance | PENDING |
 | Owner-scoped evidence intake API | PASS — PR #159 merged; owner-scoped read-only API and Owner Workspace panel passed six exact-HEAD checks. |
-| Manual listing verification navigation | PENDING — PR #161 open; four of five checks passed, Windows complete-baseline/integration remains in progress. |
+| Manual listing verification navigation | CI PASS 5/5 — PR #161 remains open pending independent review and merge. |
 | Timezone-aware identity verification timestamps | PENDING — PR #162 open and stacked on #161; exact-HEAD CI pending. |
 
 ## Scope lock

@@ -40,7 +40,7 @@
       "repository": "Mayerikson/intelligence-commerce-studio",
       "priority": "P0",
       "status": "ACTIVE",
-      "status_reason": "Founder-approved ICS-AFFILIATE-001 remains the sole principal delivery (Issue #51, Day 2 of 15; 2026-12-16 through 2026-12-30; readiness target 2027-01-02; incremental budget R$ 0). Current ICS main is 79d4ea4ad393af1cf080335c994147ba82f72d01. PR #159 is merged with the owner-scoped read-only evidence intake API and Owner Workspace panel; its six exact-HEAD checks passed. PR #161 is open at 715b0f27eeb52ad4353c653b6d0bdd39f958d50a: four of five checks passed and the Windows complete-baseline check remains in progress. PR #162 is open and stacked on #161 to require timezone-aware manual verification timestamps; its exact-HEAD CI is pending. All six affiliate offers remain UNRESOLVED; identity verification is manual and does not establish price, seller, commission, eligibility or media rights. No production zero-cost compute/PostgreSQL/OIDC/recovery combination has been accepted; no resources provisioned; OpenPost draft-only; no publication, DMs, purchases or financial transactions. Preserve the existing 15-day experiment and selected source records; do not restart product selection.",
+      "status_reason": "Founder-approved ICS-AFFILIATE-001 remains the sole principal delivery (Issue #51, Day 2 of 15; 2026-12-16 through 2026-12-30; readiness target 2027-01-02; incremental budget R$ 0). Current ICS main is 79d4ea4ad393af1cf080335c994147ba82f72d01. PR #159 is merged with the owner-scoped read-only evidence intake API and Owner Workspace panel; its six exact-HEAD checks passed. PR #161 is open at 715b0f27eeb52ad4353c653b6d0bdd39f958d50a: all five exact-HEAD checks passed. PR #162 is open and stacked on #161 to require timezone-aware manual verification timestamps; its exact-HEAD CI is pending. All six affiliate offers remain UNRESOLVED; identity verification is manual and does not establish price, seller, commission, eligibility or media rights. No production zero-cost compute/PostgreSQL/OIDC/recovery combination has been accepted; no resources provisioned; OpenPost draft-only; no publication, DMs, purchases or financial transactions. Preserve the existing 15-day experiment and selected source records; do not restart product selection.",
       "objective": "Deliver an evidence-backed, human-approved ICS commercial workflow from the owner's already selected products through product intelligence, content preparation, approval, distribution draft/manual fallback and affiliate outcome reconciliation.",
       "deadline": {
         "type": "calendar_window",
@@ -161,7 +161,7 @@
         {
           "item": "Owner verification navigation — PR #161",
           "url": "https://github.com/Mayerikson/intelligence-commerce-studio/pull/161",
-          "state": "OPEN, HEAD 715b0f27eeb52ad4353c653b6d0bdd39f958d50a; 4/5 checks PASS, Windows complete baseline/integration still IN_PROGRESS. Links each canonical intake row to the exact imported source record and existing manual verification dialog. No automatic redirect resolution or product promotion."
+          "state": "OPEN, HEAD 715b0f27eeb52ad4353c653b6d0bdd39f958d50a; all five exact-HEAD checks PASS (Studio Linux/Windows, complete baseline/integration Linux/Windows, fail-closed smoke). PR remains open pending independent review and merge. Links each canonical intake row to the exact imported source record and existing manual verification dialog. No automatic redirect resolution or product promotion."
         },
         {
           "item": "Timezone-aware campaign verification — PR #162",
@@ -211,14 +211,14 @@
         }
       ],
       "next_action": {
-        "description": "Finish exact-HEAD validation for PR #161 (currently 4/5 checks passed; Windows complete-baseline check is still running). Then validate PR #162 after its prerequisite is integrated, including rejection of naive timestamps without mutating source records. Preserve all six offers as UNRESOLVED until the owner manually verifies each official listing and separate evidence supports price, seller, commission, program/channel eligibility and media rights. Keep the existing experiment intact, maintain R$ 0 incremental spend, and do not publish or provision providers.",
+        "description": "PR #161 has completed all five exact-HEAD checks successfully. Complete the independent review and merge through the approved PR process; then validate PR #162 after its prerequisite is integrated, including rejection of naive timestamps without mutating source records. Preserve all six offers as UNRESOLVED until the owner manually verifies each official listing and separate evidence supports price, seller, commission, program/channel eligibility and media rights. Keep the existing experiment intact, maintain R$ 0 incremental spend, and do not publish or provision providers.",
         "owner": "Implementation agent under Founder authorization",
         "status": "READY"
       },
       "acceptance_gates": [
         {
           "gate": "Workstream A — baseline and reconciliation",
-          "status": "PARTIAL — PRs #155–#159 are integrated; PR #159 exact-HEAD validation passed 6/6. PR #161 has 4/5 checks passed with one Windows baseline check still running; PR #162 is stacked and awaits its prerequisite and exact-HEAD CI."
+          "status": "PARTIAL — PRs #155–#159 are integrated; PR #159 exact-HEAD validation passed 6/6. PR #161 exact-HEAD validation is now 5/5 PASS; PR remains open pending independent review/merge. PR #162 is stacked and awaits its prerequisite and exact-HEAD CI."
         },
         {
           "gate": "Manus P2 authorization documentation",
@@ -274,7 +274,7 @@
         },
         {
           "gate": "Manual listing verification navigation",
-          "status": "PENDING — PR #161 open; four of five checks passed, Windows complete-baseline/integration remains in progress."
+          "status": "CI PASS 5/5 — PR #161 remains open pending independent review and merge."
         },
         {
           "gate": "Timezone-aware identity verification timestamps",

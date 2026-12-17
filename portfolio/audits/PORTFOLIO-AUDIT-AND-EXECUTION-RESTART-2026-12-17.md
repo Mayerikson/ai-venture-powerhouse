@@ -53,7 +53,7 @@ No direct update to `main` is performed.
 Current [Issue #51](https://github.com/Mayerikson/intelligence-commerce-studio/issues/51) identifies 2026-12-17 as Day 2 of 15.
 
 - PR #159 is merged at the current mainline. Its owner-scoped read-only evidence intake API and Owner Workspace panel passed six exact-HEAD checks: Studio Linux/Windows, complete baseline/integration Linux/Windows, PostgreSQL contract and cloud smoke.
-- PR #161 is open at `715b0f27eeb52ad4353c653b6d0bdd39f958d50a`. Four of five checks passed; the Windows complete-baseline/integration check was still in progress at the last check.
+- PR #161 is open at `715b0f27eeb52ad4353c653b6d0bdd39f958d50a`. All five exact-HEAD checks have now passed: Studio Linux/Windows, complete baseline/integration Linux/Windows and fail-closed smoke. PR #161 remains open pending independent review and merge.
 - PR #162 is open and stacked on #161 at `ccff00dd5c38d6869046eb08a14ad1e3d48906db`. It requires an explicit UTC offset for manual identity-verification timestamps; exact-HEAD CI was not yet available.
 - All six affiliate offers remain UNRESOLVED. Manual identity verification does not prove price, seller, commission, program eligibility, channel eligibility or media rights.
 - No production-ready zero-cost compute, PostgreSQL, OIDC and recovery combination has been accepted. No provider resources have been provisioned.
@@ -106,3 +106,13 @@ The GitHub connector available for this workflow supports reading repository rul
 ## 9. Verification limits
 
 This is a GitHub-backed code/documentation/CI review. It is not a pentest, production E2E, provider deployment, native Windows operator test, commercial listing verification, real TTS run or sales validation. No paid services, credentials, external accounts, publication, purchases or financial transactions were changed.
+
+
+## 10. Execution update — 2026-12-17
+
+- AVP PR #23 (`fix/governance`) is open at `d99db7fc8ce29d40297671ca6369b98651aa3db5`.
+- AVP governance CI completed successfully on that exact head: generated-board validation PASS and all 8 governance unit tests PASS.
+- ICS PR #161 completed all five exact-HEAD checks successfully. It remains open pending independent review and merge.
+- ICS PR #162 remains open and stacked on #161; no exact-HEAD checks were available at the last query.
+- PIA PR #47 remains open; its single Lint/typecheck/test/build check passed. No merge performed.
+- Biblr latest mainline CI remained successful; its main ruleset still requires zero approvals.
