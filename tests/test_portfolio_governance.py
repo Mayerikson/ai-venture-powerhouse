@@ -38,5 +38,14 @@ class PortfolioGovernanceTests(unittest.TestCase):
         self.assertEqual(self.state["reprioritization"]["previous_delivery"], "ICS-OR-001-HOMOLOGATION")
         self.assertEqual(self.state["reprioritization"]["new_delivery"], "ICS-AFFILIATE-001")
 
+    def test_board_validation_accepts_exact_canonical_render(self):
+        board = MODULE.render_board(self.state)
+        self.assertEqual(MODULE.validate_board(self.state, board), [])
+
+    def test_board_validation_rejects_stale_board(self):
+        board = MODULE.render_board(self.state).replace("ICS-AFFILIATE-001", "ICS-OR-001-HOMOLOGATION", 1)
+        errors = MODULE.validate_board(self.state, board)
+        self.assertTrue(any("differs from canonical render" in error for error in errors))
+
 if __name__ == "__main__":
     unittest.main()

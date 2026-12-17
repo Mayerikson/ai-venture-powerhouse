@@ -9,7 +9,7 @@
     "enforcement": "progressive",
     "source_of_truth": "portfolio/active-delivery.yml",
     "generated_board": "portfolio/EXECUTION_BOARD.md",
-    "last_reconciled_at": "2026-12-15",
+    "last_reconciled_at": "2026-12-17",
     "repositories": [
       {
         "id": "AVP",
@@ -40,7 +40,7 @@
       "repository": "Mayerikson/intelligence-commerce-studio",
       "priority": "P0",
       "status": "ACTIVE",
-      "status_reason": "Founder-approved reprioritization remains the sole active delivery (Issue #51). PR #49 and PR #44 now appear closed/merged in GitHub, although Issue #51 explicitly required both to remain unmerged without separate approval; this discrepancy is recorded and must not be normalized as an approved decision. Campaign Source Intake #56 is integrated. Two Manus findings are PASS and two remain PARTIAL. Windows 10 evidence exists on a divergent local snapshot; Windows 11 is NOT_RUN. The original campaign workbook has not been imported into the actual ICS runtime. Preserve the selected products and the running 15-day WhatsApp experiment; do not restart either.",
+      "status_reason": "Founder-approved ICS-AFFILIATE-001 remains the sole principal delivery (Issue #51, Day 2 of 15; 2026-12-16 through 2026-12-30; readiness target 2027-01-02; incremental budget R$ 0). Current ICS main is 79d4ea4ad393af1cf080335c994147ba82f72d01. PR #159 is merged with the owner-scoped read-only evidence intake API and Owner Workspace panel; its six exact-HEAD checks passed. PR #161 is open at 715b0f27eeb52ad4353c653b6d0bdd39f958d50a: four of five checks passed and the Windows complete-baseline check remains in progress. PR #162 is open and stacked on #161 to require timezone-aware manual verification timestamps; its exact-HEAD CI is pending. All six affiliate offers remain UNRESOLVED; identity verification is manual and does not establish price, seller, commission, eligibility or media rights. No production zero-cost compute/PostgreSQL/OIDC/recovery combination has been accepted; no resources provisioned; OpenPost draft-only; no publication, DMs, purchases or financial transactions. Preserve the existing 15-day experiment and selected source records; do not restart product selection.",
       "objective": "Deliver an evidence-backed, human-approved ICS commercial workflow from the owner's already selected products through product intelligence, content preparation, approval, distribution draft/manual fallback and affiliate outcome reconciliation.",
       "deadline": {
         "type": "calendar_window",
@@ -152,6 +152,21 @@
           "item": "Original workbook parser validation + PR #56 CI",
           "url": "https://github.com/Mayerikson/intelligence-commerce-studio/pull/56",
           "state": "PASS — exact original XLSX bytes parsed: 6 tabs, 6 source links, 17 schedule rows, 1 ranking reference, 8 scripts, 3 partner messages; six product names/prices/commissions UNKNOWN; zero catalog promotions. PR #56 hosted CI: Ubuntu + Windows Python 3.12 jobs both PASS. Persistent local runtime import remains NOT RUN because it requires operator session/upload/confirmation."
+        },
+        {
+          "item": "Owner-scoped Product Evidence Intake API — PR #159",
+          "url": "https://github.com/Mayerikson/intelligence-commerce-studio/pull/159",
+          "state": "MERGED into main 79d4ea4ad393af1cf080335c994147ba82f72d01; exact-HEAD Studio Linux/Windows, complete baseline/integration Linux/Windows, PostgreSQL contract and cloud smoke: 6/6 PASS. Read-only Owner Workspace intake; no product promotion."
+        },
+        {
+          "item": "Owner verification navigation — PR #161",
+          "url": "https://github.com/Mayerikson/intelligence-commerce-studio/pull/161",
+          "state": "OPEN, HEAD 715b0f27eeb52ad4353c653b6d0bdd39f958d50a; 4/5 checks PASS, Windows complete baseline/integration still IN_PROGRESS. Links each canonical intake row to the exact imported source record and existing manual verification dialog. No automatic redirect resolution or product promotion."
+        },
+        {
+          "item": "Timezone-aware campaign verification — PR #162",
+          "url": "https://github.com/Mayerikson/intelligence-commerce-studio/pull/162",
+          "state": "OPEN, HEAD ccff00dd5c38d6869046eb08a14ad1e3d48906db; stacked on PR #161. Requires explicit UTC offset for manual identity-verification timestamps and rejects naive timestamps without source mutation. Exact-HEAD CI pending."
         }
       ],
       "pending_verification": [
@@ -196,14 +211,14 @@
         }
       ],
       "next_action": {
-        "description": "Operator imports the original workbook through Products → Importar workbook original da campanha ICS, reviews the preview and confirms source-only persistence. Then verify each of the six listing identities with direct marketplace listing evidence before candidate creation. Preserve both conflicting schedules until owner selects the canonical plan.",
+        "description": "Finish exact-HEAD validation for PR #161 (currently 4/5 checks passed; Windows complete-baseline check is still running). Then validate PR #162 after its prerequisite is integrated, including rejection of naive timestamps without mutating source records. Preserve all six offers as UNRESOLVED until the owner manually verifies each official listing and separate evidence supports price, seller, commission, program/channel eligibility and media rights. Keep the existing experiment intact, maintain R$ 0 incremental spend, and do not publish or provision providers.",
         "owner": "Implementation agent under Founder authorization",
         "status": "READY"
       },
       "acceptance_gates": [
         {
           "gate": "Workstream A — baseline and reconciliation",
-          "status": "PARTIAL — #49/#44/#56 are merged in current GitHub state; #49/#44 merge status conflicts with Issue #51 and needs audit-trail reconciliation."
+          "status": "PARTIAL — PRs #155–#159 are integrated; PR #159 exact-HEAD validation passed 6/6. PR #161 has 4/5 checks passed with one Windows baseline check still running; PR #162 is stacked and awaits its prerequisite and exact-HEAD CI."
         },
         {
           "gate": "Manus P2 authorization documentation",
@@ -227,7 +242,7 @@
         },
         {
           "gate": "Product Intelligence — selected products imported with provenance",
-          "status": "PARTIAL — actual original workbook parsed successfully and hosted Windows/Linux CI passed; source intake path is merged. Six records remain unresolved and blocked; persistent runtime database import still requires operator upload/confirmation."
+          "status": "PARTIAL — six source offers are visible in the owner-scoped intake, but all six identities remain UNRESOLVED. No catalog promotion; owner must manually verify official listing identity and separate commercial facts."
         },
         {
           "gate": "Sourced, versioned content package with claims and asset provenance",
@@ -252,6 +267,18 @@
         {
           "gate": "Operational readiness report for 2027-01-02 and owner acceptance",
           "status": "PENDING"
+        },
+        {
+          "gate": "Owner-scoped evidence intake API",
+          "status": "PASS — PR #159 merged; owner-scoped read-only API and Owner Workspace panel passed six exact-HEAD checks."
+        },
+        {
+          "gate": "Manual listing verification navigation",
+          "status": "PENDING — PR #161 open; four of five checks passed, Windows complete-baseline/integration remains in progress."
+        },
+        {
+          "gate": "Timezone-aware identity verification timestamps",
+          "status": "PENDING — PR #162 open and stacked on #161; exact-HEAD CI pending."
         }
       ],
       "affiliate_operation": {

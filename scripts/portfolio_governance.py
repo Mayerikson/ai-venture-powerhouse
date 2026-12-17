@@ -49,6 +49,14 @@ def validate_state(state):
         errors.append("supporting governance must not authorize merges")
     return errors
 
+def validate_board(state, current):
+    """Return errors when the checked-in board differs from the canonical render."""
+    expected = render_board(state)
+    if current.strip() != expected.strip():
+        return ["execution board differs from canonical render; run python scripts/portfolio_governance.py --write"]
+    return []
+
+
 def render_board(state):
     d = state["active_deliveries"][0]
     deadline = d["deadline"]
@@ -107,18 +115,11 @@ def main():
             print("WROTE portfolio/EXECUTION_BOARD.md")
         elif args.check:
             current = BOARD.read_text(encoding="utf-8") if BOARD.exists() else ""
-            delivery = state["active_deliveries"][0]
-            required = [
-                "Generated from portfolio/active-delivery.yml",
-                delivery["id"],
-                "**Status:** " + delivery["status"],
-                delivery["next_action"]["description"],
-            ]
-            missing = [marker for marker in required if marker not in current]
-            if missing:
-                print("ERROR: execution board is stale; missing markers: " + repr(missing), file=sys.stderr)
+            errors = validate_board(state, current)
+            if errors:
+                print("\n".join("ERROR: " + e for e in errors), file=sys.stderr)
                 return 1
-            print("PASS: canonical state valid and board reflects the active delivery")
+            print("PASS: canonical state valid and generated board matches exactly")
         else:
             print("PASS: canonical state valid")
         return 0

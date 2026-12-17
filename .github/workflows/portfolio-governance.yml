@@ -4,6 +4,7 @@ on:
   pull_request:
     paths:
       - "portfolio/active-delivery.yml"
+      - "portfolio/ACTIVE-DELIVERY.md"
       - "portfolio/EXECUTION_BOARD.md"
       - "scripts/portfolio_governance.py"
       - "tests/test_portfolio_governance.py"
