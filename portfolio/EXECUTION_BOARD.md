@@ -1,86 +1,73 @@
 # Portfolio Execution Board
 
-Generated from `portfolio/active-delivery.yml`. Edit the YAML source, not this file.
+> Generated from portfolio/active-delivery.yml. Edit the YAML source, not this file.
 
-**Last reconciled:** 2026-12-15  
+**Last reconciled:** 2026-12-17  
 **Portfolio WIP:** 1 principal delivery  
 **Enforcement:** progressive
 
 ## Active delivery
 
-### ICS-AFFILIATE-001 — ICS
+### BIBLR-CORE-001 — BIBLR
 
 - **Status:** ACTIVE
-- **Objective:** Deliver an evidence-backed, human-approved ICS commercial workflow from the owner's already selected products through product intelligence, content preparation, approval, distribution draft/manual fallback and affiliate outcome reconciliation.
-- **Approved calendar window:** 2026-12-16 through 2026-12-30; operational readiness target 2027-01-02.
-- **Repository:** https://github.com/Mayerikson/intelligence-commerce-studio
-- **Next action:** Operator imports the original workbook through Products → Importar workbook original da campanha ICS, reviews the preview and confirms source-only persistence. Then verify each of the six listing identities with direct marketplace listing evidence before candidate creation. Preserve both conflicting schedules until owner selects the canonical plan.
+- **Objective:** Complete and validate the Biblr audiovisual MVP through the approved C0–C7 sequence, using DSS001 as the first documentary production, with traceable research, human source/claim approval, rights-cleared assets, voice validation, rendering, quality control and a reproducible handoff.
+- **Effort target:** 20 hours / 7 days; not a calendar deadline.
+- **Repository:** https://github.com/Mayerikson/Biblr
+- **Next action:** Owner runs the existing DSS001 local source-capture runbook with a backup of the current SQLite Research Store, then exports DSS001-capture.json and DSS001-review-queue.json for evidence-based continuation.
 
 ## Evidence and linked PRs
 
 | Evidence | State | Reference |
 |---|---|---|
-| ICS-AFFILIATE-001 approved delivery issue | OPEN_P0_OWNER_APPROVED; sole principal delivery 2026-12-16 to 2026-12-30; readiness target 2027-01-02. | [link](https://github.com/Mayerikson/intelligence-commerce-studio/issues/51) |
-| Opportunity Radar PR #49 | CLOSED_MERGED in current GitHub state; conflicts with Issue #51 instruction to keep Draft/no merge without separate approval. No merge performed in this session. Audit trail/authorization discrepancy to reconcile. | [link](https://github.com/Mayerikson/intelligence-commerce-studio/pull/49) |
-| Gate Hardening PR #44 | CLOSED_MERGED in current GitHub state; conflicts with Issue #51 instruction to keep independent/no merge without explicit approval. No merge performed in this session. Audit trail/authorization discrepancy to reconcile. | [link](https://github.com/Mayerikson/intelligence-commerce-studio/pull/44) |
-| Campaign Source Intake PR #56 | CLOSED_MERGED; four hosted Linux/Windows CI jobs PASS; original workbook still not imported into operational runtime. | [link](https://github.com/Mayerikson/intelligence-commerce-studio/pull/56) |
-| Product Intelligence intake PR #53 | Feature work is present in integrated mainline; strict CSV/XLSX intake, preview/confirmation and candidate-only import are available. | [link](https://github.com/Mayerikson/intelligence-commerce-studio/pull/53) |
-| Superseded campaign intake PR #54 | OPEN_DRAFT; superseded as integration path by PR #56; preserve, do not merge. | [link](https://github.com/Mayerikson/intelligence-commerce-studio/pull/54) |
-| ICS documentation/operating model PR #52 | OPEN_DRAFT; documentation only; records agent-operated business model and delivery plan. | [link](https://github.com/Mayerikson/intelligence-commerce-studio/pull/52) |
-| AVP reprioritization PR #19 | OPEN_DRAFT; contains proposed canonical WIP transition to ICS-AFFILIATE-001; main must reflect Issue #51. | [link](https://github.com/Mayerikson/ai-venture-powerhouse/pull/19) |
-| Manus audit | Original report recovered in Library; P2 authorization documentation PASS; P2 partial re-import PASS; P2 Windows ACL PARTIAL; P3 smoke evidence PARTIAL. | Not linked |
-| Windows 10 native evidence | 175/175 tests, MVP/Research integration and smoke PASS; ACL verifier TRUE. Tested SHA 0297fe90... is DIVERGED from main snapshot 0dfe646... (3 commits ahead, 39 behind, 54 changed paths); cannot attribute to integrated tree. Windows 11 NOT_RUN. | [link](https://github.com/Mayerikson/intelligence-commerce-studio/blob/feat/opportunity-radar-001-local-mvp/docs/validation/evidence/ics-affiliate-001/windows-10-2026-12-15.md) |
-| Owner-reported WhatsApp experiment | RUNNING_15_DAY_MANUAL_EXPERIMENT; preserve; exact dates/results not independently verified. | Not linked |
-| Original ICS campaign workbook — source intake verified | FOUND_IN_LIBRARY; ICS_Campanha_Afiliados_15-31_Dez_2026.xlsx; SHA-256 d7eaf58ca04f943a868ca55a5b795620e0b310d30bd9af9ec48658cc93a7ac31; 18,547 bytes; six tabs; six affiliate source links (4 Mercado Livre, 2 Amazon); 17 schedule rows; 1 Amazon Beauty ranking reference (not a product). All six product names, prices, commission percentages and sellers blank; category is provisional 'Beleza (confirmar)'. No product identities resolved and no catalog promotion authorized. A second 'Plano Simples' workbook has a different 3-post/week schedule and same six short links; preserve both schedules as conflicting source artifacts pending owner decision. | Not linked |
-| Original workbook parser validation + PR #56 CI | PASS — exact original XLSX bytes parsed: 6 tabs, 6 source links, 17 schedule rows, 1 ranking reference, 8 scripts, 3 partner messages; six product names/prices/commissions UNKNOWN; zero catalog promotions. PR #56 hosted CI: Ubuntu + Windows Python 3.12 jobs both PASS. Persistent local runtime import remains NOT RUN because it requires operator session/upload/confirmation. | [link](https://github.com/Mayerikson/intelligence-commerce-studio/pull/56) |
+| Biblr canonical repository main baseline | Current main SHA confirmed during reprioritization; latest source/research documentation includes PR #155 integration. | [link](https://github.com/Mayerikson/Biblr/commit/19b4ef4d7307ce6c906b99f9a522d2453ee33949) |
+| DSS001 public source-access reconciliation PR #157 | OPEN; documentation-only; status check 'testes' SUCCESS on head 4e04df412f2ad691dedae003fd5132ee249b4ca7; not equivalent to local Research Store capture or human source/claim approval. | [link](https://github.com/Mayerikson/Biblr/pull/157) |
+| Piper Voice lifecycle PR #154 | OPEN; consolidation branch based on older main ce210418; requires rebase/base reconciliation, CI, independent review and local Windows Piper validation; not merged. | [link](https://github.com/Mayerikson/Biblr/pull/154) |
+| Bible Content Protection roadmap PR #156 | OPEN; post-MVP roadmap documentation only; not part of C0–C7 critical path. | [link](https://github.com/Mayerikson/Biblr/pull/156) |
+| ICS delivery issue #51 | Preserved; software delivery paused by explicit Founder reprioritization on 2026-12-17. Existing artifacts and bounded manual experiment are not cancelled. | [link](https://github.com/Mayerikson/intelligence-commerce-studio/issues/51) |
 
 ## Acceptance gates
 
 | Gate | Status |
 |---|---|
-| Workstream A — baseline and reconciliation | PARTIAL — #49/#44/#56 are merged in current GitHub state; #49/#44 merge status conflicts with Issue #51 and needs audit-trail reconciliation. |
-| Manus P2 authorization documentation | PASS — local/offline approval distinguished from cloud/LIVE01 and other excluded actions. |
-| Manus P2 partial re-import contract | PASS — omitted optional fields preserved; explicit divergence rejected; regression test present. |
-| Manus P2 Windows ACL | PARTIAL — implementation/hosted CI and Windows 10 verifier PASS; tested SHA is divergent from main; Windows 11 NOT_RUN; raw SDDL evidence incomplete. |
-| Manus P3 HTTP smoke evidence | PARTIAL — expanded CI evidence records SHA/environment/endpoints/status/exit code and no DB without token; exact command/manifest chain incomplete. |
-| Native Windows 10/11 on integrated current head | NOT_VERIFIED — Windows 10 evidence belongs to a divergent snapshot; Windows 11 NOT_RUN. |
-| Product Intelligence — selected products imported with provenance | PARTIAL — actual original workbook parsed successfully and hosted Windows/Linux CI passed; source intake path is merged. Six records remain unresolved and blocked; persistent runtime database import still requires operator upload/confirmation. |
-| Sourced, versioned content package with claims and asset provenance | NOT_STARTED |
-| Human approval bound to content hash/version and destination | NOT_STARTED |
-| OpenPost draft flow or documented manual fallback | NOT_STARTED |
-| Affiliate result import and reconciliation with correct status distinctions | NOT_STARTED |
-| Dashboard, regression, backup/restore and end-to-end demonstration | NOT_STARTED |
-| Operational readiness report for 2027-01-02 and owner acceptance | PENDING |
+| C0–C7 baseline reconciled against current main, tests and local state | PARTIAL — current repository and PR state inspected; full local C0–C7 gate reconciliation NOT_RUN. |
+| DSS001 eight-source capture and hash-preserving Research Store persistence | NOT_RUN — public access check exists; local ingestion not evidenced. |
+| Human source verification and append-only claim approval | PENDING — mandatory per-source and per-claim decisions remain. |
+| Scene 12 scholarly evidence closure | BLOCKED — precise scholarly locators for both claims remain unresolved. |
+| Rights-cleared asset registry and visual continuity | PENDING — documentary audits exist; per-asset rights clearance not complete. |
+| Voice lifecycle and rights validation | PARTIAL — local Piper lifecycle PR open; Windows homologation and rights review NOT_RUN. |
+| Human episode approval bound to current content/evidence hashes | NOT_RUN. |
+| DSS001 render, subtitles, audio mix and technical QC | NOT_RUN. |
+| Reproducible end-to-end dry-run and owner acceptance | PENDING. |
 
 ## Scope lock
 
 ### Allowed
 
-- Preserve and reconcile existing Opportunity Radar and Gate Hardening work; verify the four previously authorized Manus corrections in PR #49 without modifying PR #44.
-- Import and structure the products already selected and checked by the owner; do not restart product selection absent a documented evidence gap or owner decision.
-- Implement Product Intelligence intake, evidence/provenance, deterministic scoring and history using existing ICS domain services.
-- Implement assisted, sourced Content Engine outputs with claims, asset provenance, disclosure and human review.
-- Implement auditable Approval Engine bound to content version/hash and destination.
-- Prepare OpenPost draft integration only if documented API, deployment, license, security and zero-cost gates pass; otherwise deliver a documented manual publishing fallback.
-- Implement authorized affiliate result import/reconciliation and a dashboard distinguishing clicks, attributed orders, approved/cancelled orders and pending/approved/paid commissions.
-- Preserve SQLite and validate any PostgreSQL adapter before cloud use; deliver regression, backup/restore, end-to-end evidence and handoff.
-- Continue the already-running 15-day WhatsApp commercial experiment separately and use its actual results as evidence; do not interrupt it.
+- Continue only the approved Biblr C0–C7 MVP sequence; verify the exact current state of each gate before implementation.
+- Use DSS001 as the first production candidate; preserve the existing SQLite Research Store, source manifest, evidence hashes and append-only human review ledgers.
+- Run and validate the existing local DSS001 source-capture and review-queue workflow; distinguish captured, UNVERIFIED, VERIFIED, APPROVED and blocked states.
+- Resolve the remaining factual evidence gaps for individual claims, including the Isaiah 53:11 and 2:9b–10 scene-12 claims, before editorial approval.
+- Continue voice lifecycle work only where it is a dependency of the C0–C7 sequence; validate Piper locally and keep external Charon/TTS fail-closed until separately authorized.
+- Complete media rights/provenance, human approval, render and QA gates in sequence; use synthetic/offline tests where real production prerequisites are absent.
+- Maintain HANDOFF.md, CHANGELOG.md, tests and evidence with exact SHA references for every material change.
+- Preserve BCP as an approved post-MVP roadmap item; do not implement it during this delivery.
 
 ### Not authorized
 
-- No merge of PR #44 or #49 without separate explicit Founder approval.
-- Do not modify PR #44 as part of PR #49 remediation.
-- No paid services, APIs, hosting, ads, contractors or incremental cash spending without new explicit approval; target incremental budget remains R$ 0.
-- No autonomous publication, DMs, purchases, account changes or financial transactions.
-- No unauthorized scraping, fabricated demand/claims/reviews, unlicensed media or credentials in GitHub.
-- No public SaaS, multi-tenancy, billing, broad multi-agent runtime or unrelated venture delivery.
-- Do not claim LIVE01, marketplace integration or commercial success without direct evidence.
+- No paid APIs, hosting, voice generation, model downloads or recurring services; incremental budget remains R$ 0 absent new approval.
+- No real TTS dispatch, external service activation, public publication, social posting or distribution without the relevant explicit approval and valid gates.
+- No automatic approval of sources, claims, assets, voices or episodes; human review and hash-bound append-only decisions remain mandatory.
+- No merge of open Biblr PRs solely because checks pass; inspect base/head, diff, required checks and independent review first.
+- Do not treat browser access checks as Research Store ingestion or mark sources VERIFIED from metadata alone.
+- Do not use institutional images/audio/video without asset-specific rights and attribution evidence.
+- Do not expand into BCP, Affiliate Commerce, Audience Intelligence or unrelated features before C0–C7 completion.
 
 ## Other ventures
 
 | Venture | State | Rule |
 |---|---|---|
-| BIBLR | QUEUED_NOT_ACTIVE | Preserve roadmap and evidence; no principal delivery until ICS-AFFILIATE-001 is accepted or Founder reprioritizes. |
+| ICS | PAUSED_NOT_ACTIVE | ICS-AFFILIATE-001 is paused by explicit Founder reprioritization on 2026-12-17. Preserve all work, PRs, selected products and the existing bounded manual WhatsApp experiment; no further principal ICS software delivery until the Founder reactivates it. |
 | PIA | FROZEN_NOT_ACTIVE | Maintenance only for urgent incidents or explicitly authorized supporting governance work; do not expand S0-S2 while frozen. |
 | AVP | GOVERNANCE_CONTROL_PLANE | Maintain portfolio governance and reconcile the single WIP state; no separate venture delivery. |
 
