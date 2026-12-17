@@ -60,4 +60,5 @@ This page is the navigation entry point for the AI Venture Powerhouse documentat
 - [Codex forensic audit prompt](governance/prompts/PROMPT-OPERACIONAL-CODEX-AUDITORIA.md) — technical repository investigation, read-only.
 - [GPT business and adversarial audit prompt](governance/prompts/PROMPT-OPERACIONAL-GPT-AUDITORIA-E-REVISAO.md) — business, product, viability and independent review.
 - [GPT-only fallback](governance/prompts/MODO-GPT-ONLY-AUDITORIA-SEM-CODEX.md) — same audit methodology when Codex is unavailable.
+- [V3.1 decision register](governance/prompts/DECISION-REGISTER-V3.1.md) — records the decisions and requirements behind the prompt system.
 - [Recovered original master prompt](governance/prompts/PROMPT-MESTRE-BASE-ORIGINAL-RECUPERADO.md) — preserved source text, 609 lines, prior to V3.1 consolidation.
