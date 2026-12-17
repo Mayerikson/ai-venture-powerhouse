@@ -28,4 +28,4 @@ The following documents already preserve previous research. They remain referenc
 
 | Date | Idea / venture | Problem or opportunity | Source / evidence | Expected value | Why not active now | State |
 |---|---|---|---|---|---|---|
-| — | No new ideas recorded in this register yet. | — | — | — | The existing research records above remain preserved. | — |
+| 2026-12-17 | Auditoria integrada Codex + ChatGPT / AVP | Combinar inspeção técnica independente dos repositórios Biblr, ICS, PIA e AVP com análise empresarial e revisão estratégica. | Proposta discutida em sessão ChatGPT; handoff: [continuidade Codex + ChatGPT](handoffs/2026-12-17-codex-chatgpt-audit-continuity.md). Ainda não executada nem validada. | Maior rastreabilidade técnica, revisão adversarial e melhor separação entre evidência de engenharia e hipótese comercial. | ICS-AFFILIATE-001 permanece como única entrega principal ACTIVE; a auditoria não deve liberar WIP nem interromper a entrega. | CAPTURED |
