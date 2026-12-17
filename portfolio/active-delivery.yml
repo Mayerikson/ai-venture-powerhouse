@@ -40,7 +40,7 @@
       "repository": "Mayerikson/intelligence-commerce-studio",
       "priority": "P0",
       "status": "ACTIVE",
-      "status_reason": "Founder-approved ICS-AFFILIATE-001 remains the sole principal delivery (Issue #51, Day 2 of 15; 2026-12-16 through 2026-12-30; readiness target 2027-01-02; incremental budget R$ 0). Current ICS main is 79d4ea4ad393af1cf080335c994147ba82f72d01. PR #159 is merged with the owner-scoped read-only evidence intake API and Owner Workspace panel; its six exact-HEAD checks passed. PR #161 is open at 715b0f27eeb52ad4353c653b6d0bdd39f958d50a: all five exact-HEAD checks passed. PR #162 is open and stacked on #161 to require timezone-aware manual verification timestamps; its exact-HEAD CI is pending. All six affiliate offers remain UNRESOLVED; identity verification is manual and does not establish price, seller, commission, eligibility or media rights. No production zero-cost compute/PostgreSQL/OIDC/recovery combination has been accepted; no resources provisioned; OpenPost draft-only; no publication, DMs, purchases or financial transactions. Preserve the existing 15-day experiment and selected source records; do not restart product selection.",
+      "status_reason": "Founder-approved ICS-AFFILIATE-001 remains the sole principal delivery (Issue #51, Day 2 of 15; 2026-12-16 through 2026-12-30; readiness target 2027-01-02; incremental budget R$ 0). Current ICS main is 928e3a0b9b9f1a4c25f1f7e29d6dc24c057c9102. PR #159 is merged with the owner-scoped read-only evidence intake API; PR #161 is merged with exact-source manual verification navigation and 5/5 exact-HEAD checks passed. PR #162 was closed as superseded. PR #163 is open with timezone-aware timestamp validation and 5/5 checks passed. PR #164 is open with a live identity-status display correction; all five exact-HEAD checks are currently in progress. All six offers remain blocked from catalog promotion until attributable commercial evidence and owner approval exist. No production-ready zero-cost compute/PostgreSQL/OIDC/recovery combination has been accepted; no provider resources provisioned; OpenPost draft-only; no publication, DMs, purchases or financial transactions. Preserve the existing 15-day experiment and selected source records; do not restart product selection.",
       "objective": "Deliver an evidence-backed, human-approved ICS commercial workflow from the owner's already selected products through product intelligence, content preparation, approval, distribution draft/manual fallback and affiliate outcome reconciliation.",
       "deadline": {
         "type": "calendar_window",
@@ -156,17 +156,32 @@
         {
           "item": "Owner-scoped Product Evidence Intake API — PR #159",
           "url": "https://github.com/Mayerikson/intelligence-commerce-studio/pull/159",
-          "state": "MERGED into main 79d4ea4ad393af1cf080335c994147ba82f72d01; exact-HEAD Studio Linux/Windows, complete baseline/integration Linux/Windows, PostgreSQL contract and cloud smoke: 6/6 PASS. Read-only Owner Workspace intake; no product promotion."
+          "state": "MERGED into main 79d4ea4ad393af1cf080335c994147ba82f72d01; exact-HEAD Studio Linux/Windows, complete baseline/integration Linux/Windows, PostgreSQL contract and cloud smoke: 6/6 PASS."
         },
         {
           "item": "Owner verification navigation — PR #161",
           "url": "https://github.com/Mayerikson/intelligence-commerce-studio/pull/161",
-          "state": "OPEN, HEAD 715b0f27eeb52ad4353c653b6d0bdd39f958d50a; all five exact-HEAD checks PASS (Studio Linux/Windows, complete baseline/integration Linux/Windows, fail-closed smoke). PR remains open pending independent review and merge. Links each canonical intake row to the exact imported source record and existing manual verification dialog. No automatic redirect resolution or product promotion."
+          "state": "MERGED into main 928e3a0b9b9f1a4c25f1f7e29d6dc24c057c9102; exact-HEAD Studio Linux/Windows, complete baseline/integration Linux/Windows and cloud smoke: 5/5 PASS. Navigation uses the canonical workbook SHA-256 and stable source ID; manual identity verification only."
         },
         {
           "item": "Timezone-aware campaign verification — PR #162",
           "url": "https://github.com/Mayerikson/intelligence-commerce-studio/pull/162",
           "state": "OPEN, HEAD ccff00dd5c38d6869046eb08a14ad1e3d48906db; stacked on PR #161. Requires explicit UTC offset for manual identity-verification timestamps and rejects naive timestamps without source mutation. Exact-HEAD CI pending."
+        },
+        {
+          "item": "Superseded timezone-validation PR #162",
+          "url": "https://github.com/Mayerikson/intelligence-commerce-studio/pull/162",
+          "state": "CLOSED as superseded; no duplicate merge. The timezone-aware correction was recreated independently in PR #163."
+        },
+        {
+          "item": "Timezone-aware campaign verification — PR #163",
+          "url": "https://github.com/Mayerikson/intelligence-commerce-studio/pull/163",
+          "state": "OPEN, HEAD 00aad51bb7f546e28c518bbfaa650295e732c0a5; all 5 exact-HEAD checks PASS (Studio Linux/Windows, complete baseline/integration Linux/Windows, PostgreSQL contract). Requires explicit UTC offset and rejects naive timestamps before source mutation."
+        },
+        {
+          "item": "Live identity-status presentation — PR #164",
+          "url": "https://github.com/Mayerikson/intelligence-commerce-studio/pull/164",
+          "state": "OPEN, HEAD 460de6151126251c7e5854f8be4cc3579e1b96fd; all five exact-HEAD checks were IN_PROGRESS at last inspection. Displays manually verified identity separately from remaining commercial evidence; no evidence mutation or catalog promotion."
         }
       ],
       "pending_verification": [
@@ -211,14 +226,14 @@
         }
       ],
       "next_action": {
-        "description": "PR #161 has completed all five exact-HEAD checks successfully. Complete the independent review and merge through the approved PR process; then validate PR #162 after its prerequisite is integrated, including rejection of naive timestamps without mutating source records. Preserve all six offers as UNRESOLVED until the owner manually verifies each official listing and separate evidence supports price, seller, commission, program/channel eligibility and media rights. Keep the existing experiment intact, maintain R$ 0 incremental spend, and do not publish or provision providers.",
+        "description": "Complete exact-HEAD validation and independent review for PR #164, which currently has five checks in progress. Review and merge PR #163 through the approved PR process after its five checks pass. Preserve all six offers as blocked from catalog promotion until the owner verifies each official listing and separate evidence supports product/variant, price, seller, commission, program/channel eligibility and media rights. Keep the existing experiment intact, maintain R$ 0 incremental spend, and do not publish or provision providers.",
         "owner": "Implementation agent under Founder authorization",
         "status": "READY"
       },
       "acceptance_gates": [
         {
           "gate": "Workstream A — baseline and reconciliation",
-          "status": "PARTIAL — PRs #155–#159 are integrated; PR #159 exact-HEAD validation passed 6/6. PR #161 exact-HEAD validation is now 5/5 PASS; PR remains open pending independent review/merge. PR #162 is stacked and awaits its prerequisite and exact-HEAD CI."
+          "status": "PARTIAL — PR #159 and #161 are integrated; PR #163 has 5/5 exact-HEAD checks PASS and remains open for review; PR #164 is open with all five exact-HEAD checks in progress."
         },
         {
           "gate": "Manus P2 authorization documentation",
@@ -242,7 +257,7 @@
         },
         {
           "gate": "Product Intelligence — selected products imported with provenance",
-          "status": "PARTIAL — six source offers are visible in the owner-scoped intake, but all six identities remain UNRESOLVED. No catalog promotion; owner must manually verify official listing identity and separate commercial facts."
+          "status": "PARTIAL — six source offers are exposed in Owner Workspace; identity status can be reflected from the exact imported source record. All offers remain blocked from catalog promotion until separate commercial facts and rights have attributable evidence and owner approval."
         },
         {
           "gate": "Sourced, versioned content package with claims and asset provenance",
@@ -274,11 +289,15 @@
         },
         {
           "gate": "Manual listing verification navigation",
-          "status": "CI PASS 5/5 — PR #161 remains open pending independent review and merge."
+          "status": "PASS — PR #161 merged; exact-HEAD checks 5/5 PASS. Identity verification remains a human attestation only."
         },
         {
           "gate": "Timezone-aware identity verification timestamps",
-          "status": "PENDING — PR #162 open and stacked on #161; exact-HEAD CI pending."
+          "status": "CI PASS 5/5 — PR #163 open; explicit timezone offset is enforced before source mutation. Review/merge pending."
+        },
+        {
+          "gate": "Live identity-status presentation",
+          "status": "PENDING — PR #164 open; five exact-HEAD checks in progress."
         }
       ],
       "affiliate_operation": {

@@ -19,17 +19,19 @@
 | Calendar window | 2026-12-16 through 2026-12-30 |
 | Operational readiness target | 2027-01-02 |
 | Incremental budget | R$ 0 |
-| Current main | `79d4ea4ad393af1cf080335c994147ba82f72d01` |
+| Current main | `928e3a0b9b9f1a4c25f1f7e29d6dc24c057c9102` |
 | Current objective | Deliver an evidence-backed, human-approved affiliate workflow from preserved source offers through product intelligence, content preparation, approval, draft/manual distribution and outcome reconciliation. |
-| Current PRs | [#159 merged](https://github.com/Mayerikson/intelligence-commerce-studio/pull/159) · [#161 open](https://github.com/Mayerikson/intelligence-commerce-studio/pull/161) · [#162 open](https://github.com/Mayerikson/intelligence-commerce-studio/pull/162) |
-| Next action | Complete independent review and merge of #161 through the approved PR process, then validate #162 after its prerequisite. Keep all six offers UNRESOLVED until owner-led verification and separate evidence are complete. |
+| Current PRs | [#161 merged](https://github.com/Mayerikson/intelligence-commerce-studio/pull/161) · [#163 open](https://github.com/Mayerikson/intelligence-commerce-studio/pull/163) · [#164 open](https://github.com/Mayerikson/intelligence-commerce-studio/pull/164) |
+| Next action | Review PR #163 (5/5 checks PASS) and finish exact-HEAD validation of PR #164 (five checks in progress). Preserve all six offers as blocked from catalog promotion pending attributable commercial evidence and owner approval. |
 
 ## Current acceptance boundaries
 
-- PR #159 is integrated; its six exact-HEAD checks passed.
-- PR #161 is open; all five exact-HEAD checks passed; PR remains open pending independent review and merge.
-- PR #162 is open and stacked on #161; it requires timezone-aware verification timestamps. Exact-HEAD CI is pending.
-- All six affiliate offers remain UNRESOLVED. Identity verification does not establish price, seller, commission, program eligibility, channel eligibility or media rights.
+- PR #159 and PR #161 are integrated; PR #161 passed five exact-HEAD checks.
+- PR #162 was closed as superseded; the timezone validation change was recreated in PR #163.
+- PR #163 is open with five exact-HEAD checks passed; independent review and merge remain pending.
+- PR #164 is open; five exact-HEAD checks were in progress at the latest inspection.
+- Manual identity verification proves listing identity only. It does not establish product/variant, price, seller, commission, program eligibility, channel eligibility or media rights.
+- All six offers remain blocked from catalog promotion until critical facts have attributable evidence and owner approval.
 - OpenPost remains draft-only. No publication, DMs, purchases, financial transactions or provider provisioning.
 - No zero-cost production combination covering compute, PostgreSQL, OIDC and recovery has been accepted.
 - Preserve the existing 15-day experiment and source records. Do not restart product selection.

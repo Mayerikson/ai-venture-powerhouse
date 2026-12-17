@@ -21,7 +21,7 @@ The sole principal delivery remains **ICS-AFFILIATE-001**, tracked by [ICS Issue
 | Repository | Main SHA at inspection | Main protected | Latest observed CI |
 |---|---|---:|---|
 | [AVP](https://github.com/Mayerikson/ai-venture-powerhouse) | `3e7b9847f2dc2bf02bb61fbc53c2effbbf7460ee` | No | Portfolio Governance Validation failed |
-| [ICS](https://github.com/Mayerikson/intelligence-commerce-studio) | `79d4ea4ad393af1cf080335c994147ba82f72d01` | No | Mainline checks passing; PR #161 still running one Windows baseline check |
+| [ICS](https://github.com/Mayerikson/intelligence-commerce-studio) | `928e3a0b9b9f1a4c25f1f7e29d6dc24c057c9102` | No | Mainline checks passing; PR #161 still running one Windows baseline check |
 | [Biblr](https://github.com/Mayerikson/Biblr) | `64e5cb2955b98df0b5db2ee916a855ba058e54cc` | Yes | Latest CI completed successfully |
 | [PIA](https://github.com/Mayerikson/Portfolio-Intelligence-Agent) | `6100d0197c173f88d5abf1a23daedfaeef5ff42c` | No | Latest mainline CI completed successfully |
 
@@ -54,12 +54,12 @@ Current [Issue #51](https://github.com/Mayerikson/intelligence-commerce-studio/i
 
 - PR #159 is merged at the current mainline. Its owner-scoped read-only evidence intake API and Owner Workspace panel passed six exact-HEAD checks: Studio Linux/Windows, complete baseline/integration Linux/Windows, PostgreSQL contract and cloud smoke.
 - PR #161 is open at `715b0f27eeb52ad4353c653b6d0bdd39f958d50a`. All five exact-HEAD checks have now passed: Studio Linux/Windows, complete baseline/integration Linux/Windows and fail-closed smoke. PR #161 remains open pending independent review and merge.
-- PR #162 is open and stacked on #161 at `ccff00dd5c38d6869046eb08a14ad1e3d48906db`. It requires an explicit UTC offset for manual identity-verification timestamps; exact-HEAD CI was not yet available.
+- PR #162 was closed as superseded. The timezone-aware timestamp correction was recreated in PR #163.
 - All six affiliate offers remain UNRESOLVED. Manual identity verification does not prove price, seller, commission, program eligibility, channel eligibility or media rights.
 - No production-ready zero-cost compute, PostgreSQL, OIDC and recovery combination has been accepted. No provider resources have been provisioned.
 - OpenPost remains draft-only. No publication, DMs, purchases or financial transactions.
 
-The next engineering action is to complete exact-HEAD validation of #161, then validate #162 after its prerequisite. Do not restart product selection or the existing 15-day experiment.
+The next engineering action is to complete independent review of PR #163 (five checks PASS) and finish exact-HEAD validation of PR #164 (five checks in progress at last inspection). Do not restart product selection or the existing 15-day experiment.
 
 ## 5. Biblr — queued, technically active but not the WIP delivery
 
@@ -112,7 +112,19 @@ This is a GitHub-backed code/documentation/CI review. It is not a pentest, produ
 
 - AVP PR #23 (`fix/governance`) is open. The validator implementation commit `d99db7fc8ce29d40297671ca6369b98651aa3db5` passed generated-board validation and all 8 governance unit tests.
 - A follow-up documentation synchronization commit is now the PR head `31b458305b77656a38656ec6d620920b2e4b5337`; its exact-HEAD CI rerun is pending.
-- ICS PR #161 completed all five exact-HEAD checks successfully. It remains open pending independent review and merge.
+- ICS PR #161 was merged into main after all five exact-HEAD checks passed.
 - ICS PR #162 remains open and stacked on #161; no exact-HEAD checks were available at the last query.
 - PIA PR #47 remains open; its single Lint/typecheck/test/build check passed. No merge performed.
 - Biblr latest mainline CI remained successful; its main ruleset still requires zero approvals.
+
+
+## 11. ICS execution synchronization — latest checkpoint
+
+- Canonical Issue #51 reports main `928e3a0b9b9f1a4c25f1f7e29d6dc24c057c9102`.
+- PR #161 is merged; five exact-HEAD checks passed.
+- PR #162 is closed as superseded. Its timezone-aware timestamp change was recreated as PR #163.
+- PR #163 is open at `00aad51bb7f546e28c518bbfaa650295e732c0a5`; all five exact-HEAD checks passed (Studio Linux/Windows, complete baseline/integration Linux/Windows and PostgreSQL contract).
+- PR #164 is open at `460de6151126251c7e5854f8be4cc3579e1b96fd`; all five checks were in progress at the latest inspection. It corrects the Owner Workspace display so a manually verified identity is distinct from still-pending commercial evidence.
+- All six offers remain blocked from catalog promotion until the required commercial facts and rights have attributable evidence and owner approval.
+- AVP PR #23 latest head `e58344661ebe05f248e0e04071eb0ce639589295` passed the governance workflow and all 8 unit tests; PR #23 remains open.
+- AVP Issue #24 tracks branch ruleset hardening across the four repositories.
