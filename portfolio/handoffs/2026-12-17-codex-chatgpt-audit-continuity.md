@@ -162,3 +162,26 @@ Na retomada:
 - Código dos quatro projetos: não foi alterado nem auditado nesta sessão.
 - Arquivos de código: nenhum alterado.
 - Próximo passo único: na próxima sessão, reconciliar o estado canônico de ICS antes de decidir se a proposta de auditoria permanece capturada ou pode ser promovida pelo Founder.
+
+## 14. Pacote completo de prompts publicado no AVP
+
+Após a criação inicial deste handoff, foi recuperado o texto-base original de 609 linhas na biblioteca do ChatGPT e preservado sem edição. Também foi criado o conjunto operacional V3.1 para os dois modos de execução.
+
+Índice canônico: [governance/prompts/README.md](../../governance/prompts/README.md)
+
+Documentos:
+- [Prompt Mestre V3.1 consolidado](../../governance/prompts/PROMPT-MESTRE-V3.1-CONSOLIDADO.md)
+- [Prompt operacional Codex](../../governance/prompts/PROMPT-OPERACIONAL-CODEX-AUDITORIA.md)
+- [Prompt operacional GPT](../../governance/prompts/PROMPT-OPERACIONAL-GPT-AUDITORIA-E-REVISAO.md)
+- [Modo GPT-only, sem Codex](../../governance/prompts/MODO-GPT-ONLY-AUDITORIA-SEM-CODEX.md)
+- [Prompt Mestre base original recuperado, 609 linhas](../../governance/prompts/PROMPT-MESTRE-BASE-ORIGINAL-RECUPERADO.md)
+
+O índice também foi adicionado ao README do repositório.
+
+**Distinção de versões:** o documento recuperado de 609 linhas é a fonte-base histórica. O V3.1 consolidado é uma versão organizada que incorpora as evoluções discutidas: evidências obrigatórias, seis relatórios, gates de aprovação, três camadas de controle de IA, auditoria quinzenal, aprendizado cruzado, governança AVP e alternativa GPT-only. Não afirmar que o arquivo-base original já continha todas essas evoluções.
+
+**Modos operacionais:**
+- Codex + GPT: Codex coleta evidências técnicas e executa validações permitidas; GPT realiza análise de negócio/produto e revisão adversarial.
+- GPT-only: GPT usa GitHub conectado ou arquivos/logs fornecidos; mantém os mesmos seis entregáveis, mas marca como NOT RUN / NOT VERIFIED qualquer teste, benchmark ou stress test que não possa executar.
+
+A publicação desses documentos é manutenção documental de governança. Ela não altera a entrega principal, não libera o WIP, não autoriza novas implementações, merges ou ações externas.
