@@ -22,6 +22,9 @@ This folder contains the complete, versioned prompt set for auditing BIBLR, ICS,
 6. [Conversation continuity handoff](../../portfolio/handoffs/2026-12-17-codex-chatgpt-audit-continuity.md)  
    Captures the discussion, decisions and restart instructions from 2026-12-17.
 
+7. [Decision Register V3.1](DECISION-REGISTER-V3.1.md)  
+   Chronological/subject-based record of the requirements and decisions behind the prompt system.
+
 ## Operating modes
 
 ### Mode A — Codex + GPT (preferred when both are available)
