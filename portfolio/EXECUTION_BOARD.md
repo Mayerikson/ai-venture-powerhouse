@@ -1,86 +1,59 @@
 # Portfolio Execution Board
 
-Generated from `portfolio/active-delivery.yml`. Edit the YAML source, not this file.
+> Generated from portfolio/active-delivery.yml. Edit the YAML source, not this file.
 
-**Last reconciled:** 2026-12-15  
+**Last reconciled:** 2026-12-17  
 **Portfolio WIP:** 1 principal delivery  
 **Enforcement:** progressive
 
 ## Active delivery
 
-### ICS-AFFILIATE-001 — ICS
+### BIBLR-DSS001 — BIBLR
 
-- **Status:** ACTIVE
-- **Objective:** Deliver an evidence-backed, human-approved ICS commercial workflow from the owner's already selected products through product intelligence, content preparation, approval, distribution draft/manual fallback and affiliate outcome reconciliation.
-- **Approved calendar window:** 2026-12-16 through 2026-12-30; operational readiness target 2027-01-02.
-- **Repository:** https://github.com/Mayerikson/intelligence-commerce-studio
-- **Next action:** Operator imports the original workbook through Products → Importar workbook original da campanha ICS, reviews the preview and confirms source-only persistence. Then verify each of the six listing identities with direct marketplace listing evidence before candidate creation. Preserve both conflicting schedules until owner selects the canonical plan.
+- **Status:** BLOCKED
+- **Objective:** Homologate the complete existing 27-scene DSS001 documentary: editorial closure, 60–120 second sample, audiovisual review and full MP4 playback, with approved Charon, image provenance, synchronized subtitles and cinematic motion.
+- **Effort target:** 30 hours / 30 days; not a calendar deadline.
+- **Repository:** https://github.com/Mayerikson/Biblr
+- **Next action:** Establish the actual zero-cost Charon dispatch prerequisites under issue #104 (rights and owner-controlled external authority) before generating the four-scene sample.
 
 ## Evidence and linked PRs
 
 | Evidence | State | Reference |
 |---|---|---|
-| ICS-AFFILIATE-001 approved delivery issue | OPEN_P0_OWNER_APPROVED; sole principal delivery 2026-12-16 to 2026-12-30; readiness target 2027-01-02. | [link](https://github.com/Mayerikson/intelligence-commerce-studio/issues/51) |
-| Opportunity Radar PR #49 | CLOSED_MERGED in current GitHub state; conflicts with Issue #51 instruction to keep Draft/no merge without separate approval. No merge performed in this session. Audit trail/authorization discrepancy to reconcile. | [link](https://github.com/Mayerikson/intelligence-commerce-studio/pull/49) |
-| Gate Hardening PR #44 | CLOSED_MERGED in current GitHub state; conflicts with Issue #51 instruction to keep independent/no merge without explicit approval. No merge performed in this session. Audit trail/authorization discrepancy to reconcile. | [link](https://github.com/Mayerikson/intelligence-commerce-studio/pull/44) |
-| Campaign Source Intake PR #56 | CLOSED_MERGED; four hosted Linux/Windows CI jobs PASS; original workbook still not imported into operational runtime. | [link](https://github.com/Mayerikson/intelligence-commerce-studio/pull/56) |
-| Product Intelligence intake PR #53 | Feature work is present in integrated mainline; strict CSV/XLSX intake, preview/confirmation and candidate-only import are available. | [link](https://github.com/Mayerikson/intelligence-commerce-studio/pull/53) |
-| Superseded campaign intake PR #54 | OPEN_DRAFT; superseded as integration path by PR #56; preserve, do not merge. | [link](https://github.com/Mayerikson/intelligence-commerce-studio/pull/54) |
-| ICS documentation/operating model PR #52 | OPEN_DRAFT; documentation only; records agent-operated business model and delivery plan. | [link](https://github.com/Mayerikson/intelligence-commerce-studio/pull/52) |
-| AVP reprioritization PR #19 | OPEN_DRAFT; contains proposed canonical WIP transition to ICS-AFFILIATE-001; main must reflect Issue #51. | [link](https://github.com/Mayerikson/ai-venture-powerhouse/pull/19) |
-| Manus audit | Original report recovered in Library; P2 authorization documentation PASS; P2 partial re-import PASS; P2 Windows ACL PARTIAL; P3 smoke evidence PARTIAL. | Not linked |
-| Windows 10 native evidence | 175/175 tests, MVP/Research integration and smoke PASS; ACL verifier TRUE. Tested SHA 0297fe90... is DIVERGED from main snapshot 0dfe646... (3 commits ahead, 39 behind, 54 changed paths); cannot attribute to integrated tree. Windows 11 NOT_RUN. | [link](https://github.com/Mayerikson/intelligence-commerce-studio/blob/feat/opportunity-radar-001-local-mvp/docs/validation/evidence/ics-affiliate-001/windows-10-2026-12-15.md) |
-| Owner-reported WhatsApp experiment | RUNNING_15_DAY_MANUAL_EXPERIMENT; preserve; exact dates/results not independently verified. | Not linked |
-| Original ICS campaign workbook — source intake verified | FOUND_IN_LIBRARY; ICS_Campanha_Afiliados_15-31_Dez_2026.xlsx; SHA-256 d7eaf58ca04f943a868ca55a5b795620e0b310d30bd9af9ec48658cc93a7ac31; 18,547 bytes; six tabs; six affiliate source links (4 Mercado Livre, 2 Amazon); 17 schedule rows; 1 Amazon Beauty ranking reference (not a product). All six product names, prices, commission percentages and sellers blank; category is provisional 'Beleza (confirmar)'. No product identities resolved and no catalog promotion authorized. A second 'Plano Simples' workbook has a different 3-post/week schedule and same six short links; preserve both schedules as conflicting source artifacts pending owner decision. | Not linked |
-| Original workbook parser validation + PR #56 CI | PASS — exact original XLSX bytes parsed: 6 tabs, 6 source links, 17 schedule rows, 1 ranking reference, 8 scripts, 3 partner messages; six product names/prices/commissions UNKNOWN; zero catalog promotions. PR #56 hosted CI: Ubuntu + Windows Python 3.12 jobs both PASS. Persistent local runtime import remains NOT RUN because it requires operator session/upload/confirmation. | [link](https://github.com/Mayerikson/intelligence-commerce-studio/pull/56) |
+| Editorial checkpoint PR #157 | Head ffe3ef11908d2659d79c09c5af030f905d700fab; previously reported 956 Python tests PASS, 3/3 PR workflows. 27 scenes preserved. | [link](https://github.com/Mayerikson/Biblr/pull/157) |
+| Charon authority and rights | BLOCKED: owner-controlled external service and rights/scoped approval required; reference master recovered. | [link](https://github.com/Mayerikson/Biblr/issues/104) |
+| FLUX hosted commercial rights | BLOCKED; no live calls. | [link](https://github.com/Mayerikson/Biblr/issues/160) |
 
 ## Acceptance gates
 
 | Gate | Status |
 |---|---|
-| Workstream A — baseline and reconciliation | PARTIAL — #49/#44/#56 are merged in current GitHub state; #49/#44 merge status conflicts with Issue #51 and needs audit-trail reconciliation. |
-| Manus P2 authorization documentation | PASS — local/offline approval distinguished from cloud/LIVE01 and other excluded actions. |
-| Manus P2 partial re-import contract | PASS — omitted optional fields preserved; explicit divergence rejected; regression test present. |
-| Manus P2 Windows ACL | PARTIAL — implementation/hosted CI and Windows 10 verifier PASS; tested SHA is divergent from main; Windows 11 NOT_RUN; raw SDDL evidence incomplete. |
-| Manus P3 HTTP smoke evidence | PARTIAL — expanded CI evidence records SHA/environment/endpoints/status/exit code and no DB without token; exact command/manifest chain incomplete. |
-| Native Windows 10/11 on integrated current head | NOT_VERIFIED — Windows 10 evidence belongs to a divergent snapshot; Windows 11 NOT_RUN. |
-| Product Intelligence — selected products imported with provenance | PARTIAL — actual original workbook parsed successfully and hosted Windows/Linux CI passed; source intake path is merged. Six records remain unresolved and blocked; persistent runtime database import still requires operator upload/confirmation. |
-| Sourced, versioned content package with claims and asset provenance | NOT_STARTED |
-| Human approval bound to content hash/version and destination | NOT_STARTED |
-| OpenPost draft flow or documented manual fallback | NOT_STARTED |
-| Affiliate result import and reconciliation with correct status distinctions | NOT_STARTED |
-| Dashboard, regression, backup/restore and end-to-end demonstration | NOT_STARTED |
-| Operational readiness report for 2027-01-02 and owner acceptance | PENDING |
+| Recover existing assets | PARTIAL — reference master recovered; owner confirms no later production. |
+| Editorial 27 scenes | PARTIAL — references corrected; human source and content review pending. |
+| 60–120 second sample | BLOCKED — provider gates. |
+| Audiovisual sample homologation | NOT_STARTED |
+| Full documentary rendered and watched | NOT_STARTED |
 
 ## Scope lock
 
 ### Allowed
 
-- Preserve and reconcile existing Opportunity Radar and Gate Hardening work; verify the four previously authorized Manus corrections in PR #49 without modifying PR #44.
-- Import and structure the products already selected and checked by the owner; do not restart product selection absent a documented evidence gap or owner decision.
-- Implement Product Intelligence intake, evidence/provenance, deterministic scoring and history using existing ICS domain services.
-- Implement assisted, sourced Content Engine outputs with claims, asset provenance, disclosure and human review.
-- Implement auditable Approval Engine bound to content version/hash and destination.
-- Prepare OpenPost draft integration only if documented API, deployment, license, security and zero-cost gates pass; otherwise deliver a documented manual publishing fallback.
-- Implement authorized affiliate result import/reconciliation and a dashboard distinguishing clicks, attributed orders, approved/cancelled orders and pending/approved/paid commissions.
-- Preserve SQLite and validate any PostgreSQL adapter before cloud use; deliver regression, backup/restore, end-to-end evidence and handoff.
-- Continue the already-running 15-day WhatsApp commercial experiment separately and use its actual results as evidence; do not interrupt it.
+- Recover existing assets without regenerating them.
+- Close only factual editorial issues on the existing 27 scenes.
+- Produce a 60–120 second audiovisual sample with Charon and definitive licensed images, respecting applicable gates.
+- Homologate sample and produce, render and watch the complete documentary.
 
 ### Not authorized
 
-- No merge of PR #44 or #49 without separate explicit Founder approval.
-- Do not modify PR #44 as part of PR #49 remediation.
-- No paid services, APIs, hosting, ads, contractors or incremental cash spending without new explicit approval; target incremental budget remains R$ 0.
-- No autonomous publication, DMs, purchases, account changes or financial transactions.
-- No unauthorized scraping, fabricated demand/claims/reviews, unlicensed media or credentials in GitHub.
-- No public SaaS, multi-tenancy, billing, broad multi-agent runtime or unrelated venture delivery.
-- Do not claim LIVE01, marketplace integration or commercial success without direct evidence.
+- No new architecture, unrelated modules, or repeated audits.
+- No paid calls, secret disclosure, fabricated approvals, gate bypass or publication.
+- Do not activate providers until actual rights, cost and authority gates are satisfied.
 
 ## Other ventures
 
 | Venture | State | Rule |
 |---|---|---|
-| BIBLR | QUEUED_NOT_ACTIVE | Preserve roadmap and evidence; no principal delivery until ICS-AFFILIATE-001 is accepted or Founder reprioritizes. |
+| ICS | SUSPENDED_NOT_ACTIVE | Preserve ICS-AFFILIATE-001 checkpoint íntegro em suspended_deliveries; bounded manual experiment unchanged; resume after documentary homologation and Founder transition. |
 | PIA | FROZEN_NOT_ACTIVE | Maintenance only for urgent incidents or explicitly authorized supporting governance work; do not expand S0-S2 while frozen. |
 | AVP | GOVERNANCE_CONTROL_PLANE | Maintain portfolio governance and reconcile the single WIP state; no separate venture delivery. |
 
