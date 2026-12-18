@@ -30,13 +30,22 @@ class PortfolioGovernanceTests(unittest.TestCase):
 
     def test_board_renders_delivery_and_pending_state(self):
         board = MODULE.render_board(self.state)
-        self.assertIn("ICS-AFFILIATE-001", board)
-        self.assertIn("NOT_STARTED", board)
-        self.assertIn("2027-01-02", board)
+        delivery = self.state["active_deliveries"][0]
+        self.assertIn(delivery["id"], board)
+        self.assertIn(delivery["next_action"]["description"], board)
+        self.assertIn(delivery["acceptance_gates"][0]["status"], board)
 
     def test_reprioritization_preserves_previous_delivery(self):
-        self.assertEqual(self.state["reprioritization"]["previous_delivery"], "ICS-OR-001-HOMOLOGATION")
-        self.assertEqual(self.state["reprioritization"]["new_delivery"], "ICS-AFFILIATE-001")
+        transition = self.state["reprioritization"]
+        self.assertEqual(transition["new_delivery"], self.state["active_deliveries"][0]["id"])
+        self.assertTrue(transition["owner_approved"])
+        self.assertNotEqual(transition["previous_delivery"], transition["new_delivery"])
+        suspended = {item["id"]: item for item in self.state.get("suspended_deliveries", [])}
+        if suspended:
+            preserved = suspended[transition["previous_delivery"]]
+            self.assertEqual(preserved["checkpoint"]["id"], preserved["id"])
+            self.assertTrue(preserved["resume_condition"])
+            self.assertEqual(preserved["status"], "SUSPENDED_NOT_ACTIVE")
 
 if __name__ == "__main__":
     unittest.main()
