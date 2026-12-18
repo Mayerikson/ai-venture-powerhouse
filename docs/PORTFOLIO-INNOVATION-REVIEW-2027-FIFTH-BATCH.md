@@ -379,3 +379,153 @@ Sequência proposta pelo Founder: inventário → auditoria inicial V3.1 de leit
 ### 9.5 Evidências, limites e handoff
 
 Evidências de continuidade: seção 3 (baselines originais com SHA), [Future Idea Register](../portfolio/FUTURE-IDEA-REGISTER.md), [V3.1](../governance/prompts/DECISION-REGISTER-V3.1.md), [Focus Lock](../portfolio/FOCUS-LOCK-AND-DELIVERY-CONTROL.md), [estado canônico](../portfolio/active-delivery.yml), [Knowledge Governance](../knowledge/KNOWLEDGE-GOVERNANCE.md), [AVP status](STATUS.md), [policy engine](../runtime/src/avc/policy.py), [PIA Opportunity & Learning](https://github.com/Mayerikson/Portfolio-Intelligence-Agent/blob/6100d0197c173f88d5abf1a23daedfaeef5ff42c/docs/knowledge/OPPORTUNITY-LEARNING-SPEC.md). Esta avaliação é uma inferência estratégica fundamentada nas fontes do lote, não auditoria independente nem prova de execução das capacidades. A imagem inicial/segundo anexo não verificáveis continuam marcados como limitação; não inferir seu conteúdo. Testes de produto NOT RUN; sem alteração de código, políticas operacionais, prioridades, despesas, agendamento, integração ou WIP. **Próxima ação única:** utilizar este adendo junto com o lote original na auditoria de referência V3.1, quando expressamente solicitada pelo Founder.
+
+
+## 10. Adendo — rentabilidade e inteligência comercial transversal (2026-12-18)
+
+**Vínculo:** [PR #27](https://github.com/Mayerikson/ai-venture-powerhouse/pull/27) e [PR #28](https://github.com/Mayerikson/ai-venture-powerhouse/pull/28), ambas já integradas. Lote AVP-INNOVATION-2026-12-17-B05. **Fonte:** discussão de estratégia de monetização com o Founder e sua autorização expressa de 2026-12-18 para adicionar as oito propostas e preservar a análise como insumo da auditoria completa. **Estado institucional: CAPTURED para todas as oito; classificação do trabalho: CAPTURE-ONLY, registro documental expressamente solicitado.** As 30 ideias originais e as 12 capacidades da seção 9 são preservadas. AVP-13 a AVP-20 são identificadores locais ao adendo institucional (20 capacidades/propostas detalhadas ao todo), não entregas adicionais. ICS-AFFILIATE-001 permanece ACTIVE, WIP=1. Não constitui aprovação de execução, alteração da V3.1 ou do roadmap, mudança de prioridade, autorização de gastos, novo projeto ou autorização de merge.
+
+### 10.1 Objetivo e princípio Value & Profitability First
+
+Construir uma empresa economicamente sustentável, não apenas software tecnicamente sofisticado. Cada iniciativa deve demonstrar uma justificativa de valor econômico direto ou indireto: receita, margem, economia, redução de risco, prevenção de retrabalho ou viabilização de uma capacidade comercial. Publicidade, visualizações e seguidores são canais complementares de distribuição/monetização, não o único modelo de receita. Não confundir audiência com vendas, faturamento com lucro, nem economia de horas com caixa recebido. Segurança, conformidade, testes e documentação podem agregar valor indireto sem receita própria; não exigir retorno comercial isolado de todo controle necessário.
+
+**Portfolio Profitability Intelligence (PPI)** é a proposta de capacidade transversal: identificar, investigar, validar, acompanhar e reavaliar modelos de negócio e oportunidades de monetização; apoiar a Innovation Intelligence e a Continuous Assurance sem duplicar o PIA ou criar um quinto projeto. AVP mantém a decisão institucional e o histórico; PIA pode apoiar a análise; as ventures mantêm as evidências operacionais e comerciais nas fontes canônicas. O Founder decide. São hipóteses, não funcionalidades confirmadas.
+
+### 10.2 Oito propostas institucionais capturadas
+
+| ID | Proposta | Compatibilidade estratégica AVP | Justificativa, limite e condição de avaliação |
+|---|---|---|---|
+| AVP-13 | Portfolio Profitability Intelligence | SIM | Visão transversal de receita, economia, viabilidade e priorização. Confrontar V3.1, PIA e registros atuais; evitar motor paralelo. Reavaliar após auditoria e identificação de lacunas. |
+| AVP-14 | Value & Profitability First | SIM | Avaliar valor econômico direto ou indireto sem penalizar segurança, conformidade e controles necessários. Proposta de princípio, não política aprovada; verificar alinhamento ao Charter e à V3.1. |
+| AVP-15 | Validação de demanda e disposição a pagar | SIM | Diferenciar problema real, interesse, demanda e pagamento. Entrevistas, propostas, pilotos e pagamentos efetivos como evidências quando autorizados; não inventar demanda ou usar visualizações como prova. |
+| AVP-16 | Monetização integrada entre quatro projetos | SIM | PIA diagnostica, ICS investiga/Opera comercialmente, Biblr produz conteúdo e AVP governa; vender solução útil ao cliente. Depende de integração e direitos comprovados; não há necessidade de vender quatro softwares nem concentrar dados sensíveis. |
+| AVP-17 | Modelos de receita recorrente | PARCIALMENTE | Assinaturas, contratos de serviço, manutenção e relatórios recorrentes podem melhorar previsibilidade quando a dor também for recorrente. Não criar cobrança, planos ou multi-tenancy sem demanda, margem e aceite. |
+| AVP-18 | Comercialização de serviços antes de SaaS | SIM | Testar entrega de resultado e disposição a pagar, reutilizando capacidades existentes antes de ampliar produto. Validar custo real, tempo, qualidade, direitos e escopo; sem iniciar agência ou nova entrega automaticamente. |
+| AVP-19 | Análise de margem e custo por entrega | SIM | Apurar receitas realizadas, custos variáveis e fixos relevantes, tempo, tokens, licenças, impostos aplicáveis, devoluções e comissões; distinguir resultados de estimativas. Depende de dados confiáveis e revisão humana. |
+| AVP-20 | Reavaliação periódica dos modelos de negócio | SIM | Reexaminar demanda, custos, retenção e retorno com evidência nova; aproveitar Portfolio Review, AVP-04 e assurance, sem duplicar cadência. Alteração de prioridades e investimento exigem decisão do Founder. |
+
+Compatibilidade conceitual não é viabilidade técnica ou comercial comprovada. Todos os IDs permanecem CAPTURED. A classificação de AVP-17 como condicionada é análise consultiva: receita recorrente não é justificativa suficiente para adicionar billing ou assinaturas. Nos quatro projetos, AVP-14/15/19 aplicam-se como critérios, AVP-13/20 são governança AVP com apoio PIA, AVP-16 é hipótese de integração entre especialidades, AVP-17/18 dependem de cliente e oferta específicos. Não duplicar mecanismos.
+
+### 10.3 BIBLR — vender produção audiovisual, não depender de audiência
+
+| Modelo de receita | Potencial consultivo |
+|---|---|
+| Documentários sob encomenda | Muito alto |
+| Produção recorrente de vídeos para empresas | Muito alto |
+| Pacotes de shorts para clientes | Alto |
+| Produção audiovisual para instituições religiosas | Alto |
+| Conteúdo para escolas, cursos e instituições educacionais | Alto |
+| Licenciamento de conteúdo original | Alto |
+| Produção white-label para agências | Alto |
+| Acesso ao pipeline por assinatura | Futuro |
+| API de produção audiovisual | Futuro |
+| Monetização baseada em visualizações | Complementar |
+
+Clientes hipotéticos: igrejas e instituições religiosas, canais de documentários, produtores de cursos, escolas, agências e empresas com necessidades institucionais. O cliente paga pelo resultado, sem necessariamente conhecer o pipeline. Sugestão consultiva: produção como serviço depois da homologação DSS001 (pipeline próprio, evidência de qualidade e custo por entrega); considerar produto SaaS/API somente após demanda comprovada. Validar licença comercial de modelos, imagens, áudio, fontes, direitos de uso e distribuição, contratos e qualidade antes de vender ou licenciar. Não assumir homologação, licença, capacidade produtiva, clientes, audiência ou faturamento. Referências: baseline Biblr da seção 3; [issue de direitos comerciais FLUX #160](https://github.com/Mayerikson/Biblr/issues/160) a conferir na auditoria (estado atual não verificado neste adendo).
+
+### 10.4 ICS — monetizar inteligência comercial e resultados de vendas
+
+| Modelo de receita | Potencial consultivo |
+|---|---|
+| Comissões de afiliados nas próprias operações | Muito alto |
+| Venda de produtos próprios | Alto |
+| Participação nas operações de parceiros | Alto |
+| Relatórios de oportunidades comerciais | Alto |
+| Pesquisa de produtos sob encomenda | Alto |
+| Inteligência de mercado por assinatura | Alto |
+| Gestão comercial assistida para pequenos vendedores | Alto |
+| Licenciamento do motor de Product Intelligence | Futuro |
+| Plataforma multi-conta por assinatura | Futuro |
+| Produção comercial integrada ao Biblr | Alto |
+
+O ICS pode gerar receita internamente antes de ser vendido como software: descobrir produtos, preparar conteúdo, operar afiliados e reconciliar vendas/recebimentos reais. Ciro e radar multifonte, inclusive China e Índia, são possibilidades de inteligência de mercado a confrontar com o que já existe, fontes autorizadas e confiabilidade/custo. Não abrir frente para implementar essas ideias ou reiniciar o piloto. Sugestão consultiva: validar operação existente, margem líquida, atribuição, cancelamentos e comissões efetivamente recebidas antes de oferecer inteligência a terceiros. Participação de parceiros, produtos próprios e prestação de serviço exigem condições comerciais, responsabilidades, direitos e aprovação; nenhuma nova despesa. Evidências: seção 3, entrega ICS-AFFILIATE-001 e registros do piloto; resultados comerciais não demonstrados neste adendo.
+
+### 10.5 PIA — inteligência para decisões empresariais (não gestão de investimentos pessoais)
+
+| Modelo de receita | Potencial consultivo |
+|---|---|
+| Diagnóstico de portfólio de projetos | Alto |
+| Relatórios executivos personalizados | Alto |
+| Análises de viabilidade de projetos | Alto |
+| Avaliação e priorização de iniciativas | Alto |
+| Inteligência empresarial recorrente | Alto |
+| Consultoria de planejamento e execução | Alto |
+| Licenciamento de ferramentas analíticas | Futuro |
+| Plataforma de inteligência empresarial por assinatura | Futuro |
+
+Cliente hipotético: organização com várias iniciativas concorrentes, dificuldade de identificar prioridades, desperdícios, riscos e oportunidades. Relatórios fundamentados podem apoiar decisões. Validar no próprio portfólio antes de comercializar; PIA produz inteligência analítica, AVP retém governança e decisão, evitando dois produtos para a mesma função. Proteger dados empresariais, acesso, evidências e responsabilidade humana. Evidências: baseline PIA, Knowledge Model e Opportunity & Learning referenciados nas seções 3 e 9. Sem prova de demanda, disponibilidade operacional para terceiros, ou autorização de expansão.
+
+### 10.6 AVP — eficiência empresarial e serviços de governança demonstrados
+
+| Modelo de receita ou benefício econômico | Potencial consultivo |
+|---|---|
+| Redução dos custos internos de desenvolvimento | Muito alto |
+| Redução de desperdício de tokens e infraestrutura | Muito alto |
+| Prevenção de retrabalho e duplicidades | Muito alto |
+| Auditoria tecnológica de empresas | Alto |
+| Auditoria de projetos desenvolvidos com IA | Alto |
+| Governança de agentes de IA | Alto |
+| Auditoria recorrente de processos de software | Alto |
+| Diagnóstico de oportunidades de automação | Alto |
+| Consultoria de arquitetura e governança de IA | Alto |
+| Licenciamento do sistema de governança | Futuro |
+
+Primeiro demonstrar capacidade de governar e auditar a própria empresa. Só depois considerar consultoria tecnológica assistida, diagnóstico, auditoria recorrente e licenciamento quando houver qualidade, independência, evidências, escopo autorizado e demanda. Não confundir consultoria proposta com certificação ou garantia profissional independente. Evitar trabalho dispensável pode liberar capacidade (exemplo hipotético: evitar 100 horas de implementação desnecessária), mas não equivale a receita ou redução de desembolso automaticamente. Medir benefício contra baseline e não duplicar contagem entre ventures. Evidências: seções 1–3 e 9, V3.1, Focus Lock e AVP roadmap; retorno e maturidade comercial não comprovados.
+
+### 10.7 Integração e critérios de monetização
+
+A hipótese de oferta integrada: PIA aporta diagnóstico; ICS aporta inteligência e operação comercial; Biblr produz material audiovisual; AVP mantém governança, auditoria, segurança, custos e resultados. Cliente contrata solução para problema, não precisa comprar quatro softwares; combinação somente quando necessária e viável. Não duplicar competências nem assumir integração operacional.
+
+| Critério | Pergunta de avaliação |
+|---|---|
+| Problema real | Quem precisa da solução e o que acontece sem ela? |
+| Cliente | Quem usa, decide e paga? |
+| Receita | Qual mecanismo de cobrança ou geração de receita? |
+| Demanda | Que evidência direta existe de necessidade comercial? |
+| Disposição a pagar | Há interesse verificável, proposta aceita ou pagamento efetivo? |
+| Custo inicial | Qual esforço e desembolso para construir? |
+| Custo operacional | Quanto custa entregar, manter e atender? |
+| Margem | Quanto permanece após custos atribuíveis? |
+| Recorrência | A necessidade e o pagamento são recorrentes? |
+| Tempo de retorno | Quando e sob quais hipóteses o benefício poderá ocorrer? |
+| Diferencial | Por que o cliente escolheria esta solução? |
+| Reaproveitamento | Quais capacidades comprovadas já resolvem parte da dor? |
+| Custo de oportunidade | Outra iniciativa pode entregar valor superior com os mesmos recursos? |
+| Valor indireto | Reduz custos, risco, retrabalho ou viabiliza resultado comercial? |
+
+Manter separadas receita bruta, receita efetiva, custos, margem e lucro: margem de contribuição = receita líquida de deduções aplicáveis menos custos/despesas variáveis atribuíveis; margem percentual somente com denominador positivo; resultado econômico exige também custos fixos relevantes, provisões e responsabilidades. Tempo do Founder deve ser registrado sem confundir custo de oportunidade com desembolso. Receita recorrente validada, retenção, aquisição, capacidade de entrega e concentração de clientes são dimensões adicionais quando pertinentes. Sem dados, marcar NÃO VERIFICADO ou hipótese; não atribuir preços, mercado, lucro ou retorno fictícios. Nenhuma despesa incremental autorizada (R$ 0).
+
+### 10.8 Matriz de priorização econômica proposta
+
+Pesos reaproveitam a discussão de avaliação comparativa do portfólio, sem substituir automaticamente a política/matriz V3.1.
+
+| Critério | Peso proposto |
+|---|---:|
+| Demanda comercial | 25% |
+| Tempo até o retorno | 20% |
+| Potencial de receita ou economia | 15% |
+| Diferencial competitivo | 10% |
+| Compatibilidade estratégica | 10% |
+| Esforço de implementação | 10% |
+| Riscos | 5% |
+| Aprendizado e reaproveitamento | 5% |
+| Total | 100% |
+
+A pontuação deverá distinguir fatos/inferências/hipóteses, indicar confiança, fontes e critérios não verificáveis. Não usar peso para dar aparência de precisão a estimativas frágeis. Em iniciativas obrigatórias (segurança, conformidade, integridade), avaliar o valor indireto e risco de não agir. Não alterar a entrega ativa com base em ranking consultivo.
+
+| Ordem comercial preliminar | Projeto | Hipótese de valor |
+|---|---|---|
+| 1 | ICS | Validar vendas/comissões na operação própria. |
+| 2 | BIBLR | Após homologação, validar produção audiovisual sob encomenda. |
+| 3 | AVP | Demonstrar eficiência interna, depois ofertas de auditoria e governança. |
+| 4 | PIA | Validar inteligência no portfólio, depois serviços analíticos externos. |
+
+Essa ordem é uma hipótese de potencial comercial para investigação, não cronograma, previsão de receita ou reprioritização de desenvolvimento. Não há obrigação de monetizar cada venture como produto autônomo se o valor institucional integrado for superior e mensurável.
+
+### 10.9 Insumo da auditoria e handoff
+
+A auditoria completa V3.1 deve testar as hipóteses acima contra objetivos e código atuais, roadmaps, PRs/issues/histórico, capacidades efetivamente homologadas, dependências, licenças, dados comerciais e custos disponíveis; separar implementado, planejado, hipótese e NÃO VERIFICADO. Cruzar com CAPTURED anteriores e achados; registrar modelos comerciais incompatíveis e condições de reavaliação. Integrar aos quatro relatórios individuais, comparação e Master Action Plan existentes, sem sétimo relatório obrigatório. Proteger privacidade, segredos e acesso a dados comerciais. Não iniciar contato comercial, anúncio, cobrança, publicação, contratação, automação ou outro projeto.
+
+Referências: evidências e baselines das seções 3 e 9; [V3.1](../governance/prompts/DECISION-REGISTER-V3.1.md); [Focus Lock](../portfolio/FOCUS-LOCK-AND-DELIVERY-CONTROL.md); [estado canônico](../portfolio/active-delivery.yml); [roadmap institucional](../portfolio/ROADMAP-2027.md); [Future Idea Register](../portfolio/FUTURE-IDEA-REGISTER.md). A avaliação de mercado/prontidão é consultiva em relação às fontes previamente consultadas, sem pesquisa nova de mercado, validação com clientes, testes de produto ou afirmações quantitativas de retorno.
+
+**Handoff:** autorização exclusiva de captura documental, relacionada à PR #28 integrada. Somente este relatório e referência no registro de ideias; sem mudança de código, roadmap, política canônica, WIP ou prioridades. Testes de produto NOT RUN. **Próxima ação única:** usar as 30 ideias originais, os 20 detalhamentos institucionais e as hipóteses de monetização como insumos na auditoria completa V3.1 quando solicitada pelo Founder.
