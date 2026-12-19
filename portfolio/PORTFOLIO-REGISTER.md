@@ -1,5 +1,7 @@
 # Portfolio Register
 
+**Corte vigente · 13/12/2026.** ICS P0 / ACTIVE, Biblr P1 / QUEUED, PIA e demais iniciativas FROZEN. AVP atua na governança documental, com runtime e integrações congelados. Consulte a [ADR-0005](../decisions/ADR-0005-PORTFOLIO-PRIORITY-2027.md) para as condições de reativação.
+
 | Venture | Mission | Institutional relationship | Canonical source |
 |---|---|---|---|
 | Biblr | Biblical research and audiovisual production | Independent venture supervised through its Biblr Supervisor | Biblr repository |
