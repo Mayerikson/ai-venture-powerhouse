@@ -30,13 +30,18 @@ class PortfolioGovernanceTests(unittest.TestCase):
 
     def test_board_renders_delivery_and_pending_state(self):
         board = MODULE.render_board(self.state)
-        self.assertIn("ICS-AFFILIATE-001", board)
+        self.assertIn("BIBLR-MVP2-MOTION-001", board)
         self.assertIn("NOT_STARTED", board)
-        self.assertIn("2027-01-02", board)
+        self.assertIn("PAUSED_NOT_ACTIVE", board)
 
     def test_reprioritization_preserves_previous_delivery(self):
-        self.assertEqual(self.state["reprioritization"]["previous_delivery"], "ICS-OR-001-HOMOLOGATION")
-        self.assertEqual(self.state["reprioritization"]["new_delivery"], "ICS-AFFILIATE-001")
+        self.assertEqual(self.state["reprioritization"]["previous_delivery"], "ICS-AFFILIATE-001")
+        self.assertEqual(self.state["reprioritization"]["new_delivery"], "BIBLR-MVP2-MOTION-001")
+        previous = self.state["paused_deliveries"][0]
+        self.assertEqual(previous["status"], "PAUSED_BY_OWNER")
+        self.assertEqual(previous["previous_active_snapshot"]["id"], "ICS-AFFILIATE-001")
+        self.assertEqual(previous["previous_active_snapshot"]["deadline"]["operational_readiness_date"], "2027-01-02")
+        self.assertEqual(self.state["reprioritization_history"][-1]["new_delivery"], "ICS-AFFILIATE-001")
 
 if __name__ == "__main__":
     unittest.main()
