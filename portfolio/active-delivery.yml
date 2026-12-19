@@ -9,7 +9,7 @@
     "enforcement": "progressive",
     "source_of_truth": "portfolio/active-delivery.yml",
     "generated_board": "portfolio/EXECUTION_BOARD.md",
-    "last_reconciled_at": "2026-12-18",
+    "last_reconciled_at": "2026-12-19",
     "repositories": [
       {
         "id": "AVP",
@@ -40,7 +40,7 @@
       "repository": "Mayerikson/Biblr",
       "priority": "P0",
       "status": "ACTIVE",
-      "status_reason": "Founder-approved focus change to cinematic MVP 2; Biblr PR #165 merged on 2026-12-18 BRT (merge commit 5f4f40248046c843a30945358aee581972ed82c2). This PR reconciles the canonical WIP=1 board; MVP 1 remains frozen and DSS001 must not be resumed.",
+      "status_reason": "Founder-approved focus change to cinematic MVP 2; Biblr PR #165, Biblr PR #166 and AVP PR #39 are merged. BIBLR-MVP2-MOTION-001 is the canonical WIP=1 delivery. MVP 1 remains frozen; M2-01B is currently blocked by missing Trends/Alerts data.",
       "objective": "Reuse Biblr editorial intelligence and governed media pipeline to produce an original 60–120 second cinematic pilot, with a 10–20 second motion proof first; two characters, dialogue grounded in sources, acting, continuity, audiovisual synchronization and owner acceptance.",
       "deadline": {
         "type": "effort_window",
@@ -58,7 +58,7 @@
         ],
         "prohibited": [
           "No paid API, provider activation, new recurring expense, publication or commercial use without separate authorization and verified rights.",
-          "Do not merge unrelated or superseded draft PRs. This portfolio PR may merge only after its own acceptance criteria and required CI pass under the owner's standing 18/12 authorization.",
+          "Do not merge unrelated or superseded draft PRs. In-scope internal PR merges are authorized after acceptance criteria pass, required CI is green and no external side effect or reserved human decision remains.",
           "Do not reopen DSS001, regenerate existing assets, invent approvals or factual claims, copy protected material or expose credentials.",
           "No concurrent ICS software delivery; preserve its existing authorized bounded manual experiment if still running. No second principal delivery."
         ]
@@ -71,7 +71,7 @@
       "evidence": [
         {
           "item": "Biblr closure and cinematic roadmap PR #165",
-          "state": "MERGED on 2026-12-18 BRT; merge commit 5f4f40248046c843a30945358aee581972ed82c2; merge push CI #2243 SUCCESS. MVP 1 frozen; MVP 2 cinematic roadmap canonical.",
+          "state": "MERGED; merge commit 5f4f40248046c843a30945358aee581972ed82c2; CI #2243 SUCCESS. MVP 1 frozen; MVP 2 scope canonical.",
           "url": "https://github.com/Mayerikson/Biblr/pull/165"
         },
         {
@@ -96,42 +96,58 @@
         },
         {
           "item": "GitHub-first continuity and SQLite checkpoint exporter PR #166",
-          "state": "OPEN; supporting operations/docs and privacy-safe exporter; CI pending. No product-scope change.",
+          "state": "MERGED; merge commit 504543fd39bc74e0b92d77ba83f88ed4c363e17a; PR CI #2262 SUCCESS (959 tests); GitHub-first operating model and safe SQLite checkpoint exporter integrated.",
           "url": "https://github.com/Mayerikson/Biblr/pull/166"
+        },
+        {
+          "item": "M2-01 Trends/Alerts data readiness checkpoint PR #167",
+          "state": "MERGED; commit 34879404cd7671dcabba48c7621cdeae0e02e16b; PR CI #2276 SUCCESS (960 tests). Uploaded SQLite has no Trends/Alerts schema or records; M2-01B BLOCKED.",
+          "url": "https://github.com/Mayerikson/Biblr/pull/167"
+        },
+        {
+          "item": "Uploaded SQLite data readiness",
+          "state": "SHA-256 3b3e8a5fdd5272eae9ed56ce54787a9a41c6f568774881feeb595b7b9b12715b; integrity ok; 8 research sources / 22 evidences; Trends snapshots 0; Alerts feeds/entries 0.",
+          "url": "https://github.com/Mayerikson/Biblr/blob/main/video-biblico-pipeline/docs/checkpoints/DSS001-operational-checkpoint-2026-12-18.json"
         }
       ],
       "pending_verification": [
-        "AVP PR #39 review, CI and merge required to make BIBLR-MVP2-MOTION-001 canonical in main.",
-        "Local editorial reports, rights evidence, tool capability and hardware viability; no paid/provider calls authorized.",
-        "Cinematic proof, pilot artifact and owner acceptance not run."
+        "Owner data-access decision: provide a Google Trends CSV export or explicitly authorize free public Google Trends RSS collection. Alerts RSS URLs are optional and must be supplied privately.",
+        "Editorial intelligence shortlist and M2-01 acceptance; no demand ranking is available until data exists.",
+        "License and zero-cost candidate evaluation, cinematic proof and owner acceptance remain NOT_RUN."
       ],
       "linked_pull_requests": [
         {
           "repository": "Mayerikson/Biblr",
           "number": 165,
           "role": "MVP 1 closure and MVP 2 scope",
-          "required_state": "MERGED; merge commit 5f4f40248046c843a30945358aee581972ed82c2."
+          "required_state": "MERGED; commit 5f4f40248046c843a30945358aee581972ed82c2."
         },
         {
           "repository": "Mayerikson/Biblr",
           "number": 166,
-          "role": "GitHub-first continuity and safe SQLite checkpoint export",
-          "required_state": "OPEN; supporting operations PR, CI pending."
+          "role": "GitHub-first operating model and SQLite checkpoint exporter",
+          "required_state": "MERGED; commit 504543fd39bc74e0b92d77ba83f88ed4c363e17a."
+        },
+        {
+          "repository": "Mayerikson/Biblr",
+          "number": 167,
+          "role": "M2-01 Trends/Alerts data readiness checkpoint",
+          "required_state": "MERGED; commit 34879404cd7671dcabba48c7621cdeae0e02e16b."
         }
       ],
       "next_action": {
-        "description": "Complete PR #39 validation and merge to main so BIBLR-MVP2-MOTION-001 becomes the canonical WIP=1 delivery; then run M2-01 only using available editorial reports and no paid calls.",
+        "description": "M2-01 only: obtain an owner-provided Google Trends CSV export or explicit authorization for a free public Google Trends RSS collection. If Alerts are included, receive the feed URL privately. Then run the existing offline reports and produce an evidence-backed shortlist.",
         "owner": "Implementation agent under Founder authorization",
-        "status": "READY"
+        "status": "BLOCKED"
       },
       "acceptance_gates": [
         {
           "gate": "Owner direction and WIP transition",
-          "status": "PARTIAL — owner approved; Biblr PR #165 merged; AVP PR #39 remains open/draft, so the canonical WIP transition is pending."
+          "status": "COMPLETE — owner approved; Biblr PR #165 and AVP PR #39 merged; BIBLR-MVP2-MOTION-001 is the canonical WIP=1 delivery."
         },
         {
           "gate": "Editorial intelligence reconciliation and shortlist",
-          "status": "NOT_STARTED"
+          "status": "BLOCKED — uploaded SQLite has no Trends snapshots or Alerts feeds/entries; no demand shortlist can be validated."
         },
         {
           "gate": "License and zero-cost candidate evaluation",
@@ -205,7 +221,7 @@
     "previous_delivery": "ICS-AFFILIATE-001",
     "new_delivery": "BIBLR-MVP2-MOTION-001",
     "reason": "Founder explicitly approved Biblr MVP 1 closure and full focus on cinematic MVP 2.",
-    "tradeoff": "ICS software delivery pauses without acceptance or deadline rewrite; prior snapshot and manual experiment preserved. WIP remains one. No merge or spending authorized.",
+    "tradeoff": "ICS software delivery pauses without acceptance or deadline rewrite; prior snapshot and manual experiment preserved. WIP remains one. No paid spending, external activation, deployment or publication is authorized; in-scope internal PR merges are covered by the owner's standing authorization after acceptance and CI.",
     "canonical_issue": "https://github.com/Mayerikson/Biblr/pull/165"
   },
   "paused_deliveries": [
