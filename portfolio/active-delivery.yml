@@ -40,7 +40,7 @@
       "repository": "Mayerikson/Biblr",
       "priority": "P0",
       "status": "ACTIVE",
-      "status_reason": "Founder-approved focus change to cinematic MVP 2; freeze illustrated MVP 1 as proof of concept, do not finish DSS001. Only the portfolio PR merge makes this proposed canonical state effective.",
+      "status_reason": "Founder-approved focus change to cinematic MVP 2; Biblr PR #165 merged on 2026-12-18 BRT (merge commit 5f4f40248046c843a30945358aee581972ed82c2). This PR reconciles the canonical WIP=1 board; MVP 1 remains frozen and DSS001 must not be resumed.",
       "objective": "Reuse Biblr editorial intelligence and governed media pipeline to produce an original 60–120 second cinematic pilot, with a 10–20 second motion proof first; two characters, dialogue grounded in sources, acting, continuity, audiovisual synchronization and owner acceptance.",
       "deadline": {
         "type": "effort_window",
@@ -58,19 +58,20 @@
         ],
         "prohibited": [
           "No paid API, provider activation, new recurring expense, publication or commercial use without separate authorization and verified rights.",
-          "No merge of existing draft PRs, no production workflow changes from this portfolio update.",
+          "Do not merge unrelated or superseded draft PRs. This portfolio PR may merge only after its own acceptance criteria and required CI pass under the owner's standing 18/12 authorization.",
           "Do not reopen DSS001, regenerate existing assets, invent approvals or factual claims, copy protected material or expose credentials.",
           "No concurrent ICS software delivery; preserve its existing authorized bounded manual experiment if still running. No second principal delivery."
         ]
       },
       "owner_decisions": [
         "18/12/2026: Founder explicitly prioritizes Biblr MVP 2 and authorizes documentary PR; preserve MVP 1 as proof of concept.",
-        "Incremental monetary budget remains R$ 0. No new commercial publication or cost authorization."
+        "Incremental monetary budget remains R$ 0. No new commercial publication or cost authorization.",
+        "18/12/2026: Owner authorizes autonomous non-cost engineering work through GitHub (branches, commits, PRs, CI, fixes and checkpoints); merge in-scope PRs only after acceptance and green CI. Paid calls, provider activation, deployment and publication remain separately gated."
       ],
       "evidence": [
         {
           "item": "Biblr closure and cinematic roadmap PR #165",
-          "state": "OPEN_DRAFT; documentation only; commit eda2078ae9f22da38b7b763a76329bb3e4e0f1b1. Not merged.",
+          "state": "MERGED on 2026-12-18 BRT; merge commit 5f4f40248046c843a30945358aee581972ed82c2; merge push CI #2243 SUCCESS. MVP 1 frozen; MVP 2 cinematic roadmap canonical.",
           "url": "https://github.com/Mayerikson/Biblr/pull/165"
         },
         {
@@ -92,11 +93,16 @@
           "item": "ICS previous delivery",
           "state": "PAUSED_BY_OWNER, not DONE. Full snapshot preserved in paused_deliveries; original gates and schedule retained for future reconciliation.",
           "url": "https://github.com/Mayerikson/intelligence-commerce-studio/issues/51"
+        },
+        {
+          "item": "GitHub-first continuity and SQLite checkpoint exporter PR #166",
+          "state": "OPEN; supporting operations/docs and privacy-safe exporter; CI pending. No product-scope change.",
+          "url": "https://github.com/Mayerikson/Biblr/pull/166"
         }
       ],
       "pending_verification": [
-        "Central governance and Biblr document PRs require review/merge as separate authorization.",
-        "Local editorial reports, licenses, tool capability and hardware viability; no provider calls yet.",
+        "AVP PR #39 review, CI and merge required to make BIBLR-MVP2-MOTION-001 canonical in main.",
+        "Local editorial reports, rights evidence, tool capability and hardware viability; no paid/provider calls authorized.",
         "Cinematic proof, pilot artifact and owner acceptance not run."
       ],
       "linked_pull_requests": [
@@ -104,18 +110,24 @@
           "repository": "Mayerikson/Biblr",
           "number": 165,
           "role": "MVP 1 closure and MVP 2 scope",
-          "required_state": "OPEN_DRAFT; separate review and merge authorization."
+          "required_state": "MERGED; merge commit 5f4f40248046c843a30945358aee581972ed82c2."
+        },
+        {
+          "repository": "Mayerikson/Biblr",
+          "number": 166,
+          "role": "GitHub-first continuity and safe SQLite checkpoint export",
+          "required_state": "OPEN; supporting operations PR, CI pending."
         }
       ],
       "next_action": {
-        "description": "Reconcile Biblr PR #165 and the portfolio focus transition with the Founder; then run M2-01 only: inspect existing local editorial data/report without paid calls and shortlist the pilot topic.",
+        "description": "Complete PR #39 validation and merge to main so BIBLR-MVP2-MOTION-001 becomes the canonical WIP=1 delivery; then run M2-01 only using available editorial reports and no paid calls.",
         "owner": "Implementation agent under Founder authorization",
         "status": "READY"
       },
       "acceptance_gates": [
         {
           "gate": "Owner direction and WIP transition",
-          "status": "PARTIAL — owner authorized; central PR pending integration."
+          "status": "PARTIAL — owner approved; Biblr PR #165 merged; AVP PR #39 remains open/draft, so the canonical WIP transition is pending."
         },
         {
           "gate": "Editorial intelligence reconciliation and shortlist",
