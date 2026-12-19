@@ -1,8 +1,8 @@
 # Portfolio Execution Board
 
-Generated from `portfolio/active-delivery.yml`. Edit the YAML source, not this file.
+> Generated from portfolio/active-delivery.yml. Edit the YAML source, not this file.
 
-**Last reconciled:** 2026-12-15  
+**Last reconciled:** 2026-12-17  
 **Portfolio WIP:** 1 principal delivery  
 **Enforcement:** progressive
 
@@ -14,7 +14,7 @@ Generated from `portfolio/active-delivery.yml`. Edit the YAML source, not this f
 - **Objective:** Deliver an evidence-backed, human-approved ICS commercial workflow from the owner's already selected products through product intelligence, content preparation, approval, distribution draft/manual fallback and affiliate outcome reconciliation.
 - **Approved calendar window:** 2026-12-16 through 2026-12-30; operational readiness target 2027-01-02.
 - **Repository:** https://github.com/Mayerikson/intelligence-commerce-studio
-- **Next action:** Operator imports the original workbook through Products → Importar workbook original da campanha ICS, reviews the preview and confirms source-only persistence. Then verify each of the six listing identities with direct marketplace listing evidence before candidate creation. Preserve both conflicting schedules until owner selects the canonical plan.
+- **Next action:** Complete exact-HEAD validation and independent review for PR #164, which currently has five checks in progress. Review and merge PR #163 through the approved PR process after its five checks pass. Preserve all six offers as blocked from catalog promotion until the owner verifies each official listing and separate evidence supports product/variant, price, seller, commission, program/channel eligibility and media rights. Keep the existing experiment intact, maintain R$ 0 incremental spend, and do not publish or provision providers.
 
 ## Evidence and linked PRs
 
@@ -33,24 +33,34 @@ Generated from `portfolio/active-delivery.yml`. Edit the YAML source, not this f
 | Owner-reported WhatsApp experiment | RUNNING_15_DAY_MANUAL_EXPERIMENT; preserve; exact dates/results not independently verified. | Not linked |
 | Original ICS campaign workbook — source intake verified | FOUND_IN_LIBRARY; ICS_Campanha_Afiliados_15-31_Dez_2026.xlsx; SHA-256 d7eaf58ca04f943a868ca55a5b795620e0b310d30bd9af9ec48658cc93a7ac31; 18,547 bytes; six tabs; six affiliate source links (4 Mercado Livre, 2 Amazon); 17 schedule rows; 1 Amazon Beauty ranking reference (not a product). All six product names, prices, commission percentages and sellers blank; category is provisional 'Beleza (confirmar)'. No product identities resolved and no catalog promotion authorized. A second 'Plano Simples' workbook has a different 3-post/week schedule and same six short links; preserve both schedules as conflicting source artifacts pending owner decision. | Not linked |
 | Original workbook parser validation + PR #56 CI | PASS — exact original XLSX bytes parsed: 6 tabs, 6 source links, 17 schedule rows, 1 ranking reference, 8 scripts, 3 partner messages; six product names/prices/commissions UNKNOWN; zero catalog promotions. PR #56 hosted CI: Ubuntu + Windows Python 3.12 jobs both PASS. Persistent local runtime import remains NOT RUN because it requires operator session/upload/confirmation. | [link](https://github.com/Mayerikson/intelligence-commerce-studio/pull/56) |
+| Owner-scoped Product Evidence Intake API — PR #159 | MERGED into main 79d4ea4ad393af1cf080335c994147ba82f72d01; exact-HEAD Studio Linux/Windows, complete baseline/integration Linux/Windows, PostgreSQL contract and cloud smoke: 6/6 PASS. | [link](https://github.com/Mayerikson/intelligence-commerce-studio/pull/159) |
+| Owner verification navigation — PR #161 | MERGED into main 928e3a0b9b9f1a4c25f1f7e29d6dc24c057c9102; exact-HEAD Studio Linux/Windows, complete baseline/integration Linux/Windows and cloud smoke: 5/5 PASS. Navigation uses the canonical workbook SHA-256 and stable source ID; manual identity verification only. | [link](https://github.com/Mayerikson/intelligence-commerce-studio/pull/161) |
+| Timezone-aware campaign verification — PR #162 | OPEN, HEAD ccff00dd5c38d6869046eb08a14ad1e3d48906db; stacked on PR #161. Requires explicit UTC offset for manual identity-verification timestamps and rejects naive timestamps without source mutation. Exact-HEAD CI pending. | [link](https://github.com/Mayerikson/intelligence-commerce-studio/pull/162) |
+| Superseded timezone-validation PR #162 | CLOSED as superseded; no duplicate merge. The timezone-aware correction was recreated independently in PR #163. | [link](https://github.com/Mayerikson/intelligence-commerce-studio/pull/162) |
+| Timezone-aware campaign verification — PR #163 | OPEN, HEAD 00aad51bb7f546e28c518bbfaa650295e732c0a5; all 5 exact-HEAD checks PASS (Studio Linux/Windows, complete baseline/integration Linux/Windows, PostgreSQL contract). Requires explicit UTC offset and rejects naive timestamps before source mutation. | [link](https://github.com/Mayerikson/intelligence-commerce-studio/pull/163) |
+| Live identity-status presentation — PR #164 | OPEN, HEAD 460de6151126251c7e5854f8be4cc3579e1b96fd; all five exact-HEAD checks were IN_PROGRESS at last inspection. Displays manually verified identity separately from remaining commercial evidence; no evidence mutation or catalog promotion. | [link](https://github.com/Mayerikson/intelligence-commerce-studio/pull/164) |
 
 ## Acceptance gates
 
 | Gate | Status |
 |---|---|
-| Workstream A — baseline and reconciliation | PARTIAL — #49/#44/#56 are merged in current GitHub state; #49/#44 merge status conflicts with Issue #51 and needs audit-trail reconciliation. |
+| Workstream A — baseline and reconciliation | PARTIAL — PR #159 and #161 are integrated; PR #163 has 5/5 exact-HEAD checks PASS and remains open for review; PR #164 is open with all five exact-HEAD checks in progress. |
 | Manus P2 authorization documentation | PASS — local/offline approval distinguished from cloud/LIVE01 and other excluded actions. |
 | Manus P2 partial re-import contract | PASS — omitted optional fields preserved; explicit divergence rejected; regression test present. |
 | Manus P2 Windows ACL | PARTIAL — implementation/hosted CI and Windows 10 verifier PASS; tested SHA is divergent from main; Windows 11 NOT_RUN; raw SDDL evidence incomplete. |
 | Manus P3 HTTP smoke evidence | PARTIAL — expanded CI evidence records SHA/environment/endpoints/status/exit code and no DB without token; exact command/manifest chain incomplete. |
 | Native Windows 10/11 on integrated current head | NOT_VERIFIED — Windows 10 evidence belongs to a divergent snapshot; Windows 11 NOT_RUN. |
-| Product Intelligence — selected products imported with provenance | PARTIAL — actual original workbook parsed successfully and hosted Windows/Linux CI passed; source intake path is merged. Six records remain unresolved and blocked; persistent runtime database import still requires operator upload/confirmation. |
+| Product Intelligence — selected products imported with provenance | PARTIAL — six source offers are exposed in Owner Workspace; identity status can be reflected from the exact imported source record. All offers remain blocked from catalog promotion until separate commercial facts and rights have attributable evidence and owner approval. |
 | Sourced, versioned content package with claims and asset provenance | NOT_STARTED |
 | Human approval bound to content hash/version and destination | NOT_STARTED |
 | OpenPost draft flow or documented manual fallback | NOT_STARTED |
 | Affiliate result import and reconciliation with correct status distinctions | NOT_STARTED |
 | Dashboard, regression, backup/restore and end-to-end demonstration | NOT_STARTED |
 | Operational readiness report for 2027-01-02 and owner acceptance | PENDING |
+| Owner-scoped evidence intake API | PASS — PR #159 merged; owner-scoped read-only API and Owner Workspace panel passed six exact-HEAD checks. |
+| Manual listing verification navigation | PASS — PR #161 merged; exact-HEAD checks 5/5 PASS. Identity verification remains a human attestation only. |
+| Timezone-aware identity verification timestamps | CI PASS 5/5 — PR #163 open; explicit timezone offset is enforced before source mutation. Review/merge pending. |
+| Live identity-status presentation | PENDING — PR #164 open; five exact-HEAD checks in progress. |
 
 ## Scope lock
 
