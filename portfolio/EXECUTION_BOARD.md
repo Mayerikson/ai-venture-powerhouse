@@ -1,6 +1,6 @@
 # Portfolio Execution Board
 
- > Generated from portfolio/active-delivery.yml. Edit the YAML source, not this file.
+> Generated from portfolio/active-delivery.yml. Edit the YAML source, not this file.
 
 **Last reconciled:** 2026-12-22  
 **Portfolio WIP:** 1 principal delivery  
@@ -37,12 +37,13 @@
 | Rodada 4.5 — PR #207 scorecard method | MERGED 2026-12-22; method documented; four required checks SUCCESS. | [link](https://github.com/Mayerikson/intelligence-commerce-studio/pull/207) |
 | Issue #51 current scope correction and execution control | LATEST OWNER CHECKPOINT — six WhatsApp entries are test fixtures, not commercial shortlist; sequence is Issue #6 niche decision, #7 program/channel eligibility, #8 fresh ten-product shortlist. No niche/profile/SKU approval implied. | [link](https://github.com/Mayerikson/intelligence-commerce-studio/issues/51) |
 | Issue #6 Rodada 4.5 decision checkpoint | 2026-12-22 — no category winner approved; three categories remain under comparison; #206/#207 merged; proposed public sample is exploratory only and does not replace owner-account SKU evidence. | [link](https://github.com/Mayerikson/intelligence-commerce-studio/issues/6) |
+| AVP portfolio transition PR #47 | MERGED 2026-12-22 as 39838b9a4c57dccc9c6006e87731b25df3091c9d; exact-HEAD governance check SUCCESS; ICS is sole ACTIVE delivery and Biblr is PAUSED_BY_OWNER. | [link](https://github.com/Mayerikson/ai-venture-powerhouse/pull/47) |
 
 ## Acceptance gates
 
 | Gate | Status |
 |---|---|
-| Portfolio reprioritization and WIP=1 transition | OWNER_APPROVED — PR #47 validation passed; merge remains pending. |
+| Portfolio reprioritization and WIP=1 transition | PASS — PR #47 merged 2026-12-22 after exact-HEAD governance CI success; WIP=1 transition is canonical on main. |
 | Rodada 4.5 documentary homologation | PASS — PR #206 and #207 merged; four required checks passed on each. |
 | Historical record reconciliation | PASS WITH CORRECTION — six WhatsApp/workbook entries are test fixtures, not commercial candidates; preserve unchanged. Latest 22-Dec checkpoint supersedes 17-Dec niche approval; no current winner approved. |
 | Issue #6 — comparable niche decision | IN PROGRESS — public evidence refreshed and scorecard method merged; owner screenshots from 17-Dec recorded. Remaining comparable native-marketplace demand, competitor sample and current SKU-level commission evidence must be resolved; no numerical total while critical UNKNOWNs remain. |
