@@ -11,10 +11,10 @@
 ### ICS-AFFILIATE-001 — ICS
 
 - **Status:** ACTIVE
-- **Objective:** Resume ICS-AFFILIATE-001 and demonstrate evidence-backed commercial opportunity selection and the agent-operated affiliate workflow, reusing existing ICS modules and preserving provenance, owner controls and R$ 0 incremental budget.
+- **Objective:** Resume the existing ICS-AFFILIATE-001 delivery from Rodada 4.5 and complete the evidence-backed niche, affiliate-program/channel eligibility and fresh product-shortlist gates, then demonstrate the existing agent-operated affiliate workflow, preserving R$ 0 incremental budget and owner controls.
 - **Approved calendar window:** 2026-12-16 through 2026-12-30; operational readiness target 2027-01-02.
 - **Repository:** https://github.com/Mayerikson/intelligence-commerce-studio
-- **Next action:** Reconcile Rodada 4.5 with historical selected-product, campaign-workbook and manual-experiment records in Issue #51/HANDOFF. Then prepare the authorized 30-product exploratory evidence sample (10 each across Home/Kitchen/Organization, Beauty/Personal Care and simple Technology) without selecting a niche, inventing scores, duplicating records or using paid/unauthorized sources. Keep owner-account commission and eligibility UNKNOWN until directly verified.
+- **Next action:** Execute the existing P0 sequence without restarting prior work: (1) reconcile Issue #6's 22-Dec no-winner checkpoint with public evidence refresh PRs #206/#207 and the 17-Dec owner screenshots already recorded in comments; identify remaining comparable native-marketplace, competitor and SKU-commission evidence, retaining UNKNOWN where absent; (2) close Issue #7 only after current owner-account program and channel eligibility are evidenced; (3) only then create the fresh ten-product shortlist in Issue #8. The six WhatsApp entries and campaign workbook rows are demo/test fixtures, not commercial offers. Do not treat the proposed 30–60 public product sample as approved or as a replacement for the owner-approved sequence.
 
 ## Evidence and linked PRs
 
@@ -35,19 +35,19 @@
 | Original workbook parser validation + PR #56 CI | PASS — exact original XLSX bytes parsed: 6 tabs, 6 source links, 17 schedule rows, 1 ranking reference, 8 scripts, 3 partner messages; six product names/prices/commissions UNKNOWN; zero catalog promotions. PR #56 hosted CI: Ubuntu + Windows Python 3.12 jobs both PASS. Persistent local runtime import remains NOT RUN because it requires operator session/upload/confirmation. | [link](https://github.com/Mayerikson/intelligence-commerce-studio/pull/56) |
 | Rodada 4.5 — PR #206 market evidence update | MERGED 2026-12-22; exact head 52fc2341d19abbe3d21eaf4196a850bf2a6877db; four required checks SUCCESS. | [link](https://github.com/Mayerikson/intelligence-commerce-studio/pull/206) |
 | Rodada 4.5 — PR #207 scorecard method | MERGED 2026-12-22; method documented; four required checks SUCCESS. | [link](https://github.com/Mayerikson/intelligence-commerce-studio/pull/207) |
-| Rodada 4.5 — issue checkpoint | Owner checkpoint recorded; niche remains unselected; incremental budget R$ 0. | [link](https://github.com/Mayerikson/intelligence-commerce-studio/issues/6) |
+| Issue #51 current scope correction and execution control | LATEST OWNER CHECKPOINT — six WhatsApp entries are test fixtures, not commercial shortlist; sequence is Issue #6 niche decision, #7 program/channel eligibility, #8 fresh ten-product shortlist. No niche/profile/SKU approval implied. | [link](https://github.com/Mayerikson/intelligence-commerce-studio/issues/51) |
+| Issue #6 Rodada 4.5 decision checkpoint | 2026-12-22 — no category winner approved; three categories remain under comparison; #206/#207 merged; proposed public sample is exploratory only and does not replace owner-account SKU evidence. | [link](https://github.com/Mayerikson/intelligence-commerce-studio/issues/6) |
 
 ## Acceptance gates
 
 | Gate | Status |
 |---|---|
-| Portfolio reprioritization and WIP=1 transition | OWNER_APPROVED — canonical AVP PR pending CI and merge. |
+| Portfolio reprioritization and WIP=1 transition | OWNER_APPROVED — PR #47 validation passed; merge remains pending. |
 | Rodada 4.5 documentary homologation | PASS — PR #206 and #207 merged; four required checks passed on each. |
-| Reconcile historical product/workbook/WhatsApp records with current checkpoint | PENDING — preserve historical records; resolve conflicts before shortlist/promotion. |
-| Comparable exploratory evidence sample across three categories | NOT_STARTED — target 30 candidates, 10 per category; permitted/public sources only. |
-| Account-native eligibility and SKU commission evidence | BLOCKED_OWNER_DASHBOARD — no rates or eligibility inferred. |
-| Six-criterion niche scorecard with UNKNOWN retained | NOT_STARTED — no niche selected or weighted total yet. |
-| Owner niche decision and fresh ten-product shortlist | PENDING — only after comparable evidence and program eligibility. |
+| Historical record reconciliation | PASS WITH CORRECTION — six WhatsApp/workbook entries are test fixtures, not commercial candidates; preserve unchanged. Latest 22-Dec checkpoint supersedes 17-Dec niche approval; no current winner approved. |
+| Issue #6 — comparable niche decision | IN PROGRESS — public evidence refreshed and scorecard method merged; owner screenshots from 17-Dec recorded. Remaining comparable native-marketplace demand, competitor sample and current SKU-level commission evidence must be resolved; no numerical total while critical UNKNOWNs remain. |
+| Issue #7 — program and channel eligibility | PARTIAL — public-policy matrix exists; current owner-account approval, payout conditions and eligible public channel require authenticated evidence. |
+| Issue #8 — fresh ten-product shortlist | BLOCKED_BY_6_AND_7 — only after niche and one program/channel are approved; six WhatsApp fixtures must not be reused. |
 | Sourced faceless content, rights, approval and draft/distribution path | NOT_STARTED — reuse existing modules; no public publishing. |
 | Affiliate results reconciliation and commercial outcome | NOT_STARTED — no sales or earnings claimed. |
 | Operational readiness, security, persistence/recovery and owner acceptance | PENDING |
@@ -57,7 +57,6 @@
 ### Allowed
 
 - Preserve and reconcile existing Opportunity Radar and Gate Hardening work; verify the four previously authorized Manus corrections in PR #49 without modifying PR #44.
-- Import and structure the products already selected and checked by the owner; do not restart product selection absent a documented evidence gap or owner decision.
 - Implement Product Intelligence intake, evidence/provenance, deterministic scoring and history using existing ICS domain services.
 - Implement assisted, sourced Content Engine outputs with claims, asset provenance, disclosure and human review.
 - Implement auditable Approval Engine bound to content version/hash and destination.
@@ -65,6 +64,7 @@
 - Implement authorized affiliate result import/reconciliation and a dashboard distinguishing clicks, attributed orders, approved/cancelled orders and pending/approved/paid commissions.
 - Preserve SQLite and validate any PostgreSQL adapter before cloud use; deliver regression, backup/restore, end-to-end evidence and handoff.
 - Continue the already-running 15-day WhatsApp commercial experiment separately and use its actual results as evidence; do not interrupt it.
+- Complete the existing approved P0 sequence: Issue #6 niche comparison and owner decision, Issue #7 one program/channel eligibility, then Issue #8 fresh ten-product shortlist; preserve six WhatsApp test fixtures as tests only.
 
 ### Not authorized
 
@@ -73,8 +73,8 @@
 - No paid services, APIs, hosting, ads, contractors or incremental cash spending without new explicit approval; target incremental budget remains R$ 0.
 - No autonomous publication, DMs, purchases, account changes or financial transactions.
 - No unauthorized scraping, fabricated demand/claims/reviews, unlicensed media or credentials in GitHub.
-- No public SaaS, multi-tenancy, billing, broad multi-agent runtime or unrelated venture delivery.
 - Do not claim LIVE01, marketplace integration or commercial success without direct evidence.
+- Do not treat the six WhatsApp/workbook fixture entries as real commercial offers or restart the niche/product workflow from scratch.
 
 ## Other ventures
 
