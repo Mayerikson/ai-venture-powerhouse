@@ -40,8 +40,8 @@
       "repository": "Mayerikson/intelligence-commerce-studio",
       "priority": "P0",
       "status": "ACTIVE",
-      "status_reason": "Founder explicitly reprioritized ICS-AFFILIATE-001 as the sole principal delivery on 2026-12-22, replacing BIBLR-MVP2-MOTION-001. Rodada 4.5: PR #206 and #207 are merged; scorecard method is documented; commercial evidence gaps remain. Preserve prior ICS work and the bounded manual experiment; reconcile historical product-selection records with the current no-niche-approved checkpoint before shortlist decisions.",
-      "objective": "Resume ICS-AFFILIATE-001 and demonstrate evidence-backed commercial opportunity selection and the agent-operated affiliate workflow, reusing existing ICS modules and preserving provenance, owner controls and R$ 0 incremental budget.",
+      "status_reason": "Founder reprioritized ICS-AFFILIATE-001 as sole WIP delivery on 2026-12-22. Rodada 4.5 PR #206/#207 are merged. Latest owner checkpoint: no niche is approved in the current comparison; prior 17-Dec niche approval is superseded by the 22-Dec checkpoint. Six WhatsApp workbook entries are demo/test fixtures, not commercial candidates. Follow Issues #6, #7 and #8 in sequence.",
+      "objective": "Resume the existing ICS-AFFILIATE-001 delivery from Rodada 4.5 and complete the evidence-backed niche, affiliate-program/channel eligibility and fresh product-shortlist gates, then demonstrate the existing agent-operated affiliate workflow, preserving R$ 0 incremental budget and owner controls.",
       "deadline": {
         "type": "calendar_window",
         "target_hours": 15,
@@ -54,14 +54,14 @@
       "scope": {
         "allowed": [
           "Preserve and reconcile existing Opportunity Radar and Gate Hardening work; verify the four previously authorized Manus corrections in PR #49 without modifying PR #44.",
-          "Import and structure the products already selected and checked by the owner; do not restart product selection absent a documented evidence gap or owner decision.",
           "Implement Product Intelligence intake, evidence/provenance, deterministic scoring and history using existing ICS domain services.",
           "Implement assisted, sourced Content Engine outputs with claims, asset provenance, disclosure and human review.",
           "Implement auditable Approval Engine bound to content version/hash and destination.",
           "Prepare OpenPost draft integration only if documented API, deployment, license, security and zero-cost gates pass; otherwise deliver a documented manual publishing fallback.",
           "Implement authorized affiliate result import/reconciliation and a dashboard distinguishing clicks, attributed orders, approved/cancelled orders and pending/approved/paid commissions.",
           "Preserve SQLite and validate any PostgreSQL adapter before cloud use; deliver regression, backup/restore, end-to-end evidence and handoff.",
-          "Continue the already-running 15-day WhatsApp commercial experiment separately and use its actual results as evidence; do not interrupt it."
+          "Continue the already-running 15-day WhatsApp commercial experiment separately and use its actual results as evidence; do not interrupt it.",
+          "Complete the existing approved P0 sequence: Issue #6 niche comparison and owner decision, Issue #7 one program/channel eligibility, then Issue #8 fresh ten-product shortlist; preserve six WhatsApp test fixtures as tests only."
         ],
         "prohibited": [
           "No merge of PR #44 or #49 without separate explicit Founder approval.",
@@ -69,8 +69,8 @@
           "No paid services, APIs, hosting, ads, contractors or incremental cash spending without new explicit approval; target incremental budget remains R$ 0.",
           "No autonomous publication, DMs, purchases, account changes or financial transactions.",
           "No unauthorized scraping, fabricated demand/claims/reviews, unlicensed media or credentials in GitHub.",
-          "No public SaaS, multi-tenancy, billing, broad multi-agent runtime or unrelated venture delivery.",
-          "Do not claim LIVE01, marketplace integration or commercial success without direct evidence."
+          "Do not claim LIVE01, marketplace integration or commercial success without direct evidence.",
+          "Do not treat the six WhatsApp/workbook fixture entries as real commercial offers or restart the niche/product workflow from scratch."
         ]
       },
       "owner_decisions": [
@@ -164,19 +164,23 @@
           "url": "https://github.com/Mayerikson/intelligence-commerce-studio/pull/207"
         },
         {
-          "item": "Rodada 4.5 — issue checkpoint",
-          "state": "Owner checkpoint recorded; niche remains unselected; incremental budget R$ 0.",
+          "item": "Issue #51 current scope correction and execution control",
+          "state": "LATEST OWNER CHECKPOINT — six WhatsApp entries are test fixtures, not commercial shortlist; sequence is Issue #6 niche decision, #7 program/channel eligibility, #8 fresh ten-product shortlist. No niche/profile/SKU approval implied.",
+          "url": "https://github.com/Mayerikson/intelligence-commerce-studio/issues/51"
+        },
+        {
+          "item": "Issue #6 Rodada 4.5 decision checkpoint",
+          "state": "2026-12-22 — no category winner approved; three categories remain under comparison; #206/#207 merged; proposed public sample is exploratory only and does not replace owner-account SKU evidence.",
           "url": "https://github.com/Mayerikson/intelligence-commerce-studio/issues/6"
         }
       ],
       "pending_verification": [
-        "Reconcile unexpected CLOSED/MERGED states of PR #49/#44 against explicit Issue #51 no-merge decision; inspect merge commit/actor and record disposition without unapproved revert.",
-        "Complete remaining Windows ACL and P3 smoke-evidence gaps; Windows 10 test snapshot is divergent from main; Windows 11 remains NOT_RUN.",
-        "Run the original six-tab campaign workbook through the existing campaign_import parser and preview/confirmation path in the actual ICS runtime. Expected non-destructive result: six campaign_product_source records, 17 campaign_schedule_source records, one ranking reference; zero product catalog promotions. Runtime import remains NOT_RUN/BLOCKED_RUNTIME_ACCESS.",
-        "Resolve the conflict between the 17-day daily rotation workbook and the simpler Monday/Wednesday/Friday schedule before treating either as the active publishing calendar; preserve both original artifacts.",
-        "Resolve each shortened affiliate URL to a verified destination using permitted/manual verification; keep product identity, seller, price, stock, eligibility and commission UNKNOWN until directly evidenced. Do not reselect products.",
-        "Preserve the existing 15-day WhatsApp experiment; capture its actual posts/results when available without restarting it.",
-        "Continue Workstream B Product Intelligence with the six existing source records; proceed to content only for verified identities and authorized channels. Obtain explicit approval for any public publication, DMs, purchases, spending or account changes."
+        "Close Issue #6 only with comparable native-marketplace demand, dated competitor sample and actual owner-account SKU commission evidence; preserve UNKNOWN and do not score incomplete categories as winners.",
+        "Close Issue #7 with current authenticated evidence for one eligible affiliate program, payout conditions and one eligible public social channel; public policy pages do not prove account status.",
+        "After #6/#7, create the fresh ten-product shortlist in Issue #8 with SKU-level URL, seller, price/date, commission, demand/reviews, delivery/returns, rights and risk; at least three viable candidates.",
+        "Preserve the six WhatsApp and campaign-workbook fixtures as test/provenance artifacts; do not promote them into commercial candidates.",
+        "Continue existing 15-day manual experiment only as an existing bounded experiment; do not infer results or restart it.",
+        "Reuse existing Product Intelligence, Market Intelligence, Content Engine, Voice Governance and OpenPost draft-only modules; no rebuild or public publication."
       ],
       "linked_pull_requests": [
         {
@@ -211,38 +215,34 @@
         }
       ],
       "next_action": {
-        "description": "Reconcile Rodada 4.5 with historical selected-product, campaign-workbook and manual-experiment records in Issue #51/HANDOFF. Then prepare the authorized 30-product exploratory evidence sample (10 each across Home/Kitchen/Organization, Beauty/Personal Care and simple Technology) without selecting a niche, inventing scores, duplicating records or using paid/unauthorized sources. Keep owner-account commission and eligibility UNKNOWN until directly verified.",
-        "owner": "Implementation agent under Founder authorization",
+        "description": "Execute the existing P0 sequence without restarting prior work: (1) reconcile Issue #6's 22-Dec no-winner checkpoint with public evidence refresh PRs #206/#207 and the 17-Dec owner screenshots already recorded in comments; identify remaining comparable native-marketplace, competitor and SKU-commission evidence, retaining UNKNOWN where absent; (2) close Issue #7 only after current owner-account program and channel eligibility are evidenced; (3) only then create the fresh ten-product shortlist in Issue #8. The six WhatsApp entries and campaign workbook rows are demo/test fixtures, not commercial offers. Do not treat the proposed 30–60 public product sample as approved or as a replacement for the owner-approved sequence.",
+        "owner": "Implementation agent under Founder authorization; owner supplies authenticated account-only evidence when required",
         "status": "READY"
       },
       "acceptance_gates": [
         {
           "gate": "Portfolio reprioritization and WIP=1 transition",
-          "status": "OWNER_APPROVED — canonical AVP PR pending CI and merge."
+          "status": "OWNER_APPROVED — PR #47 validation passed; merge remains pending."
         },
         {
           "gate": "Rodada 4.5 documentary homologation",
           "status": "PASS — PR #206 and #207 merged; four required checks passed on each."
         },
         {
-          "gate": "Reconcile historical product/workbook/WhatsApp records with current checkpoint",
-          "status": "PENDING — preserve historical records; resolve conflicts before shortlist/promotion."
+          "gate": "Historical record reconciliation",
+          "status": "PASS WITH CORRECTION — six WhatsApp/workbook entries are test fixtures, not commercial candidates; preserve unchanged. Latest 22-Dec checkpoint supersedes 17-Dec niche approval; no current winner approved."
         },
         {
-          "gate": "Comparable exploratory evidence sample across three categories",
-          "status": "NOT_STARTED — target 30 candidates, 10 per category; permitted/public sources only."
+          "gate": "Issue #6 — comparable niche decision",
+          "status": "IN PROGRESS — public evidence refreshed and scorecard method merged; owner screenshots from 17-Dec recorded. Remaining comparable native-marketplace demand, competitor sample and current SKU-level commission evidence must be resolved; no numerical total while critical UNKNOWNs remain."
         },
         {
-          "gate": "Account-native eligibility and SKU commission evidence",
-          "status": "BLOCKED_OWNER_DASHBOARD — no rates or eligibility inferred."
+          "gate": "Issue #7 — program and channel eligibility",
+          "status": "PARTIAL — public-policy matrix exists; current owner-account approval, payout conditions and eligible public channel require authenticated evidence."
         },
         {
-          "gate": "Six-criterion niche scorecard with UNKNOWN retained",
-          "status": "NOT_STARTED — no niche selected or weighted total yet."
-        },
-        {
-          "gate": "Owner niche decision and fresh ten-product shortlist",
-          "status": "PENDING — only after comparable evidence and program eligibility."
+          "gate": "Issue #8 — fresh ten-product shortlist",
+          "status": "BLOCKED_BY_6_AND_7 — only after niche and one program/channel are approved; six WhatsApp fixtures must not be reused."
         },
         {
           "gate": "Sourced faceless content, rights, approval and draft/distribution path",
@@ -479,15 +479,6 @@
       "new_delivery": "ICS-AFFILIATE-001",
       "reason": "Founder explicitly approved continuing ICS after Rodada 4.5 and transferring the single WIP slot from Biblr MVP 2 to ICS.",
       "tradeoff": "Biblr MVP 2 pauses without being marked DONE; its evidence and blocked dependencies remain preserved. ICS resumes with Rodada 4.5; preserve R$ 0 and existing external-action gates.",
-      "canonical_issue": "https://github.com/Mayerikson/intelligence-commerce-studio/issues/51"
-    },
-    {
-      "date": "2026-12-22",
-      "owner_approved": true,
-      "previous_delivery": "BIBLR-MVP2-MOTION-001",
-      "new_delivery": "ICS-AFFILIATE-001",
-      "reason": "Founder explicitly approved continuing ICS after Rodada 4.5 and transferring the single WIP slot from Biblr MVP 2 to ICS.",
-      "tradeoff": "Biblr MVP 2 pauses without being marked DONE; preserve its checkpoints, evidence and blocked M2-01B dependency. ICS resumes with Rodada 4.5; preserve R$ 0 and existing external-action gates.",
       "canonical_issue": "https://github.com/Mayerikson/intelligence-commerce-studio/issues/51"
     }
   ]
