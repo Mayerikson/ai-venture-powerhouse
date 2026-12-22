@@ -113,6 +113,7 @@ def main():
                 delivery["id"],
                 "**Status:** " + delivery["status"],
                 delivery["next_action"]["description"],
+                *[item["id"] for item in state.get("paused_deliveries", [])],
             ]
             missing = [marker for marker in required if marker not in current]
             if missing:
