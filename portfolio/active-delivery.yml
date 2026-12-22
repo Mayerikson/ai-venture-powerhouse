@@ -265,9 +265,9 @@
   ],
   "portfolio_states": [
     {
-      "project": "ICS",
+      "project": "BIBLR",
       "status": "PAUSED_NOT_ACTIVE",
-      "rule": "Preserve ICS-AFFILIATE-001 previous snapshot, work, unresolved gates, and preexisting authorized manual experiment; do not start software work until Founder reprioritizes."
+      "rule": "BIBLR-MVP2-MOTION-001 is PAUSED_BY_OWNER, not DONE; preserve checkpoints and blocked M2-01B. Resume only after explicit Founder reprioritization."
     },
     {
       "project": "PIA",
@@ -479,6 +479,15 @@
       "new_delivery": "ICS-AFFILIATE-001",
       "reason": "Founder explicitly approved continuing ICS after Rodada 4.5 and transferring the single WIP slot from Biblr MVP 2 to ICS.",
       "tradeoff": "Biblr MVP 2 pauses without being marked DONE; its evidence and blocked dependencies remain preserved. ICS resumes with Rodada 4.5; preserve R$ 0 and existing external-action gates.",
+      "canonical_issue": "https://github.com/Mayerikson/intelligence-commerce-studio/issues/51"
+    },
+    {
+      "date": "2026-12-22",
+      "owner_approved": true,
+      "previous_delivery": "BIBLR-MVP2-MOTION-001",
+      "new_delivery": "ICS-AFFILIATE-001",
+      "reason": "Founder explicitly approved continuing ICS after Rodada 4.5 and transferring the single WIP slot from Biblr MVP 2 to ICS.",
+      "tradeoff": "Biblr MVP 2 pauses without being marked DONE; preserve its checkpoints, evidence and blocked M2-01B dependency. ICS resumes with Rodada 4.5; preserve R$ 0 and existing external-action gates.",
       "canonical_issue": "https://github.com/Mayerikson/intelligence-commerce-studio/issues/51"
     }
   ]
