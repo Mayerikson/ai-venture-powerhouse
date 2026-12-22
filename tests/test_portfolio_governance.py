@@ -35,12 +35,12 @@ class PortfolioGovernanceTests(unittest.TestCase):
         self.assertIn("PAUSED_NOT_ACTIVE", board)
 
     def test_reprioritization_preserves_previous_delivery(self):
-        self.assertEqual(self.state["reprioritization"]["previous_delivery"], "ICS-AFFILIATE-001")
-        self.assertEqual(self.state["reprioritization"]["new_delivery"], "BIBLR-MVP2-MOTION-001")
-        previous = self.state["paused_deliveries"][0]
+        self.assertEqual(self.state["reprioritization"]["previous_delivery"], "BIBLR-MVP2-MOTION-001")
+        self.assertEqual(self.state["reprioritization"]["new_delivery"], "ICS-AFFILIATE-001")
+        previous = next(x for x in self.state["paused_deliveries"] if x["id"] == "BIBLR-MVP2-MOTION-001")
         self.assertEqual(previous["status"], "PAUSED_BY_OWNER")
-        self.assertEqual(previous["previous_active_snapshot"]["id"], "ICS-AFFILIATE-001")
-        self.assertEqual(previous["previous_active_snapshot"]["deadline"]["operational_readiness_date"], "2027-01-02")
+        self.assertEqual(previous["previous_active_snapshot"]["id"], "BIBLR-MVP2-MOTION-001")
+        self.assertIn("M2-01B", previous["previous_active_snapshot"]["next_action"]["description"])
         self.assertEqual(self.state["reprioritization_history"][-1]["new_delivery"], "ICS-AFFILIATE-001")
 
 if __name__ == "__main__":
