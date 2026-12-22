@@ -40,7 +40,7 @@ class PortfolioGovernanceTests(unittest.TestCase):
         previous = next(x for x in self.state["paused_deliveries"] if x["id"] == "BIBLR-MVP2-MOTION-001")
         self.assertEqual(previous["status"], "PAUSED_BY_OWNER")
         self.assertEqual(previous["previous_active_snapshot"]["id"], "BIBLR-MVP2-MOTION-001")
-        self.assertIn("M2-01B", previous["previous_active_snapshot"]["next_action"]["description"])
+        self.assertIn("M2-01B", previous["previous_active_snapshot"]["status_reason"])
         self.assertEqual(self.state["reprioritization_history"][-1]["new_delivery"], "ICS-AFFILIATE-001")
 
 if __name__ == "__main__":
