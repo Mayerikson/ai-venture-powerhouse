@@ -1,6 +1,6 @@
 # Portfolio Execution Board
 
-> Generated from portfolio/active-delivery.yml. Edit the YAML source, not this file.
+ > Generated from portfolio/active-delivery.yml. Edit the YAML source, not this file.
 
 **Last reconciled:** 2026-12-22  
 **Portfolio WIP:** 1 principal delivery  
@@ -80,9 +80,15 @@
 
 | Venture | State | Rule |
 |---|---|---|
-| ICS | PAUSED_NOT_ACTIVE | Preserve ICS-AFFILIATE-001 previous snapshot, work, unresolved gates, and preexisting authorized manual experiment; do not start software work until Founder reprioritizes. |
+| BIBLR | PAUSED_NOT_ACTIVE | BIBLR-MVP2-MOTION-001 is PAUSED_BY_OWNER, not DONE; preserve checkpoints and blocked M2-01B. Resume only after explicit Founder reprioritization. |
 | PIA | FROZEN_NOT_ACTIVE | Maintenance only for urgent incidents or explicitly authorized supporting governance work; do not expand S0-S2 while frozen. |
 | AVP | GOVERNANCE_CONTROL_PLANE | Maintain portfolio governance and reconcile the single WIP state; no separate venture delivery. |
+
+## Paused deliveries
+
+| Delivery | Project | Status | Reason |
+|---|---|---|---|
+| BIBLR-MVP2-MOTION-001 | BIBLR | PAUSED_BY_OWNER | Founder explicitly reprioritized the sole principal delivery to ICS-AFFILIATE-001 on 2026-12-22. Biblr MVP 2 is paused, not completed; preserve its checkpoints, branches, evidence and unresolved M2-01B dependency. |
 
 ## Governance maintenance
 
