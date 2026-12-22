@@ -172,6 +172,11 @@
           "item": "Issue #6 Rodada 4.5 decision checkpoint",
           "state": "2026-12-22 — no category winner approved; three categories remain under comparison; #206/#207 merged; proposed public sample is exploratory only and does not replace owner-account SKU evidence.",
           "url": "https://github.com/Mayerikson/intelligence-commerce-studio/issues/6"
+        },
+        {
+          "item": "AVP portfolio transition PR #47",
+          "state": "MERGED 2026-12-22 as 39838b9a4c57dccc9c6006e87731b25df3091c9d; exact-HEAD governance check SUCCESS; ICS is sole ACTIVE delivery and Biblr is PAUSED_BY_OWNER.",
+          "url": "https://github.com/Mayerikson/ai-venture-powerhouse/pull/47"
         }
       ],
       "pending_verification": [
@@ -222,7 +227,7 @@
       "acceptance_gates": [
         {
           "gate": "Portfolio reprioritization and WIP=1 transition",
-          "status": "OWNER_APPROVED — PR #47 validation passed; merge remains pending."
+          "status": "PASS — PR #47 merged 2026-12-22 after exact-HEAD governance CI success; WIP=1 transition is canonical on main."
         },
         {
           "gate": "Rodada 4.5 documentary homologation",
