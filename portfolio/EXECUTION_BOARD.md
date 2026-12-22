@@ -2,61 +2,79 @@
 
 > Generated from portfolio/active-delivery.yml. Edit the YAML source, not this file.
 
-**Last reconciled:** 2026-12-19  
+**Last reconciled:** 2026-12-22  
 **Portfolio WIP:** 1 principal delivery  
 **Enforcement:** progressive
 
 ## Active delivery
 
-### BIBLR-MVP2-MOTION-001 — BIBLR
+### ICS-AFFILIATE-001 — ICS
 
 - **Status:** ACTIVE
-- **Objective:** Reuse Biblr editorial intelligence and governed media pipeline to produce an original 60–120 second cinematic pilot, with a 10–20 second motion proof first; two characters, dialogue grounded in sources, acting, continuity, audiovisual synchronization and owner acceptance.
-- **Effort target:** 7 hours / 7 days; not a calendar deadline.
-- **Repository:** https://github.com/Mayerikson/Biblr
-- **Next action:** M2-01 only: obtain an owner-provided Google Trends CSV export or explicit authorization for a free public Google Trends RSS collection. If Alerts are included, receive the feed URL privately. Then run the existing offline reports and produce an evidence-backed shortlist.
+- **Objective:** Resume ICS-AFFILIATE-001 and demonstrate evidence-backed commercial opportunity selection and the agent-operated affiliate workflow, reusing existing ICS modules and preserving provenance, owner controls and R$ 0 incremental budget.
+- **Approved calendar window:** 2026-12-16 through 2026-12-30; operational readiness target 2027-01-02.
+- **Repository:** https://github.com/Mayerikson/intelligence-commerce-studio
+- **Next action:** Reconcile Rodada 4.5 with historical selected-product, campaign-workbook and manual-experiment records in Issue #51/HANDOFF. Then prepare the authorized 30-product exploratory evidence sample (10 each across Home/Kitchen/Organization, Beauty/Personal Care and simple Technology) without selecting a niche, inventing scores, duplicating records or using paid/unauthorized sources. Keep owner-account commission and eligibility UNKNOWN until directly verified.
 
 ## Evidence and linked PRs
 
 | Evidence | State | Reference |
 |---|---|---|
-| Biblr closure and cinematic roadmap PR #165 | MERGED; merge commit 5f4f40248046c843a30945358aee581972ed82c2; CI #2243 SUCCESS. MVP 1 frozen; MVP 2 scope canonical. | [link](https://github.com/Mayerikson/Biblr/pull/165) |
-| MVP 1 evidence checkpoint PR #164 | OPEN_DRAFT; CI #2226 SUCCESS; operator reports 4 Charon narrations and reviewed illustrated sample. Full film NOT_RUN. | [link](https://github.com/Mayerikson/Biblr/pull/164) |
-| Global Topic Intelligence | MERGED; #93/#94/#95/#97/#98 integrated. Real combined operational validation pending. | [link](https://github.com/Mayerikson/Biblr/pull/97) |
-| Commercial rights FLUX | OPEN; no general commercial clearance. | [link](https://github.com/Mayerikson/Biblr/issues/160) |
-| ICS previous delivery | PAUSED_BY_OWNER, not DONE. Full snapshot preserved in paused_deliveries; original gates and schedule retained for future reconciliation. | [link](https://github.com/Mayerikson/intelligence-commerce-studio/issues/51) |
-| GitHub-first continuity and SQLite checkpoint exporter PR #166 | MERGED; merge commit 504543fd39bc74e0b92d77ba83f88ed4c363e17a; PR CI #2262 SUCCESS (959 tests); GitHub-first operating model and safe SQLite checkpoint exporter integrated. | [link](https://github.com/Mayerikson/Biblr/pull/166) |
-| M2-01 Trends/Alerts data readiness checkpoint PR #167 | MERGED; commit 34879404cd7671dcabba48c7621cdeae0e02e16b; PR CI #2276 SUCCESS (960 tests). Uploaded SQLite has no Trends/Alerts schema or records; M2-01B BLOCKED. | [link](https://github.com/Mayerikson/Biblr/pull/167) |
-| Uploaded SQLite data readiness | SHA-256 3b3e8a5fdd5272eae9ed56ce54787a9a41c6f568774881feeb595b7b9b12715b; integrity ok; 8 research sources / 22 evidences; Trends snapshots 0; Alerts feeds/entries 0. | [link](https://github.com/Mayerikson/Biblr/blob/main/video-biblico-pipeline/docs/checkpoints/DSS001-operational-checkpoint-2026-12-18.json) |
+| ICS-AFFILIATE-001 approved delivery issue | OPEN_P0_OWNER_APPROVED; sole principal delivery 2026-12-16 to 2026-12-30; readiness target 2027-01-02. | [link](https://github.com/Mayerikson/intelligence-commerce-studio/issues/51) |
+| Opportunity Radar PR #49 | CLOSED_MERGED in current GitHub state; conflicts with Issue #51 instruction to keep Draft/no merge without separate approval. No merge performed in this session. Audit trail/authorization discrepancy to reconcile. | [link](https://github.com/Mayerikson/intelligence-commerce-studio/pull/49) |
+| Gate Hardening PR #44 | CLOSED_MERGED in current GitHub state; conflicts with Issue #51 instruction to keep independent/no merge without explicit approval. No merge performed in this session. Audit trail/authorization discrepancy to reconcile. | [link](https://github.com/Mayerikson/intelligence-commerce-studio/pull/44) |
+| Campaign Source Intake PR #56 | CLOSED_MERGED; four hosted Linux/Windows CI jobs PASS; original workbook still not imported into operational runtime. | [link](https://github.com/Mayerikson/intelligence-commerce-studio/pull/56) |
+| Product Intelligence intake PR #53 | Feature work is present in integrated mainline; strict CSV/XLSX intake, preview/confirmation and candidate-only import are available. | [link](https://github.com/Mayerikson/intelligence-commerce-studio/pull/53) |
+| Superseded campaign intake PR #54 | OPEN_DRAFT; superseded as integration path by PR #56; preserve, do not merge. | [link](https://github.com/Mayerikson/intelligence-commerce-studio/pull/54) |
+| ICS documentation/operating model PR #52 | OPEN_DRAFT; documentation only; records agent-operated business model and delivery plan. | [link](https://github.com/Mayerikson/intelligence-commerce-studio/pull/52) |
+| AVP reprioritization PR #19 | OPEN_DRAFT; contains proposed canonical WIP transition to ICS-AFFILIATE-001; main must reflect Issue #51. | [link](https://github.com/Mayerikson/ai-venture-powerhouse/pull/19) |
+| Manus audit | Original report recovered in Library; P2 authorization documentation PASS; P2 partial re-import PASS; P2 Windows ACL PARTIAL; P3 smoke evidence PARTIAL. | Not linked |
+| Windows 10 native evidence | 175/175 tests, MVP/Research integration and smoke PASS; ACL verifier TRUE. Tested SHA 0297fe90... is DIVERGED from main snapshot 0dfe646... (3 commits ahead, 39 behind, 54 changed paths); cannot attribute to integrated tree. Windows 11 NOT_RUN. | [link](https://github.com/Mayerikson/intelligence-commerce-studio/blob/feat/opportunity-radar-001-local-mvp/docs/validation/evidence/ics-affiliate-001/windows-10-2026-12-15.md) |
+| Owner-reported WhatsApp experiment | RUNNING_15_DAY_MANUAL_EXPERIMENT; preserve; exact dates/results not independently verified. | Not linked |
+| Original ICS campaign workbook — source intake verified | FOUND_IN_LIBRARY; ICS_Campanha_Afiliados_15-31_Dez_2026.xlsx; SHA-256 d7eaf58ca04f943a868ca55a5b795620e0b310d30bd9af9ec48658cc93a7ac31; 18,547 bytes; six tabs; six affiliate source links (4 Mercado Livre, 2 Amazon); 17 schedule rows; 1 Amazon Beauty ranking reference (not a product). All six product names, prices, commission percentages and sellers blank; category is provisional 'Beleza (confirmar)'. No product identities resolved and no catalog promotion authorized. A second 'Plano Simples' workbook has a different 3-post/week schedule and same six short links; preserve both schedules as conflicting source artifacts pending owner decision. | Not linked |
+| Original workbook parser validation + PR #56 CI | PASS — exact original XLSX bytes parsed: 6 tabs, 6 source links, 17 schedule rows, 1 ranking reference, 8 scripts, 3 partner messages; six product names/prices/commissions UNKNOWN; zero catalog promotions. PR #56 hosted CI: Ubuntu + Windows Python 3.12 jobs both PASS. Persistent local runtime import remains NOT RUN because it requires operator session/upload/confirmation. | [link](https://github.com/Mayerikson/intelligence-commerce-studio/pull/56) |
+| Rodada 4.5 — PR #206 market evidence update | MERGED 2026-12-22; exact head 52fc2341d19abbe3d21eaf4196a850bf2a6877db; four required checks SUCCESS. | [link](https://github.com/Mayerikson/intelligence-commerce-studio/pull/206) |
+| Rodada 4.5 — PR #207 scorecard method | MERGED 2026-12-22; method documented; four required checks SUCCESS. | [link](https://github.com/Mayerikson/intelligence-commerce-studio/pull/207) |
+| Rodada 4.5 — issue checkpoint | Owner checkpoint recorded; niche remains unselected; incremental budget R$ 0. | [link](https://github.com/Mayerikson/intelligence-commerce-studio/issues/6) |
 
 ## Acceptance gates
 
 | Gate | Status |
 |---|---|
-| Owner direction and WIP transition | COMPLETE — owner approved; Biblr PR #165 and AVP PR #39 merged; BIBLR-MVP2-MOTION-001 is the canonical WIP=1 delivery. |
-| Editorial intelligence reconciliation and shortlist | BLOCKED — uploaded SQLite has no Trends snapshots or Alerts feeds/entries; no demand shortlist can be validated. |
-| License and zero-cost candidate evaluation | NOT_STARTED |
-| 10–20-second original motion proof | NOT_STARTED |
-| 60–120-second cinematic pilot with sources and QA | NOT_STARTED |
-| Owner acceptance, evidence and handoff | PENDING |
-| Commercial publication | NOT_APPLICABLE to pilot; not authorized. |
+| Portfolio reprioritization and WIP=1 transition | OWNER_APPROVED — canonical AVP PR pending CI and merge. |
+| Rodada 4.5 documentary homologation | PASS — PR #206 and #207 merged; four required checks passed on each. |
+| Reconcile historical product/workbook/WhatsApp records with current checkpoint | PENDING — preserve historical records; resolve conflicts before shortlist/promotion. |
+| Comparable exploratory evidence sample across three categories | NOT_STARTED — target 30 candidates, 10 per category; permitted/public sources only. |
+| Account-native eligibility and SKU commission evidence | BLOCKED_OWNER_DASHBOARD — no rates or eligibility inferred. |
+| Six-criterion niche scorecard with UNKNOWN retained | NOT_STARTED — no niche selected or weighted total yet. |
+| Owner niche decision and fresh ten-product shortlist | PENDING — only after comparable evidence and program eligibility. |
+| Sourced faceless content, rights, approval and draft/distribution path | NOT_STARTED — reuse existing modules; no public publishing. |
+| Affiliate results reconciliation and commercial outcome | NOT_STARTED — no sales or earnings claimed. |
+| Operational readiness, security, persistence/recovery and owner acceptance | PENDING |
 
 ## Scope lock
 
 ### Allowed
 
-- Preserve MVP 1 checkpoint and canonical documentation; no further DSS001 generation or audit.
-- Verify and reuse Research, Trends, Alerts, Global Topic, Localization, editorial and visual-bible capabilities on integrated main.
-- Shortlist candidate themes based on available evidence; Rute and Noemi is the technical candidate, not a verified demand winner.
-- Evaluate Antares/Mira, Blender, HyperFrames, Rhubarb and FFmpeg for an isolated motion proof; keep Python and FFmpeg baseline.
-- After evidence and rights gates, create a 10–20 second local proof and an original 60–120 second Biblr-produced pilot with owner review.
+- Preserve and reconcile existing Opportunity Radar and Gate Hardening work; verify the four previously authorized Manus corrections in PR #49 without modifying PR #44.
+- Import and structure the products already selected and checked by the owner; do not restart product selection absent a documented evidence gap or owner decision.
+- Implement Product Intelligence intake, evidence/provenance, deterministic scoring and history using existing ICS domain services.
+- Implement assisted, sourced Content Engine outputs with claims, asset provenance, disclosure and human review.
+- Implement auditable Approval Engine bound to content version/hash and destination.
+- Prepare OpenPost draft integration only if documented API, deployment, license, security and zero-cost gates pass; otherwise deliver a documented manual publishing fallback.
+- Implement authorized affiliate result import/reconciliation and a dashboard distinguishing clicks, attributed orders, approved/cancelled orders and pending/approved/paid commissions.
+- Preserve SQLite and validate any PostgreSQL adapter before cloud use; deliver regression, backup/restore, end-to-end evidence and handoff.
+- Continue the already-running 15-day WhatsApp commercial experiment separately and use its actual results as evidence; do not interrupt it.
 
 ### Not authorized
 
-- No paid API, provider activation, new recurring expense, publication or commercial use without separate authorization and verified rights.
-- Do not merge unrelated or superseded draft PRs. In-scope internal PR merges are authorized after acceptance criteria pass, required CI is green and no external side effect or reserved human decision remains.
-- Do not reopen DSS001, regenerate existing assets, invent approvals or factual claims, copy protected material or expose credentials.
-- No concurrent ICS software delivery; preserve its existing authorized bounded manual experiment if still running. No second principal delivery.
+- No merge of PR #44 or #49 without separate explicit Founder approval.
+- Do not modify PR #44 as part of PR #49 remediation.
+- No paid services, APIs, hosting, ads, contractors or incremental cash spending without new explicit approval; target incremental budget remains R$ 0.
+- No autonomous publication, DMs, purchases, account changes or financial transactions.
+- No unauthorized scraping, fabricated demand/claims/reviews, unlicensed media or credentials in GitHub.
+- No public SaaS, multi-tenancy, billing, broad multi-agent runtime or unrelated venture delivery.
+- Do not claim LIVE01, marketplace integration or commercial success without direct evidence.
 
 ## Other ventures
 
