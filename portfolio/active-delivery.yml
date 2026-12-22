@@ -9,7 +9,7 @@
     "enforcement": "progressive",
     "source_of_truth": "portfolio/active-delivery.yml",
     "generated_board": "portfolio/EXECUTION_BOARD.md",
-    "last_reconciled_at": "2026-12-19",
+    "last_reconciled_at": "2026-12-22",
     "repositories": [
       {
         "id": "AVP",
@@ -35,148 +35,239 @@
   },
   "active_deliveries": [
     {
-      "id": "BIBLR-MVP2-MOTION-001",
-      "project": "BIBLR",
-      "repository": "Mayerikson/Biblr",
+      "id": "ICS-AFFILIATE-001",
+      "project": "ICS",
+      "repository": "Mayerikson/intelligence-commerce-studio",
       "priority": "P0",
       "status": "ACTIVE",
-      "status_reason": "Founder-approved focus change to cinematic MVP 2; Biblr PR #165, Biblr PR #166 and AVP PR #39 are merged. BIBLR-MVP2-MOTION-001 is the canonical WIP=1 delivery. MVP 1 remains frozen; M2-01B is currently blocked by missing Trends/Alerts data.",
-      "objective": "Reuse Biblr editorial intelligence and governed media pipeline to produce an original 60–120 second cinematic pilot, with a 10–20 second motion proof first; two characters, dialogue grounded in sources, acting, continuity, audiovisual synchronization and owner acceptance.",
+      "status_reason": "Founder reprioritized ICS-AFFILIATE-001 as sole WIP delivery on 2026-12-22. Rodada 4.5 PR #206/#207 are merged. Latest owner checkpoint: no niche is approved in the current comparison; prior 17-Dec niche approval is superseded by the 22-Dec checkpoint. Six WhatsApp workbook entries are demo/test fixtures, not commercial candidates. Follow Issues #6, #7 and #8 in sequence.",
+      "objective": "Resume the existing ICS-AFFILIATE-001 delivery from Rodada 4.5 and complete the evidence-backed niche, affiliate-program/channel eligibility and fresh product-shortlist gates, then demonstrate the existing agent-operated affiliate workflow, preserving R$ 0 incremental budget and owner controls.",
       "deadline": {
-        "type": "effort_window",
-        "target_hours": 7,
-        "target_days": 7,
-        "note": "Planning tranche based on the existing Biblr README commitment of 7 hours/week; compatibility with validator only. No MVP 2 completion date or total effort committed by Founder."
+        "type": "calendar_window",
+        "target_hours": 15,
+        "target_days": 15,
+        "calendar_start_date": "2026-12-16",
+        "calendar_due_date": "2026-12-30",
+        "operational_readiness_date": "2027-01-02",
+        "note": "15 calendar days approved by the Founder; target, not a guarantee. Dec 31 and Jan 1 are contingency days. The 15 target_hours field represents the 15-day window for compatibility with the current validator, not an effort estimate."
       },
       "scope": {
         "allowed": [
-          "Preserve MVP 1 checkpoint and canonical documentation; no further DSS001 generation or audit.",
-          "Verify and reuse Research, Trends, Alerts, Global Topic, Localization, editorial and visual-bible capabilities on integrated main.",
-          "Shortlist candidate themes based on available evidence; Rute and Noemi is the technical candidate, not a verified demand winner.",
-          "Evaluate Antares/Mira, Blender, HyperFrames, Rhubarb and FFmpeg for an isolated motion proof; keep Python and FFmpeg baseline.",
-          "After evidence and rights gates, create a 10–20 second local proof and an original 60–120 second Biblr-produced pilot with owner review."
+          "Preserve and reconcile existing Opportunity Radar and Gate Hardening work; verify the four previously authorized Manus corrections in PR #49 without modifying PR #44.",
+          "Implement Product Intelligence intake, evidence/provenance, deterministic scoring and history using existing ICS domain services.",
+          "Implement assisted, sourced Content Engine outputs with claims, asset provenance, disclosure and human review.",
+          "Implement auditable Approval Engine bound to content version/hash and destination.",
+          "Prepare OpenPost draft integration only if documented API, deployment, license, security and zero-cost gates pass; otherwise deliver a documented manual publishing fallback.",
+          "Implement authorized affiliate result import/reconciliation and a dashboard distinguishing clicks, attributed orders, approved/cancelled orders and pending/approved/paid commissions.",
+          "Preserve SQLite and validate any PostgreSQL adapter before cloud use; deliver regression, backup/restore, end-to-end evidence and handoff.",
+          "Continue the already-running 15-day WhatsApp commercial experiment separately and use its actual results as evidence; do not interrupt it.",
+          "Complete the existing approved P0 sequence: Issue #6 niche comparison and owner decision, Issue #7 one program/channel eligibility, then Issue #8 fresh ten-product shortlist; preserve six WhatsApp test fixtures as tests only."
         ],
         "prohibited": [
-          "No paid API, provider activation, new recurring expense, publication or commercial use without separate authorization and verified rights.",
-          "Do not merge unrelated or superseded draft PRs. In-scope internal PR merges are authorized after acceptance criteria pass, required CI is green and no external side effect or reserved human decision remains.",
-          "Do not reopen DSS001, regenerate existing assets, invent approvals or factual claims, copy protected material or expose credentials.",
-          "No concurrent ICS software delivery; preserve its existing authorized bounded manual experiment if still running. No second principal delivery."
+          "No merge of PR #44 or #49 without separate explicit Founder approval.",
+          "Do not modify PR #44 as part of PR #49 remediation.",
+          "No paid services, APIs, hosting, ads, contractors or incremental cash spending without new explicit approval; target incremental budget remains R$ 0.",
+          "No autonomous publication, DMs, purchases, account changes or financial transactions.",
+          "No unauthorized scraping, fabricated demand/claims/reviews, unlicensed media or credentials in GitHub.",
+          "Do not claim LIVE01, marketplace integration or commercial success without direct evidence.",
+          "Do not treat the six WhatsApp/workbook fixture entries as real commercial offers or restart the niche/product workflow from scratch."
         ]
       },
       "owner_decisions": [
-        "18/12/2026: Founder explicitly prioritizes Biblr MVP 2 and authorizes documentary PR; preserve MVP 1 as proof of concept.",
-        "Incremental monetary budget remains R$ 0. No new commercial publication or cost authorization.",
-        "18/12/2026: Owner authorizes autonomous non-cost engineering work through GitHub (branches, commits, PRs, CI, fixes and checkpoints); merge in-scope PRs only after acceptance and green CI. Paid calls, provider activation, deployment and publication remain separately gated."
+        {
+          "date": "2026-12-15",
+          "decision": "Approved replacing ICS-OR-001-HOMOLOGATION as the sole principal delivery with ICS-AFFILIATE-001 for 2026-12-16 to 2026-12-30; target operational readiness 2027-01-02."
+        },
+        {
+          "date": "2026-12-15",
+          "decision": "Confirmed the three-day emergency commercial preparation is already launched as a bounded manual experiment; preserve the existing selected products and the 15-day WhatsApp test, do not restart selection."
+        },
+        {
+          "date": "2026-12-15",
+          "decision": "Approved 15-day phased delivery: foundation/reconciliation; Product Intelligence; Content Engine; Approval/Distribution; Commerce Intelligence and readiness."
+        }
       ],
       "evidence": [
         {
-          "item": "Biblr closure and cinematic roadmap PR #165",
-          "state": "MERGED; merge commit 5f4f40248046c843a30945358aee581972ed82c2; CI #2243 SUCCESS. MVP 1 frozen; MVP 2 scope canonical.",
-          "url": "https://github.com/Mayerikson/Biblr/pull/165"
+          "item": "ICS-AFFILIATE-001 approved delivery issue",
+          "url": "https://github.com/Mayerikson/intelligence-commerce-studio/issues/51",
+          "state": "OPEN_P0_OWNER_APPROVED; sole principal delivery 2026-12-16 to 2026-12-30; readiness target 2027-01-02."
         },
         {
-          "item": "MVP 1 evidence checkpoint PR #164",
-          "state": "OPEN_DRAFT; CI #2226 SUCCESS; operator reports 4 Charon narrations and reviewed illustrated sample. Full film NOT_RUN.",
-          "url": "https://github.com/Mayerikson/Biblr/pull/164"
+          "item": "Opportunity Radar PR #49",
+          "url": "https://github.com/Mayerikson/intelligence-commerce-studio/pull/49",
+          "state": "CLOSED_MERGED in current GitHub state; conflicts with Issue #51 instruction to keep Draft/no merge without separate approval. No merge performed in this session. Audit trail/authorization discrepancy to reconcile."
         },
         {
-          "item": "Global Topic Intelligence",
-          "state": "MERGED; #93/#94/#95/#97/#98 integrated. Real combined operational validation pending.",
-          "url": "https://github.com/Mayerikson/Biblr/pull/97"
+          "item": "Gate Hardening PR #44",
+          "url": "https://github.com/Mayerikson/intelligence-commerce-studio/pull/44",
+          "state": "CLOSED_MERGED in current GitHub state; conflicts with Issue #51 instruction to keep independent/no merge without explicit approval. No merge performed in this session. Audit trail/authorization discrepancy to reconcile."
         },
         {
-          "item": "Commercial rights FLUX",
-          "state": "OPEN; no general commercial clearance.",
-          "url": "https://github.com/Mayerikson/Biblr/issues/160"
+          "item": "Campaign Source Intake PR #56",
+          "url": "https://github.com/Mayerikson/intelligence-commerce-studio/pull/56",
+          "state": "CLOSED_MERGED; four hosted Linux/Windows CI jobs PASS; original workbook still not imported into operational runtime."
         },
         {
-          "item": "ICS previous delivery",
-          "state": "PAUSED_BY_OWNER, not DONE. Full snapshot preserved in paused_deliveries; original gates and schedule retained for future reconciliation.",
+          "item": "Product Intelligence intake PR #53",
+          "url": "https://github.com/Mayerikson/intelligence-commerce-studio/pull/53",
+          "state": "Feature work is present in integrated mainline; strict CSV/XLSX intake, preview/confirmation and candidate-only import are available."
+        },
+        {
+          "item": "Superseded campaign intake PR #54",
+          "url": "https://github.com/Mayerikson/intelligence-commerce-studio/pull/54",
+          "state": "OPEN_DRAFT; superseded as integration path by PR #56; preserve, do not merge."
+        },
+        {
+          "item": "ICS documentation/operating model PR #52",
+          "url": "https://github.com/Mayerikson/intelligence-commerce-studio/pull/52",
+          "state": "OPEN_DRAFT; documentation only; records agent-operated business model and delivery plan."
+        },
+        {
+          "item": "AVP reprioritization PR #19",
+          "url": "https://github.com/Mayerikson/ai-venture-powerhouse/pull/19",
+          "state": "OPEN_DRAFT; contains proposed canonical WIP transition to ICS-AFFILIATE-001; main must reflect Issue #51."
+        },
+        {
+          "item": "Manus audit",
+          "url": null,
+          "state": "Original report recovered in Library; P2 authorization documentation PASS; P2 partial re-import PASS; P2 Windows ACL PARTIAL; P3 smoke evidence PARTIAL."
+        },
+        {
+          "item": "Windows 10 native evidence",
+          "url": "https://github.com/Mayerikson/intelligence-commerce-studio/blob/feat/opportunity-radar-001-local-mvp/docs/validation/evidence/ics-affiliate-001/windows-10-2026-12-15.md",
+          "state": "175/175 tests, MVP/Research integration and smoke PASS; ACL verifier TRUE. Tested SHA 0297fe90... is DIVERGED from main snapshot 0dfe646... (3 commits ahead, 39 behind, 54 changed paths); cannot attribute to integrated tree. Windows 11 NOT_RUN."
+        },
+        {
+          "item": "Owner-reported WhatsApp experiment",
+          "url": null,
+          "state": "RUNNING_15_DAY_MANUAL_EXPERIMENT; preserve; exact dates/results not independently verified."
+        },
+        {
+          "item": "Original ICS campaign workbook — source intake verified",
+          "url": null,
+          "state": "FOUND_IN_LIBRARY; ICS_Campanha_Afiliados_15-31_Dez_2026.xlsx; SHA-256 d7eaf58ca04f943a868ca55a5b795620e0b310d30bd9af9ec48658cc93a7ac31; 18,547 bytes; six tabs; six affiliate source links (4 Mercado Livre, 2 Amazon); 17 schedule rows; 1 Amazon Beauty ranking reference (not a product). All six product names, prices, commission percentages and sellers blank; category is provisional 'Beleza (confirmar)'. No product identities resolved and no catalog promotion authorized. A second 'Plano Simples' workbook has a different 3-post/week schedule and same six short links; preserve both schedules as conflicting source artifacts pending owner decision."
+        },
+        {
+          "item": "Original workbook parser validation + PR #56 CI",
+          "url": "https://github.com/Mayerikson/intelligence-commerce-studio/pull/56",
+          "state": "PASS — exact original XLSX bytes parsed: 6 tabs, 6 source links, 17 schedule rows, 1 ranking reference, 8 scripts, 3 partner messages; six product names/prices/commissions UNKNOWN; zero catalog promotions. PR #56 hosted CI: Ubuntu + Windows Python 3.12 jobs both PASS. Persistent local runtime import remains NOT RUN because it requires operator session/upload/confirmation."
+        },
+        {
+          "item": "Rodada 4.5 — PR #206 market evidence update",
+          "state": "MERGED 2026-12-22; exact head 52fc2341d19abbe3d21eaf4196a850bf2a6877db; four required checks SUCCESS.",
+          "url": "https://github.com/Mayerikson/intelligence-commerce-studio/pull/206"
+        },
+        {
+          "item": "Rodada 4.5 — PR #207 scorecard method",
+          "state": "MERGED 2026-12-22; method documented; four required checks SUCCESS.",
+          "url": "https://github.com/Mayerikson/intelligence-commerce-studio/pull/207"
+        },
+        {
+          "item": "Issue #51 current scope correction and execution control",
+          "state": "LATEST OWNER CHECKPOINT — six WhatsApp entries are test fixtures, not commercial shortlist; sequence is Issue #6 niche decision, #7 program/channel eligibility, #8 fresh ten-product shortlist. No niche/profile/SKU approval implied.",
           "url": "https://github.com/Mayerikson/intelligence-commerce-studio/issues/51"
         },
         {
-          "item": "GitHub-first continuity and SQLite checkpoint exporter PR #166",
-          "state": "MERGED; merge commit 504543fd39bc74e0b92d77ba83f88ed4c363e17a; PR CI #2262 SUCCESS (959 tests); GitHub-first operating model and safe SQLite checkpoint exporter integrated.",
-          "url": "https://github.com/Mayerikson/Biblr/pull/166"
-        },
-        {
-          "item": "M2-01 Trends/Alerts data readiness checkpoint PR #167",
-          "state": "MERGED; commit 34879404cd7671dcabba48c7621cdeae0e02e16b; PR CI #2276 SUCCESS (960 tests). Uploaded SQLite has no Trends/Alerts schema or records; M2-01B BLOCKED.",
-          "url": "https://github.com/Mayerikson/Biblr/pull/167"
-        },
-        {
-          "item": "Uploaded SQLite data readiness",
-          "state": "SHA-256 3b3e8a5fdd5272eae9ed56ce54787a9a41c6f568774881feeb595b7b9b12715b; integrity ok; 8 research sources / 22 evidences; Trends snapshots 0; Alerts feeds/entries 0.",
-          "url": "https://github.com/Mayerikson/Biblr/blob/main/video-biblico-pipeline/docs/checkpoints/DSS001-operational-checkpoint-2026-12-18.json"
+          "item": "Issue #6 Rodada 4.5 decision checkpoint",
+          "state": "2026-12-22 — no category winner approved; three categories remain under comparison; #206/#207 merged; proposed public sample is exploratory only and does not replace owner-account SKU evidence.",
+          "url": "https://github.com/Mayerikson/intelligence-commerce-studio/issues/6"
         }
       ],
       "pending_verification": [
-        "Owner data-access decision: provide a Google Trends CSV export or explicitly authorize free public Google Trends RSS collection. Alerts RSS URLs are optional and must be supplied privately.",
-        "Editorial intelligence shortlist and M2-01 acceptance; no demand ranking is available until data exists.",
-        "License and zero-cost candidate evaluation, cinematic proof and owner acceptance remain NOT_RUN."
+        "Close Issue #6 only with comparable native-marketplace demand, dated competitor sample and actual owner-account SKU commission evidence; preserve UNKNOWN and do not score incomplete categories as winners.",
+        "Close Issue #7 with current authenticated evidence for one eligible affiliate program, payout conditions and one eligible public social channel; public policy pages do not prove account status.",
+        "After #6/#7, create the fresh ten-product shortlist in Issue #8 with SKU-level URL, seller, price/date, commission, demand/reviews, delivery/returns, rights and risk; at least three viable candidates.",
+        "Preserve the six WhatsApp and campaign-workbook fixtures as test/provenance artifacts; do not promote them into commercial candidates.",
+        "Continue existing 15-day manual experiment only as an existing bounded experiment; do not infer results or restart it.",
+        "Reuse existing Product Intelligence, Market Intelligence, Content Engine, Voice Governance and OpenPost draft-only modules; no rebuild or public publication."
       ],
       "linked_pull_requests": [
         {
-          "repository": "Mayerikson/Biblr",
-          "number": 165,
-          "role": "MVP 1 closure and MVP 2 scope",
-          "required_state": "MERGED; commit 5f4f40248046c843a30945358aee581972ed82c2."
+          "repository": "Mayerikson/intelligence-commerce-studio",
+          "number": 49,
+          "role": "Opportunity Radar local/offline MVP and authorized remediation",
+          "required_state": "Current GitHub state CLOSED_MERGED; this conflicts with Issue #51's no-merge instruction; reconcile audit trail, no additional merge/revert without approval."
         },
         {
-          "repository": "Mayerikson/Biblr",
-          "number": 166,
-          "role": "GitHub-first operating model and SQLite checkpoint exporter",
-          "required_state": "MERGED; commit 504543fd39bc74e0b92d77ba83f88ed4c363e17a."
+          "repository": "Mayerikson/intelligence-commerce-studio",
+          "number": 44,
+          "role": "Independent Gate Hardening",
+          "required_state": "Current GitHub state CLOSED_MERGED; this conflicts with Issue #51's no-merge instruction; preserve independence and reconcile audit trail."
         },
         {
-          "repository": "Mayerikson/Biblr",
-          "number": 167,
-          "role": "M2-01 Trends/Alerts data readiness checkpoint",
-          "required_state": "MERGED; commit 34879404cd7671dcabba48c7621cdeae0e02e16b."
+          "repository": "Mayerikson/intelligence-commerce-studio",
+          "number": 56,
+          "role": "Campaign Source Intake mainline integration",
+          "required_state": "CLOSED_MERGED; original workbook runtime import remains NOT_RUN."
+        },
+        {
+          "repository": "Mayerikson/intelligence-commerce-studio",
+          "number": 52,
+          "role": "Affiliate 001 agentic operating model and delivery plan",
+          "required_state": "OPEN_DRAFT; no merge unless required and approved."
+        },
+        {
+          "repository": "Mayerikson/ai-venture-powerhouse",
+          "number": 19,
+          "role": "Canonical portfolio reprioritization",
+          "required_state": "OPEN_DRAFT; reconcile main source of truth with approved Issue #51."
         }
       ],
       "next_action": {
-        "description": "M2-01 only: obtain an owner-provided Google Trends CSV export or explicit authorization for a free public Google Trends RSS collection. If Alerts are included, receive the feed URL privately. Then run the existing offline reports and produce an evidence-backed shortlist.",
-        "owner": "Implementation agent under Founder authorization",
-        "status": "BLOCKED"
+        "description": "Execute the existing P0 sequence without restarting prior work: (1) reconcile Issue #6's 22-Dec no-winner checkpoint with public evidence refresh PRs #206/#207 and the 17-Dec owner screenshots already recorded in comments; identify remaining comparable native-marketplace, competitor and SKU-commission evidence, retaining UNKNOWN where absent; (2) close Issue #7 only after current owner-account program and channel eligibility are evidenced; (3) only then create the fresh ten-product shortlist in Issue #8. The six WhatsApp entries and campaign workbook rows are demo/test fixtures, not commercial offers. Do not treat the proposed 30–60 public product sample as approved or as a replacement for the owner-approved sequence.",
+        "owner": "Implementation agent under Founder authorization; owner supplies authenticated account-only evidence when required",
+        "status": "READY"
       },
       "acceptance_gates": [
         {
-          "gate": "Owner direction and WIP transition",
-          "status": "COMPLETE — owner approved; Biblr PR #165 and AVP PR #39 merged; BIBLR-MVP2-MOTION-001 is the canonical WIP=1 delivery."
+          "gate": "Portfolio reprioritization and WIP=1 transition",
+          "status": "OWNER_APPROVED — PR #47 validation passed; merge remains pending."
         },
         {
-          "gate": "Editorial intelligence reconciliation and shortlist",
-          "status": "BLOCKED — uploaded SQLite has no Trends snapshots or Alerts feeds/entries; no demand shortlist can be validated."
+          "gate": "Rodada 4.5 documentary homologation",
+          "status": "PASS — PR #206 and #207 merged; four required checks passed on each."
         },
         {
-          "gate": "License and zero-cost candidate evaluation",
-          "status": "NOT_STARTED"
+          "gate": "Historical record reconciliation",
+          "status": "PASS WITH CORRECTION — six WhatsApp/workbook entries are test fixtures, not commercial candidates; preserve unchanged. Latest 22-Dec checkpoint supersedes 17-Dec niche approval; no current winner approved."
         },
         {
-          "gate": "10–20-second original motion proof",
-          "status": "NOT_STARTED"
+          "gate": "Issue #6 — comparable niche decision",
+          "status": "IN PROGRESS — public evidence refreshed and scorecard method merged; owner screenshots from 17-Dec recorded. Remaining comparable native-marketplace demand, competitor sample and current SKU-level commission evidence must be resolved; no numerical total while critical UNKNOWNs remain."
         },
         {
-          "gate": "60–120-second cinematic pilot with sources and QA",
-          "status": "NOT_STARTED"
+          "gate": "Issue #7 — program and channel eligibility",
+          "status": "PARTIAL — public-policy matrix exists; current owner-account approval, payout conditions and eligible public channel require authenticated evidence."
         },
         {
-          "gate": "Owner acceptance, evidence and handoff",
+          "gate": "Issue #8 — fresh ten-product shortlist",
+          "status": "BLOCKED_BY_6_AND_7 — only after niche and one program/channel are approved; six WhatsApp fixtures must not be reused."
+        },
+        {
+          "gate": "Sourced faceless content, rights, approval and draft/distribution path",
+          "status": "NOT_STARTED — reuse existing modules; no public publishing."
+        },
+        {
+          "gate": "Affiliate results reconciliation and commercial outcome",
+          "status": "NOT_STARTED — no sales or earnings claimed."
+        },
+        {
+          "gate": "Operational readiness, security, persistence/recovery and owner acceptance",
           "status": "PENDING"
-        },
-        {
-          "gate": "Commercial publication",
-          "status": "NOT_APPLICABLE to pilot; not authorized."
         }
-      ]
+      ],
+      "affiliate_operation": {
+        "status": "BOUNDED_MANUAL_EXPERIMENT_RUNNING",
+        "note": "Owner reports product selection/checks completed and WhatsApp experiment running for 15 days. Preserve the existing test and reconcile its actual results; it is not a second software-development delivery."
+      }
     }
   ],
   "portfolio_states": [
     {
-      "project": "ICS",
+      "project": "BIBLR",
       "status": "PAUSED_NOT_ACTIVE",
-      "rule": "Preserve ICS-AFFILIATE-001 previous snapshot, work, unresolved gates, and preexisting authorized manual experiment; do not start software work until Founder reprioritizes."
+      "rule": "BIBLR-MVP2-MOTION-001 is PAUSED_BY_OWNER, not DONE; preserve checkpoints and blocked M2-01B. Resume only after explicit Founder reprioritization."
     },
     {
       "project": "PIA",
@@ -216,246 +307,158 @@
     "rule": "WAITING_EXTERNAL and BLOCKED retain WIP. Exactly one principal delivery remains active until owner-accepted completion or explicit owner reprioritization."
   },
   "reprioritization": {
-    "date": "2026-12-18",
+    "date": "2026-12-22",
     "owner_approved": true,
-    "previous_delivery": "ICS-AFFILIATE-001",
-    "new_delivery": "BIBLR-MVP2-MOTION-001",
-    "reason": "Founder explicitly approved Biblr MVP 1 closure and full focus on cinematic MVP 2.",
-    "tradeoff": "ICS software delivery pauses without acceptance or deadline rewrite; prior snapshot and manual experiment preserved. WIP remains one. No paid spending, external activation, deployment or publication is authorized; in-scope internal PR merges are covered by the owner's standing authorization after acceptance and CI.",
-    "canonical_issue": "https://github.com/Mayerikson/Biblr/pull/165"
+    "previous_delivery": "BIBLR-MVP2-MOTION-001",
+    "new_delivery": "ICS-AFFILIATE-001",
+    "reason": "Founder explicitly approved continuing ICS after Rodada 4.5 and transferring the single WIP slot from Biblr MVP 2 to ICS.",
+    "tradeoff": "Biblr MVP 2 pauses without being marked DONE; preserve its checkpoints, evidence and blocked M2-01B dependency. ICS resumes from Rodada 4.5. No paid spend, deployment, account changes or public publication is authorized.",
+    "canonical_issue": "https://github.com/Mayerikson/intelligence-commerce-studio/issues/51"
   },
   "paused_deliveries": [
     {
-      "id": "ICS-AFFILIATE-001",
-      "project": "ICS",
+      "id": "BIBLR-MVP2-MOTION-001",
+      "project": "BIBLR",
       "status": "PAUSED_BY_OWNER",
-      "paused_at": "2026-12-18",
-      "reason": "Founder explicitly prioritizes Biblr MVP 2 after closing the illustrated MVP 1. No completion or changed calendar commitment inferred.",
-      "resume_condition": "Founder explicitly reprioritizes ICS; reconcile schedule, source workbook intake and pending gates before resuming.",
+      "paused_at": "2026-12-22",
+      "reason": "Founder explicitly reprioritized the sole principal delivery to ICS-AFFILIATE-001 on 2026-12-22. Biblr MVP 2 is paused, not completed; preserve its checkpoints, branches, evidence and unresolved M2-01B dependency.",
+      "resume_condition": "Founder explicitly reprioritizes Biblr after ICS delivery acceptance or another explicit portfolio decision.",
       "previous_active_snapshot": {
-        "id": "ICS-AFFILIATE-001",
-        "project": "ICS",
-        "repository": "Mayerikson/intelligence-commerce-studio",
+        "id": "BIBLR-MVP2-MOTION-001",
+        "project": "BIBLR",
+        "repository": "Mayerikson/Biblr",
         "priority": "P0",
         "status": "ACTIVE",
-        "status_reason": "Founder-approved reprioritization remains the sole active delivery (Issue #51). PR #49 and PR #44 now appear closed/merged in GitHub, although Issue #51 explicitly required both to remain unmerged without separate approval; this discrepancy is recorded and must not be normalized as an approved decision. Campaign Source Intake #56 is integrated. Two Manus findings are PASS and two remain PARTIAL. Windows 10 evidence exists on a divergent local snapshot; Windows 11 is NOT_RUN. The original campaign workbook has not been imported into the actual ICS runtime. Preserve the selected products and the running 15-day WhatsApp experiment; do not restart either.",
-        "objective": "Deliver an evidence-backed, human-approved ICS commercial workflow from the owner's already selected products through product intelligence, content preparation, approval, distribution draft/manual fallback and affiliate outcome reconciliation.",
+        "status_reason": "Founder-approved focus change to cinematic MVP 2; Biblr PR #165, Biblr PR #166 and AVP PR #39 are merged. BIBLR-MVP2-MOTION-001 is the canonical WIP=1 delivery. MVP 1 remains frozen; M2-01B is currently blocked by missing Trends/Alerts data.",
+        "objective": "Reuse Biblr editorial intelligence and governed media pipeline to produce an original 60–120 second cinematic pilot, with a 10–20 second motion proof first; two characters, dialogue grounded in sources, acting, continuity, audiovisual synchronization and owner acceptance.",
         "deadline": {
-          "type": "calendar_window",
-          "target_hours": 15,
-          "target_days": 15,
-          "calendar_start_date": "2026-12-16",
-          "calendar_due_date": "2026-12-30",
-          "operational_readiness_date": "2027-01-02",
-          "note": "15 calendar days approved by the Founder; target, not a guarantee. Dec 31 and Jan 1 are contingency days. The 15 target_hours field represents the 15-day window for compatibility with the current validator, not an effort estimate."
+          "type": "effort_window",
+          "target_hours": 7,
+          "target_days": 7,
+          "note": "Planning tranche based on the existing Biblr README commitment of 7 hours/week; compatibility with validator only. No MVP 2 completion date or total effort committed by Founder."
         },
         "scope": {
           "allowed": [
-            "Preserve and reconcile existing Opportunity Radar and Gate Hardening work; verify the four previously authorized Manus corrections in PR #49 without modifying PR #44.",
-            "Import and structure the products already selected and checked by the owner; do not restart product selection absent a documented evidence gap or owner decision.",
-            "Implement Product Intelligence intake, evidence/provenance, deterministic scoring and history using existing ICS domain services.",
-            "Implement assisted, sourced Content Engine outputs with claims, asset provenance, disclosure and human review.",
-            "Implement auditable Approval Engine bound to content version/hash and destination.",
-            "Prepare OpenPost draft integration only if documented API, deployment, license, security and zero-cost gates pass; otherwise deliver a documented manual publishing fallback.",
-            "Implement authorized affiliate result import/reconciliation and a dashboard distinguishing clicks, attributed orders, approved/cancelled orders and pending/approved/paid commissions.",
-            "Preserve SQLite and validate any PostgreSQL adapter before cloud use; deliver regression, backup/restore, end-to-end evidence and handoff.",
-            "Continue the already-running 15-day WhatsApp commercial experiment separately and use its actual results as evidence; do not interrupt it."
+            "Preserve MVP 1 checkpoint and canonical documentation; no further DSS001 generation or audit.",
+            "Verify and reuse Research, Trends, Alerts, Global Topic, Localization, editorial and visual-bible capabilities on integrated main.",
+            "Shortlist candidate themes based on available evidence; Rute and Noemi is the technical candidate, not a verified demand winner.",
+            "Evaluate Antares/Mira, Blender, HyperFrames, Rhubarb and FFmpeg for an isolated motion proof; keep Python and FFmpeg baseline.",
+            "After evidence and rights gates, create a 10–20 second local proof and an original 60–120 second Biblr-produced pilot with owner review."
           ],
           "prohibited": [
-            "No merge of PR #44 or #49 without separate explicit Founder approval.",
-            "Do not modify PR #44 as part of PR #49 remediation.",
-            "No paid services, APIs, hosting, ads, contractors or incremental cash spending without new explicit approval; target incremental budget remains R$ 0.",
-            "No autonomous publication, DMs, purchases, account changes or financial transactions.",
-            "No unauthorized scraping, fabricated demand/claims/reviews, unlicensed media or credentials in GitHub.",
-            "No public SaaS, multi-tenancy, billing, broad multi-agent runtime or unrelated venture delivery.",
-            "Do not claim LIVE01, marketplace integration or commercial success without direct evidence."
+            "No paid API, provider activation, new recurring expense, publication or commercial use without separate authorization and verified rights.",
+            "Do not merge unrelated or superseded draft PRs. In-scope internal PR merges are authorized after acceptance criteria pass, required CI is green and no external side effect or reserved human decision remains.",
+            "Do not reopen DSS001, regenerate existing assets, invent approvals or factual claims, copy protected material or expose credentials.",
+            "No concurrent ICS software delivery; preserve its existing authorized bounded manual experiment if still running. No second principal delivery."
           ]
         },
         "owner_decisions": [
-          {
-            "date": "2026-12-15",
-            "decision": "Approved replacing ICS-OR-001-HOMOLOGATION as the sole principal delivery with ICS-AFFILIATE-001 for 2026-12-16 to 2026-12-30; target operational readiness 2027-01-02."
-          },
-          {
-            "date": "2026-12-15",
-            "decision": "Confirmed the three-day emergency commercial preparation is already launched as a bounded manual experiment; preserve the existing selected products and the 15-day WhatsApp test, do not restart selection."
-          },
-          {
-            "date": "2026-12-15",
-            "decision": "Approved 15-day phased delivery: foundation/reconciliation; Product Intelligence; Content Engine; Approval/Distribution; Commerce Intelligence and readiness."
-          }
+          "18/12/2026: Founder explicitly prioritizes Biblr MVP 2 and authorizes documentary PR; preserve MVP 1 as proof of concept.",
+          "Incremental monetary budget remains R$ 0. No new commercial publication or cost authorization.",
+          "18/12/2026: Owner authorizes autonomous non-cost engineering work through GitHub (branches, commits, PRs, CI, fixes and checkpoints); merge in-scope PRs only after acceptance and green CI. Paid calls, provider activation, deployment and publication remain separately gated."
         ],
         "evidence": [
           {
-            "item": "ICS-AFFILIATE-001 approved delivery issue",
-            "url": "https://github.com/Mayerikson/intelligence-commerce-studio/issues/51",
-            "state": "OPEN_P0_OWNER_APPROVED; sole principal delivery 2026-12-16 to 2026-12-30; readiness target 2027-01-02."
+            "item": "Biblr closure and cinematic roadmap PR #165",
+            "state": "MERGED; merge commit 5f4f40248046c843a30945358aee581972ed82c2; CI #2243 SUCCESS. MVP 1 frozen; MVP 2 scope canonical.",
+            "url": "https://github.com/Mayerikson/Biblr/pull/165"
           },
           {
-            "item": "Opportunity Radar PR #49",
-            "url": "https://github.com/Mayerikson/intelligence-commerce-studio/pull/49",
-            "state": "CLOSED_MERGED in current GitHub state; conflicts with Issue #51 instruction to keep Draft/no merge without separate approval. No merge performed in this session. Audit trail/authorization discrepancy to reconcile."
+            "item": "MVP 1 evidence checkpoint PR #164",
+            "state": "OPEN_DRAFT; CI #2226 SUCCESS; operator reports 4 Charon narrations and reviewed illustrated sample. Full film NOT_RUN.",
+            "url": "https://github.com/Mayerikson/Biblr/pull/164"
           },
           {
-            "item": "Gate Hardening PR #44",
-            "url": "https://github.com/Mayerikson/intelligence-commerce-studio/pull/44",
-            "state": "CLOSED_MERGED in current GitHub state; conflicts with Issue #51 instruction to keep independent/no merge without explicit approval. No merge performed in this session. Audit trail/authorization discrepancy to reconcile."
+            "item": "Global Topic Intelligence",
+            "state": "MERGED; #93/#94/#95/#97/#98 integrated. Real combined operational validation pending.",
+            "url": "https://github.com/Mayerikson/Biblr/pull/97"
           },
           {
-            "item": "Campaign Source Intake PR #56",
-            "url": "https://github.com/Mayerikson/intelligence-commerce-studio/pull/56",
-            "state": "CLOSED_MERGED; four hosted Linux/Windows CI jobs PASS; original workbook still not imported into operational runtime."
+            "item": "Commercial rights FLUX",
+            "state": "OPEN; no general commercial clearance.",
+            "url": "https://github.com/Mayerikson/Biblr/issues/160"
           },
           {
-            "item": "Product Intelligence intake PR #53",
-            "url": "https://github.com/Mayerikson/intelligence-commerce-studio/pull/53",
-            "state": "Feature work is present in integrated mainline; strict CSV/XLSX intake, preview/confirmation and candidate-only import are available."
+            "item": "ICS previous delivery",
+            "state": "PAUSED_BY_OWNER, not DONE. Full snapshot preserved in paused_deliveries; original gates and schedule retained for future reconciliation.",
+            "url": "https://github.com/Mayerikson/intelligence-commerce-studio/issues/51"
           },
           {
-            "item": "Superseded campaign intake PR #54",
-            "url": "https://github.com/Mayerikson/intelligence-commerce-studio/pull/54",
-            "state": "OPEN_DRAFT; superseded as integration path by PR #56; preserve, do not merge."
+            "item": "GitHub-first continuity and SQLite checkpoint exporter PR #166",
+            "state": "MERGED; merge commit 504543fd39bc74e0b92d77ba83f88ed4c363e17a; PR CI #2262 SUCCESS (959 tests); GitHub-first operating model and safe SQLite checkpoint exporter integrated.",
+            "url": "https://github.com/Mayerikson/Biblr/pull/166"
           },
           {
-            "item": "ICS documentation/operating model PR #52",
-            "url": "https://github.com/Mayerikson/intelligence-commerce-studio/pull/52",
-            "state": "OPEN_DRAFT; documentation only; records agent-operated business model and delivery plan."
+            "item": "M2-01 Trends/Alerts data readiness checkpoint PR #167",
+            "state": "MERGED; commit 34879404cd7671dcabba48c7621cdeae0e02e16b; PR CI #2276 SUCCESS (960 tests). Uploaded SQLite has no Trends/Alerts schema or records; M2-01B BLOCKED.",
+            "url": "https://github.com/Mayerikson/Biblr/pull/167"
           },
           {
-            "item": "AVP reprioritization PR #19",
-            "url": "https://github.com/Mayerikson/ai-venture-powerhouse/pull/19",
-            "state": "OPEN_DRAFT; contains proposed canonical WIP transition to ICS-AFFILIATE-001; main must reflect Issue #51."
-          },
-          {
-            "item": "Manus audit",
-            "url": null,
-            "state": "Original report recovered in Library; P2 authorization documentation PASS; P2 partial re-import PASS; P2 Windows ACL PARTIAL; P3 smoke evidence PARTIAL."
-          },
-          {
-            "item": "Windows 10 native evidence",
-            "url": "https://github.com/Mayerikson/intelligence-commerce-studio/blob/feat/opportunity-radar-001-local-mvp/docs/validation/evidence/ics-affiliate-001/windows-10-2026-12-15.md",
-            "state": "175/175 tests, MVP/Research integration and smoke PASS; ACL verifier TRUE. Tested SHA 0297fe90... is DIVERGED from main snapshot 0dfe646... (3 commits ahead, 39 behind, 54 changed paths); cannot attribute to integrated tree. Windows 11 NOT_RUN."
-          },
-          {
-            "item": "Owner-reported WhatsApp experiment",
-            "url": null,
-            "state": "RUNNING_15_DAY_MANUAL_EXPERIMENT; preserve; exact dates/results not independently verified."
-          },
-          {
-            "item": "Original ICS campaign workbook — source intake verified",
-            "url": null,
-            "state": "FOUND_IN_LIBRARY; ICS_Campanha_Afiliados_15-31_Dez_2026.xlsx; SHA-256 d7eaf58ca04f943a868ca55a5b795620e0b310d30bd9af9ec48658cc93a7ac31; 18,547 bytes; six tabs; six affiliate source links (4 Mercado Livre, 2 Amazon); 17 schedule rows; 1 Amazon Beauty ranking reference (not a product). All six product names, prices, commission percentages and sellers blank; category is provisional 'Beleza (confirmar)'. No product identities resolved and no catalog promotion authorized. A second 'Plano Simples' workbook has a different 3-post/week schedule and same six short links; preserve both schedules as conflicting source artifacts pending owner decision."
-          },
-          {
-            "item": "Original workbook parser validation + PR #56 CI",
-            "url": "https://github.com/Mayerikson/intelligence-commerce-studio/pull/56",
-            "state": "PASS — exact original XLSX bytes parsed: 6 tabs, 6 source links, 17 schedule rows, 1 ranking reference, 8 scripts, 3 partner messages; six product names/prices/commissions UNKNOWN; zero catalog promotions. PR #56 hosted CI: Ubuntu + Windows Python 3.12 jobs both PASS. Persistent local runtime import remains NOT RUN because it requires operator session/upload/confirmation."
+            "item": "Uploaded SQLite data readiness",
+            "state": "SHA-256 3b3e8a5fdd5272eae9ed56ce54787a9a41c6f568774881feeb595b7b9b12715b; integrity ok; 8 research sources / 22 evidences; Trends snapshots 0; Alerts feeds/entries 0.",
+            "url": "https://github.com/Mayerikson/Biblr/blob/main/video-biblico-pipeline/docs/checkpoints/DSS001-operational-checkpoint-2026-12-18.json"
           }
         ],
         "pending_verification": [
-          "Reconcile unexpected CLOSED/MERGED states of PR #49/#44 against explicit Issue #51 no-merge decision; inspect merge commit/actor and record disposition without unapproved revert.",
-          "Complete remaining Windows ACL and P3 smoke-evidence gaps; Windows 10 test snapshot is divergent from main; Windows 11 remains NOT_RUN.",
-          "Run the original six-tab campaign workbook through the existing campaign_import parser and preview/confirmation path in the actual ICS runtime. Expected non-destructive result: six campaign_product_source records, 17 campaign_schedule_source records, one ranking reference; zero product catalog promotions. Runtime import remains NOT_RUN/BLOCKED_RUNTIME_ACCESS.",
-          "Resolve the conflict between the 17-day daily rotation workbook and the simpler Monday/Wednesday/Friday schedule before treating either as the active publishing calendar; preserve both original artifacts.",
-          "Resolve each shortened affiliate URL to a verified destination using permitted/manual verification; keep product identity, seller, price, stock, eligibility and commission UNKNOWN until directly evidenced. Do not reselect products.",
-          "Preserve the existing 15-day WhatsApp experiment; capture its actual posts/results when available without restarting it.",
-          "Continue Workstream B Product Intelligence with the six existing source records; proceed to content only for verified identities and authorized channels. Obtain explicit approval for any public publication, DMs, purchases, spending or account changes."
+          "Owner data-access decision: provide a Google Trends CSV export or explicitly authorize free public Google Trends RSS collection. Alerts RSS URLs are optional and must be supplied privately.",
+          "Editorial intelligence shortlist and M2-01 acceptance; no demand ranking is available until data exists.",
+          "License and zero-cost candidate evaluation, cinematic proof and owner acceptance remain NOT_RUN."
         ],
         "linked_pull_requests": [
           {
-            "repository": "Mayerikson/intelligence-commerce-studio",
-            "number": 49,
-            "role": "Opportunity Radar local/offline MVP and authorized remediation",
-            "required_state": "Current GitHub state CLOSED_MERGED; this conflicts with Issue #51's no-merge instruction; reconcile audit trail, no additional merge/revert without approval."
+            "repository": "Mayerikson/Biblr",
+            "number": 165,
+            "role": "MVP 1 closure and MVP 2 scope",
+            "required_state": "MERGED; commit 5f4f40248046c843a30945358aee581972ed82c2."
           },
           {
-            "repository": "Mayerikson/intelligence-commerce-studio",
-            "number": 44,
-            "role": "Independent Gate Hardening",
-            "required_state": "Current GitHub state CLOSED_MERGED; this conflicts with Issue #51's no-merge instruction; preserve independence and reconcile audit trail."
+            "repository": "Mayerikson/Biblr",
+            "number": 166,
+            "role": "GitHub-first operating model and SQLite checkpoint exporter",
+            "required_state": "MERGED; commit 504543fd39bc74e0b92d77ba83f88ed4c363e17a."
           },
           {
-            "repository": "Mayerikson/intelligence-commerce-studio",
-            "number": 56,
-            "role": "Campaign Source Intake mainline integration",
-            "required_state": "CLOSED_MERGED; original workbook runtime import remains NOT_RUN."
-          },
-          {
-            "repository": "Mayerikson/intelligence-commerce-studio",
-            "number": 52,
-            "role": "Affiliate 001 agentic operating model and delivery plan",
-            "required_state": "OPEN_DRAFT; no merge unless required and approved."
-          },
-          {
-            "repository": "Mayerikson/ai-venture-powerhouse",
-            "number": 19,
-            "role": "Canonical portfolio reprioritization",
-            "required_state": "OPEN_DRAFT; reconcile main source of truth with approved Issue #51."
+            "repository": "Mayerikson/Biblr",
+            "number": 167,
+            "role": "M2-01 Trends/Alerts data readiness checkpoint",
+            "required_state": "MERGED; commit 34879404cd7671dcabba48c7621cdeae0e02e16b."
           }
         ],
         "next_action": {
-          "description": "Operator imports the original workbook through Products → Importar workbook original da campanha ICS, reviews the preview and confirms source-only persistence. Then verify each of the six listing identities with direct marketplace listing evidence before candidate creation. Preserve both conflicting schedules until owner selects the canonical plan.",
+          "description": "M2-01 only: obtain an owner-provided Google Trends CSV export or explicit authorization for a free public Google Trends RSS collection. If Alerts are included, receive the feed URL privately. Then run the existing offline reports and produce an evidence-backed shortlist.",
           "owner": "Implementation agent under Founder authorization",
-          "status": "READY"
+          "status": "BLOCKED"
         },
         "acceptance_gates": [
           {
-            "gate": "Workstream A — baseline and reconciliation",
-            "status": "PARTIAL — #49/#44/#56 are merged in current GitHub state; #49/#44 merge status conflicts with Issue #51 and needs audit-trail reconciliation."
+            "gate": "Owner direction and WIP transition",
+            "status": "COMPLETE — owner approved; Biblr PR #165 and AVP PR #39 merged; BIBLR-MVP2-MOTION-001 is the canonical WIP=1 delivery."
           },
           {
-            "gate": "Manus P2 authorization documentation",
-            "status": "PASS — local/offline approval distinguished from cloud/LIVE01 and other excluded actions."
+            "gate": "Editorial intelligence reconciliation and shortlist",
+            "status": "BLOCKED — uploaded SQLite has no Trends snapshots or Alerts feeds/entries; no demand shortlist can be validated."
           },
           {
-            "gate": "Manus P2 partial re-import contract",
-            "status": "PASS — omitted optional fields preserved; explicit divergence rejected; regression test present."
-          },
-          {
-            "gate": "Manus P2 Windows ACL",
-            "status": "PARTIAL — implementation/hosted CI and Windows 10 verifier PASS; tested SHA is divergent from main; Windows 11 NOT_RUN; raw SDDL evidence incomplete."
-          },
-          {
-            "gate": "Manus P3 HTTP smoke evidence",
-            "status": "PARTIAL — expanded CI evidence records SHA/environment/endpoints/status/exit code and no DB without token; exact command/manifest chain incomplete."
-          },
-          {
-            "gate": "Native Windows 10/11 on integrated current head",
-            "status": "NOT_VERIFIED — Windows 10 evidence belongs to a divergent snapshot; Windows 11 NOT_RUN."
-          },
-          {
-            "gate": "Product Intelligence — selected products imported with provenance",
-            "status": "PARTIAL — actual original workbook parsed successfully and hosted Windows/Linux CI passed; source intake path is merged. Six records remain unresolved and blocked; persistent runtime database import still requires operator upload/confirmation."
-          },
-          {
-            "gate": "Sourced, versioned content package with claims and asset provenance",
+            "gate": "License and zero-cost candidate evaluation",
             "status": "NOT_STARTED"
           },
           {
-            "gate": "Human approval bound to content hash/version and destination",
+            "gate": "10–20-second original motion proof",
             "status": "NOT_STARTED"
           },
           {
-            "gate": "OpenPost draft flow or documented manual fallback",
+            "gate": "60–120-second cinematic pilot with sources and QA",
             "status": "NOT_STARTED"
           },
           {
-            "gate": "Affiliate result import and reconciliation with correct status distinctions",
-            "status": "NOT_STARTED"
-          },
-          {
-            "gate": "Dashboard, regression, backup/restore and end-to-end demonstration",
-            "status": "NOT_STARTED"
-          },
-          {
-            "gate": "Operational readiness report for 2027-01-02 and owner acceptance",
+            "gate": "Owner acceptance, evidence and handoff",
             "status": "PENDING"
+          },
+          {
+            "gate": "Commercial publication",
+            "status": "NOT_APPLICABLE to pilot; not authorized."
           }
-        ],
-        "affiliate_operation": {
-          "status": "BOUNDED_MANUAL_EXPERIMENT_RUNNING",
-          "note": "Owner reports product selection/checks completed and WhatsApp experiment running for 15 days. Preserve the existing test and reconcile its actual results; it is not a second software-development delivery."
-        }
+        ]
       }
     }
   ],
@@ -467,6 +470,15 @@
       "new_delivery": "ICS-AFFILIATE-001",
       "reason": "The three-day emergency commercial preparation is already launched as a bounded manual experiment; the owner approved a 15-day software delivery to prepare the complete commercial workflow for 2027-01-02.",
       "tradeoff": "Opportunity Radar remediation/homologation remains a required dependency within the ICS delivery, but is no longer the standalone principal delivery. PR #44 remains independent; neither #44 nor #49 is authorized to merge.",
+      "canonical_issue": "https://github.com/Mayerikson/intelligence-commerce-studio/issues/51"
+    },
+    {
+      "date": "2026-12-22",
+      "owner_approved": true,
+      "previous_delivery": "BIBLR-MVP2-MOTION-001",
+      "new_delivery": "ICS-AFFILIATE-001",
+      "reason": "Founder explicitly approved continuing ICS after Rodada 4.5 and transferring the single WIP slot from Biblr MVP 2 to ICS.",
+      "tradeoff": "Biblr MVP 2 pauses without being marked DONE; its evidence and blocked dependencies remain preserved. ICS resumes with Rodada 4.5; preserve R$ 0 and existing external-action gates.",
       "canonical_issue": "https://github.com/Mayerikson/intelligence-commerce-studio/issues/51"
     }
   ]
