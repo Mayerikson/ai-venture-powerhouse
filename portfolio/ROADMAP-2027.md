@@ -1,5 +1,7 @@
 # Institutional Roadmap 2027
 
+**Ordem vigente · 13/12/2026.** A [ADR-0005](../decisions/ADR-0005-PORTFOLIO-PRIORITY-2027.md) concentra desenvolvimento no ICS. As etapas técnicas do AVP abaixo ficam congeladas até autorização expressa. O controle documental de prioridades continua vigente.
+
 Planning baseline; checkboxes indicate documentation decisions, not deployed capabilities.
 
 ## Phase 0 — Governance baseline
