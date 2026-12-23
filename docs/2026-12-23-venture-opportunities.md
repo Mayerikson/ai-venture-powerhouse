@@ -1,0 +1,8 @@
+# Venture funding and opportunity intelligence
+
+Date: 2026-12-23 | P1 | CAPTURE-ONLY
+
+References: supplied StartBSB Eixo II Edital 11/2026 result screenshot; https://josehroberto.github.io/agendatipara/ and https://github.com/JosehRoberto/josehroberto.github.io/tree/main/agendatipara; FINEP, CNPq, FAPERJ, FAPDF and Sebrae public sources. Result screenshot is not an open funding opportunity. Audit existing collectors and portfolio scoring; common event contract: source, jurisdiction, dates, eligibility, funding, obligations, confidence and freshness. Filter by project fit and expected effort, verify official notice and deadlines, human decision before application or commitments. Commercial hypothesis: standardized opportunity reports for paying customers, validate demand and margin. No autonomous startup creation or submission. PIA reuse for economic events; optional local spatial analysis with DuckDB/GeoParquet only if needed. Measure precision, missed deadlines, review effort and qualified opportunities; no claim of funding secured.
+
+## Governance and acceptance
+Preserve active checkpoints, WIP=1 and incremental budget R$0. Source claims from supplied materials are not independently verified; repository overlap, licenses, versions and actual viability remain pending. Before implementation, audit existing interfaces, establish baseline and measurable acceptance thresholds, document risks, rollback and owner authorization. Reject duplication or no measurable benefit. No private messages, personal identifiers, credentials, proprietary source, new dependencies or runtime changes. Runtime tests: NOT_RUN. No merge or implementation authorized.
