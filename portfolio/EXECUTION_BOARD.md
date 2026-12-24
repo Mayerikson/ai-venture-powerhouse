@@ -14,7 +14,7 @@
 - **Objective:** Homologate the existing Biblr audiovisual engine for short narrated videos: rights and quality gates that hold before publication, captions visible in the picture, vertical framing without unwanted cropping, and one real episode assessed by the Founder.
 - **Approved calendar window:** 2026-12-24 through 2027-01-07; operational readiness target 2027-01-07.
 - **Repository:** https://github.com/Mayerikson/Biblr
-- **Next action:** Merge Biblr B2 and B3 (free Charon route), then choose the story of the vertical episode and approve its script.
+- **Next action:** Merge Biblr B3 (PR #349), then choose the story of the vertical episode and approve its script.
 
 ## Evidence and linked PRs
 
@@ -26,9 +26,10 @@
 | Three horizontal shorts | Produced in the cloud and technically checked by the project itself. Artistic assessment NOT_ASSESSED. | [link](https://github.com/Mayerikson/Biblr/pull/345) |
 | Commercial rights of FLUX through Cloudflare | OPEN; commercial use blocked. | [link](https://github.com/Mayerikson/Biblr/issues/160) |
 | B1 — rights and quality gates | MERGED; Biblr main 30fc7b4, CI SUCCESS. | [link](https://github.com/Mayerikson/Biblr/pull/347) |
-| B2 — visible captions and framing | OPEN; CI SUCCESS; waiting for the Founder. | [link](https://github.com/Mayerikson/Biblr/pull/348) |
+| B2 — visible captions and framing | MERGED on 2026-12-24 as 381ddbe; CI SUCCESS on the pull request. | [link](https://github.com/Mayerikson/Biblr/pull/348) |
 | Local voice on the Founder computer | Technical PASS on Windows with Python 3.13. Founder scores 3, 3 and 3 of 5: below the acceptance level of 4. | Not linked |
 | Charon voice | Founder score 4 of 5. Commercial rights pending; internal assessment only. | [link](https://github.com/Mayerikson/Biblr/blob/main/video-biblico-pipeline/docs/VOICE-PROFILE-CHARON.md) |
+| B3 — unpaid Charon route | OPEN; off by default; waiting for the Founder. | [link](https://github.com/Mayerikson/Biblr/pull/349) |
 
 ## Acceptance gates
 
@@ -36,7 +37,7 @@
 |---|---|
 | Reprioritization recorded and WIP=1 preserved | PASS — PR #73 merged on 2026-12-24. |
 | B1 — rights and quality gates | PASS — Biblr PR #347 merged, CI SUCCESS. |
-| B2 — visible captions and framing | IN REVIEW — Biblr PR #348 open. |
+| B2 — visible captions and framing | PASS — Biblr PR #348 merged, CI SUCCESS. |
 | Real vertical episode on the Founder computer | NOT_STARTED |
 | Artistic assessment by the Founder, at least 4 of 5 in story, picture, voice and rhythm | NOT_ASSESSED |
 | Commercial validation | NOT_APPLICABLE to this delivery; a commercial offer needs its own Founder decision. |

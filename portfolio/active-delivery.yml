@@ -114,7 +114,7 @@
         },
         {
           "item": "B2 — visible captions and framing",
-          "state": "OPEN; CI SUCCESS; waiting for the Founder.",
+          "state": "MERGED on 2026-12-24 as 381ddbe; CI SUCCESS on the pull request.",
           "url": "https://github.com/Mayerikson/Biblr/pull/348"
         },
         {
@@ -126,6 +126,11 @@
           "item": "Charon voice",
           "state": "Founder score 4 of 5. Commercial rights pending; internal assessment only.",
           "url": "https://github.com/Mayerikson/Biblr/blob/main/video-biblico-pipeline/docs/VOICE-PROFILE-CHARON.md"
+        },
+        {
+          "item": "B3 — unpaid Charon route",
+          "state": "OPEN; off by default; waiting for the Founder.",
+          "url": "https://github.com/Mayerikson/Biblr/pull/349"
         }
       ],
       "pending_verification": [
@@ -135,7 +140,7 @@
       ],
       "linked_pull_requests": [],
       "next_action": {
-        "description": "Merge Biblr B2 and B3 (free Charon route), then choose the story of the vertical episode and approve its script.",
+        "description": "Merge Biblr B3 (PR #349), then choose the story of the vertical episode and approve its script.",
         "owner": "Implementation agent under Founder authorization",
         "status": "READY"
       },
@@ -150,7 +155,7 @@
         },
         {
           "gate": "B2 — visible captions and framing",
-          "status": "IN REVIEW — Biblr PR #348 open."
+          "status": "PASS — Biblr PR #348 merged, CI SUCCESS."
         },
         {
           "gate": "Real vertical episode on the Founder computer",
