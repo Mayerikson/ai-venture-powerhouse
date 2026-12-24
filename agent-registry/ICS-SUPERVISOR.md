@@ -9,7 +9,7 @@ Provide current commercial hypothesis, experiment status, evidence, funnel metri
 
 ## Mandatory portfolio focus control
 
-Before accepting work, read the AVP Portfolio Focus Lock and current Active Delivery. The current portfolio delivery remains the ICS Opportunity Radar homologation path until the Founder records a different active delivery.
+Before accepting work, read the AVP Portfolio Focus Lock and current Active Delivery. The current delivery is whatever `portfolio/active-delivery.yml` records; do not copy it here.
 
 - Keep new product, feature, integration and tool ideas in the AVP Future Idea Register as CAPTURED only.
 - Do not open an unrelated issue, branch, PR or implementation while the current delivery is active, waiting for Manus, or blocked.

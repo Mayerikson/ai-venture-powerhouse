@@ -12,7 +12,7 @@
 - Portfolio includes Biblr, PIA and ICS.
 - Their repositories and roadmaps remain canonical.
 - AVC is an independent institutional agent, not subordinate to PIA.
-- PIA remains the portfolio intelligence and Portfolio Execution Control capability.
+- PIA provides independent assurance ([ADR-013](https://github.com/Mayerikson/Portfolio-Intelligence-Agent/blob/main/docs/decisions/ADR-013-PIA-INDEPENDENT-ASSURANCE.md)); Portfolio Execution Control belongs to the AVP.
 - Read-only visibility is the first implementation stage.
 - Delegation must be scoped, logged and approval-gated.
 

@@ -9,7 +9,7 @@
     "enforcement": "progressive",
     "source_of_truth": "portfolio/active-delivery.yml",
     "generated_board": "portfolio/EXECUTION_BOARD.md",
-    "last_reconciled_at": "2026-12-22",
+    "last_reconciled_at": "2026-12-24",
     "repositories": [
       {
         "id": "AVP",
@@ -29,7 +29,7 @@
       {
         "id": "PIA",
         "repository": "Mayerikson/Portfolio-Intelligence-Agent",
-        "role": "portfolio intelligence and execution control"
+        "role": "independent assurance (audits, recommends, revalidates)"
       }
     ]
   },
@@ -116,17 +116,17 @@
         {
           "item": "Superseded campaign intake PR #54",
           "url": "https://github.com/Mayerikson/intelligence-commerce-studio/pull/54",
-          "state": "OPEN_DRAFT; superseded as integration path by PR #56; preserve, do not merge."
+          "state": "CLOSED_NOT_MERGED 2026-12-16 (BRT); superseded by PR #56."
         },
         {
           "item": "ICS documentation/operating model PR #52",
           "url": "https://github.com/Mayerikson/intelligence-commerce-studio/pull/52",
-          "state": "OPEN_DRAFT; documentation only; records agent-operated business model and delivery plan."
+          "state": "CLOSED_NOT_MERGED 2026-12-16; documentation only. The ICS main branch carries the operating model documents."
         },
         {
           "item": "AVP reprioritization PR #19",
           "url": "https://github.com/Mayerikson/ai-venture-powerhouse/pull/19",
-          "state": "OPEN_DRAFT; contains proposed canonical WIP transition to ICS-AFFILIATE-001; main must reflect Issue #51."
+          "state": "CLOSED_NOT_MERGED 2026-12-15 (BRT); the current transition is recorded by PR #47."
         },
         {
           "item": "Manus audit",
@@ -210,13 +210,13 @@
           "repository": "Mayerikson/intelligence-commerce-studio",
           "number": 52,
           "role": "Affiliate 001 agentic operating model and delivery plan",
-          "required_state": "OPEN_DRAFT; no merge unless required and approved."
+          "required_state": "CLOSED_NOT_MERGED; no action."
         },
         {
           "repository": "Mayerikson/ai-venture-powerhouse",
           "number": 19,
           "role": "Canonical portfolio reprioritization",
-          "required_state": "OPEN_DRAFT; reconcile main source of truth with approved Issue #51."
+          "required_state": "CLOSED_NOT_MERGED; no action."
         }
       ],
       "next_action": {
@@ -287,12 +287,36 @@
   ],
   "supporting_governance_change": {
     "authorized": true,
-    "scope": "The previously approved portfolio governance-board implementation remains bounded supporting control-plane work only.",
+    "scope": "The previously approved portfolio governance-board implementation remains bounded supporting control-plane work only. On 2026-12-24 the Founder also authorized documentary governance reconciliation in this repository, through branch and PR, without automatic merge.",
     "does_not_change_active_delivery": true,
     "does_not_release_wip_slot": true,
     "does_not_authorize_merges": true,
     "does_not_authorize_new_project_delivery": true
   },
+  "portfolio_decisions": [
+    {
+      "date": "2026-12-24",
+      "decision": "Keep the four repositories and the original mission of each; create no fifth project; keep WIP=1 for development deliveries. The active delivery is unchanged by this decision."
+    }
+  ],
+  "pending_founder_decisions": [
+    {
+      "id": "PFD-1",
+      "question": "Which delivery is active? This file records ICS-AFFILIATE-001 active and Biblr paused since 2026-12-22, while Biblr CURRENT.md records later owner-approved work and asks for reconciliation."
+    },
+    {
+      "id": "PFD-2",
+      "question": "Is the Home, Kitchen and Practical Organization niche approved? ICS records an owner approval on 2026-12-17 and no approved niche on 2026-12-22."
+    },
+    {
+      "id": "PFD-3",
+      "question": "Are the six campaign entries a real campaign or test fixtures? ICS Issue #51 contains both versions."
+    },
+    {
+      "id": "PFD-4",
+      "question": "Are the merges of ICS PR #44 and #49 ratified?"
+    }
+  ],
   "transitions": {
     "allowed_statuses": [
       "ACTIVE",
@@ -476,6 +500,15 @@
       "reason": "The three-day emergency commercial preparation is already launched as a bounded manual experiment; the owner approved a 15-day software delivery to prepare the complete commercial workflow for 2027-01-02.",
       "tradeoff": "Opportunity Radar remediation/homologation remains a required dependency within the ICS delivery, but is no longer the standalone principal delivery. PR #44 remains independent; neither #44 nor #49 is authorized to merge.",
       "canonical_issue": "https://github.com/Mayerikson/intelligence-commerce-studio/issues/51"
+    },
+    {
+      "date": "2026-12-19",
+      "owner_approved": true,
+      "previous_delivery": "ICS-AFFILIATE-001",
+      "new_delivery": "BIBLR-MVP2-MOTION-001",
+      "reason": "Founder prioritized Biblr MVP 2 on 2026-12-18; PR #39 merged on 2026-12-19 (00:08 BRT). Entry added on 2026-12-24 because the transition was missing from this history.",
+      "tradeoff": "ICS-AFFILIATE-001 was paused by the owner, not completed, until 2026-12-22.",
+      "canonical_issue": "https://github.com/Mayerikson/ai-venture-powerhouse/pull/39"
     },
     {
       "date": "2026-12-22",

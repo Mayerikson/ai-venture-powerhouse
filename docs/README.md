@@ -25,7 +25,7 @@ This page is the navigation entry point for the AI Venture Powerhouse documentat
 ## Portfolio and knowledge
 
 - [Portfolio Focus Lock — WIP 1](../portfolio/FOCUS-LOCK-AND-DELIVERY-CONTROL.md) — mandatory one-delivery-at-a-time policy and supervisor response to scope drift.
-- [Current Active Delivery](../portfolio/ACTIVE-DELIVERY.md) — the single delivery currently holding the portfolio WIP slot.
+- [Active delivery (canonical YAML)](../portfolio/active-delivery.yml) and [generated board](../portfolio/EXECUTION_BOARD.md) — the single delivery currently holding the portfolio WIP slot.
 - [Future Idea Register](../portfolio/FUTURE-IDEA-REGISTER.md) — parking lot for ideas; not an implementation backlog.
 - [Phase 5 execution control](../portfolio/PHASE-5-EXECUTION-CONTROL.md) — existing priorities, evidence, owner decisions and handoff.
 - [`portfolio/PORTFOLIO-REGISTER.md`](../portfolio/PORTFOLIO-REGISTER.md) — canonical venture register.
@@ -42,6 +42,7 @@ This page is the navigation entry point for the AI Venture Powerhouse documentat
 - [Portfolio Innovation Review 2027](PORTFOLIO-INNOVATION-REVIEW-2027.md) — first Perplexity batch, repository-fit review and owner decisions.
 - [Portfolio Innovation Review 2027 — Second Batch and Operating Cadence](PORTFOLIO-INNOVATION-REVIEW-2027-SECOND-BATCH.md) — second Perplexity batch, tool dispositions, sales-based campaign metrics and continuous-flow/weekly-review proposal.
 - [Portfolio Innovation Review 2027 — Third Batch](PORTFOLIO-INNOVATION-REVIEW-2027-THIRD-BATCH.md) — new opportunities across ICS, Biblr, PIA and AVP; repository-fit constraints; Agentic Solo Business and GEO concepts; proposed priorities and non-authorization gates.
+- [Portfolio Innovation Review 2027 — Fourth Batch](PORTFOLIO-INNOVATION-REVIEW-2027-FOURTH-BATCH.md) — capture-only record of the 2026-12-16 idea batch: model attribute registry, evidence dispersion in scores, free OpenCode model test, tool dispositions and non-authorization gates.
 - [Evidence-First Delivery Model](PORTFOLIO-EVIDENCE-FIRST-DELIVERY-MODEL.md) — evidence-backed homologation, demonstrations, commercial validation and completed deliveries without interrupting authorized work.
 
 - [`STATUS.md`](STATUS.md) — current verified institutional status.
@@ -51,3 +52,13 @@ This page is the navigation entry point for the AI Venture Powerhouse documentat
 ## Maintenance
 
 - [`tools/README.md`](../tools/README.md) — safe use of repository maintenance scripts.
+
+## Portfolio audit prompt system — V3.1
+
+- [Prompt Library — Codex + GPT + GPT-only](../governance/prompts/README.md) — canonical entry point for the complete audit prompt set.
+- [Prompt Mestre V3.1 — Consolidado](../governance/prompts/PROMPT-MESTRE-V3.1-CONSOLIDADO.md) — shared rules, evidence standards, AI cost/quality controls, 15-day reviews and six audit deliverables.
+- [Codex forensic audit prompt](../governance/prompts/PROMPT-OPERACIONAL-CODEX-AUDITORIA.md) — technical repository investigation, read-only.
+- [GPT business and adversarial audit prompt](../governance/prompts/PROMPT-OPERACIONAL-GPT-AUDITORIA-E-REVISAO.md) — business, product, viability and independent review.
+- [GPT-only fallback](../governance/prompts/MODO-GPT-ONLY-AUDITORIA-SEM-CODEX.md) — same audit methodology when Codex is unavailable.
+- [V3.1 decision register](../governance/prompts/DECISION-REGISTER-V3.1.md) — records the decisions and requirements behind the prompt system.
+- [Recovered original master prompt](../governance/prompts/PROMPT-MESTRE-BASE-ORIGINAL-RECUPERADO.md) — preserved source text, 609 lines, prior to V3.1 consolidation.

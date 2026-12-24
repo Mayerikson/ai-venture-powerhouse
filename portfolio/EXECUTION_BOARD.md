@@ -2,7 +2,7 @@
 
 > Generated from portfolio/active-delivery.yml. Edit the YAML source, not this file.
 
-**Last reconciled:** 2026-12-22  
+**Last reconciled:** 2026-12-24  
 **Portfolio WIP:** 1 principal delivery  
 **Enforcement:** progressive
 
@@ -25,9 +25,9 @@
 | Gate Hardening PR #44 | CLOSED_MERGED in current GitHub state; conflicts with Issue #51 instruction to keep independent/no merge without explicit approval. No merge performed in this session. Audit trail/authorization discrepancy to reconcile. | [link](https://github.com/Mayerikson/intelligence-commerce-studio/pull/44) |
 | Campaign Source Intake PR #56 | CLOSED_MERGED; four hosted Linux/Windows CI jobs PASS; original workbook still not imported into operational runtime. | [link](https://github.com/Mayerikson/intelligence-commerce-studio/pull/56) |
 | Product Intelligence intake PR #53 | Feature work is present in integrated mainline; strict CSV/XLSX intake, preview/confirmation and candidate-only import are available. | [link](https://github.com/Mayerikson/intelligence-commerce-studio/pull/53) |
-| Superseded campaign intake PR #54 | OPEN_DRAFT; superseded as integration path by PR #56; preserve, do not merge. | [link](https://github.com/Mayerikson/intelligence-commerce-studio/pull/54) |
-| ICS documentation/operating model PR #52 | OPEN_DRAFT; documentation only; records agent-operated business model and delivery plan. | [link](https://github.com/Mayerikson/intelligence-commerce-studio/pull/52) |
-| AVP reprioritization PR #19 | OPEN_DRAFT; contains proposed canonical WIP transition to ICS-AFFILIATE-001; main must reflect Issue #51. | [link](https://github.com/Mayerikson/ai-venture-powerhouse/pull/19) |
+| Superseded campaign intake PR #54 | CLOSED_NOT_MERGED 2026-12-16 (BRT); superseded by PR #56. | [link](https://github.com/Mayerikson/intelligence-commerce-studio/pull/54) |
+| ICS documentation/operating model PR #52 | CLOSED_NOT_MERGED 2026-12-16; documentation only. The ICS main branch carries the operating model documents. | [link](https://github.com/Mayerikson/intelligence-commerce-studio/pull/52) |
+| AVP reprioritization PR #19 | CLOSED_NOT_MERGED 2026-12-15 (BRT); the current transition is recorded by PR #47. | [link](https://github.com/Mayerikson/ai-venture-powerhouse/pull/19) |
 | Manus audit | Original report recovered in Library; P2 authorization documentation PASS; P2 partial re-import PASS; P2 Windows ACL PARTIAL; P3 smoke evidence PARTIAL. | Not linked |
 | Windows 10 native evidence | 175/175 tests, MVP/Research integration and smoke PASS; ACL verifier TRUE. Tested SHA 0297fe90... is DIVERGED from main snapshot 0dfe646... (3 commits ahead, 39 behind, 54 changed paths); cannot attribute to integrated tree. Windows 11 NOT_RUN. | [link](https://github.com/Mayerikson/intelligence-commerce-studio/blob/feat/opportunity-radar-001-local-mvp/docs/validation/evidence/ics-affiliate-001/windows-10-2026-12-15.md) |
 | Owner-reported WhatsApp experiment | RUNNING_15_DAY_MANUAL_EXPERIMENT; preserve; exact dates/results not independently verified. | Not linked |

@@ -290,7 +290,7 @@ Demais fontes: resumos fornecidos pelo Founder na coleta, sem URLs/timestamps co
 
 Notas de cobertura: resumos também trazem estruturas pequenas de equipes, formação em T, No AI Days, gerência de contexto/estado, privacidade, conteúdo e acessibilidade, caches, finanças por chamada, créditos temporários, observabilidade MLflow/S3, licenciamento de dados, validação do domínio, retorno sobre oferta, risco de métricas isoladas, custo de aquisição e revisão humana. Esses conceitos foram absorvidos pelas unidades correspondentes acima; não presumir que alegações quantitativas, preços, datas ou benchmarks dos palestrantes sejam atuais ou verificados. Não preservar detalhes operacionais ofensivos ou transcrições privadas.
 
-Registros históricos anteriores: [primeiro lote](PORTFOLIO-INNOVATION-REVIEW-2027.md), [segundo lote](PORTFOLIO-INNOVATION-REVIEW-2027-SECOND-BATCH.md), [terceiro lote](PORTFOLIO-INNOVATION-REVIEW-2027-THIRD-BATCH.md), [quarto lote](../PORTFOLIO-INNOVATION-REVIEW-2027-FOURTH-BATCH.md). A conciliação exhaustiva interlotes fica para a auditoria; nenhum registro anterior é substituído.
+Registros históricos anteriores: [primeiro lote](PORTFOLIO-INNOVATION-REVIEW-2027.md), [segundo lote](PORTFOLIO-INNOVATION-REVIEW-2027-SECOND-BATCH.md), [terceiro lote](PORTFOLIO-INNOVATION-REVIEW-2027-THIRD-BATCH.md), [quarto lote](PORTFOLIO-INNOVATION-REVIEW-2027-FOURTH-BATCH.md). A conciliação exhaustiva interlotes fica para a auditoria; nenhum registro anterior é substituído.
 
 ## 8. Limites e handoff
 
