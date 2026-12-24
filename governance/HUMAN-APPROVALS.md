@@ -17,4 +17,18 @@
 | Permission, secret or security-policy changes | Approval required | Founder/security owner approval |
 | Destructive or irreversible operation | Approval required | Impact analysis and tested recovery plan |
 
+## Pull requests
+
+There is one maintainer, so these rules protect against mistakes; they are not independent review.
+
+| Step | Rule |
+|---|---|
+| Open | One purpose per PR, with evidence, rollback and who asked. An agent identifies itself |
+| Check | No merge with a failed or missing check. `NOT RUN` is written, never presented as PASS |
+| Review | The Founder reads the diff. An agent never merges its own PR. A second account of the same person is not a second reviewer |
+| Merge | Founder only, one PR at a time. Merging confirms the decisions the PR records |
+| Undo | Revert the merge commit. Never rewrite `main` |
+
+**Target ruleset for `main`**, applied by the Founder in the GitHub settings: require a pull request, require the `validate` check, block force pushes and deletion, zero required approvals. Requiring an approval would block a single maintainer.
+
 Approval is bound to the exact target, action, scope, plan digest, expiry and approver. A material plan change requires new approval. No implied approval.

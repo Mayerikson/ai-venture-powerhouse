@@ -20,6 +20,8 @@ The Founder keeps these four repositories and their missions. No fifth project i
 | Product, offer, affiliate links and commercial results | ICS | Biblr does not record sales or commissions |
 | Login, authorization and technical audit trail | Each software | Not unified |
 
+What each venture receives, delivers and reports is in its contract: [Biblr](../agent-registry/BIBLR-SUPERVISOR.md#contract), [ICS](../agent-registry/ICS-SUPERVISOR.md#contract), [PIA](../agent-registry/PIA-SUPERVISOR.md#contract).
+
 Transfers between ventures are approved files with their origin recorded. There is no system integration between the four repositories today.
 
 ## Rules

@@ -48,7 +48,7 @@ Only IN-SCOPE work may proceed under its authorization. CAPTURE-ONLY does not cr
 
 ## 4. Idea capture
 
-Use FUTURE-IDEA-REGISTER.md as a parking lot, not a task queue. Capture only title/venture, problem, source/evidence, expected value and why it is not required now. Default state is CAPTURED. Do not create an issue, branch, PR, estimate, deadline or implementation plan automatically. Promote at most one idea after active delivery acceptance and explicit owner approval.
+Use FUTURE-IDEA-REGISTER.md as a parking lot, not a task queue. Capture only title/venture, problem, source/evidence, expected value and why it is not required now. Default state is CAPTURED. Add the trigger that would justify reopening the idea; without a trigger it stays as knowledge. Do not create an issue, branch, PR, estimate, deadline or implementation plan automatically. Promote at most one idea after active delivery acceptance and explicit owner approval.
 
 ## 5. Delivery completion gate
 
@@ -64,6 +64,21 @@ A delivery is not DONE merely because code was written, tests passed, a PR was o
 8. Commercial validation, or explicit NOT APPLICABLE.
 
 After acceptance, update the YAML to DONE and propose the next already-approved delivery. Do not start it until the Founder records the transition.
+
+### 5.1 Start, continue, pause or close
+
+An initiative is any delivery that asks for the WIP slot. Limits are written **before** it starts, in its own YAML entry (`objective`, `deadline`, `acceptance_gates`, `stop_rule`), and are not loosened after the result is known.
+
+| Decision | Objective criteria |
+|---|---|
+| **Start** | All of them: the slot is free or the Founder recorded the switch; the problem has evidence outside the portfolio, or the initiative is the cheapest test to obtain it; one measurable acceptance result; ceilings of hours, days and cost; a written stop rule; existing capabilities checked first |
+| **Continue** | At each review point: within every ceiling, and the last period produced new evidence toward the acceptance result. Commits, documents and merged PRs are not evidence |
+| **Pause** | Any of them: a ceiling was reached without the acceptance result; it waits on a third party with no useful work left; the Founder prioritized another delivery. Record the checkpoint and the condition to resume |
+| **Close** | Any of them: the stop rule was met twice or after one correction; the result was accepted; a legal, safety or rights gate cannot be met; the Founder decides to end it. Preserve the assets and record what was learned |
+
+After three accepted deliveries, a commercial offer also needs a positive result per hour above the floor set by the Founder. Otherwise change the price, reduce the hours or close it.
+
+A technical initiative needs a demonstrated blocker or risk. A new tool, agent, dashboard, database or service does not start only because it is available.
 
 ## 6. Handoff and session continuity
 

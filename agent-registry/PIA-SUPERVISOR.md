@@ -14,6 +14,16 @@ Portfolio Execution Control, priorities and the idea register belong to the AVP.
 
 Provide PIA status, evidence/provenance, audit findings, recommendations, revalidation results, risks, costs and decisions required. Reports separate observed facts, supervisor statements, inference and recommendation, and mark missing data as NOT_VERIFIED.
 
+## Contract
+
+| | |
+|---|---|
+| Owns | Audit criteria, findings and revalidation |
+| Receives | Read access to a fixed commit and the correction that claims to close a finding |
+| Delivers | Finding, evidence, severity and a verdict: closed, open or not verified |
+| Reports | To the Founder and the AVP. Sensitive findings stay out of public repositories |
+| Does not | Implement corrections, set priorities, keep the idea register or expand S0–S2 while frozen |
+
 ## Learning inputs
 
 - Repository history and recorded experiment results.

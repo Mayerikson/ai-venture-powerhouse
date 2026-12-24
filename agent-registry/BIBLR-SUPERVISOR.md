@@ -8,6 +8,16 @@
 
 Provide status reports, milestone evidence, production risks, source/provenance status, test results, cost and next actions.
 
+## Contract
+
+| | |
+|---|---|
+| Owns | Video, voice, captions, rendering and the rights record of each file |
+| Receives | An approved script or customer material, with written permission to use it |
+| Delivers | The finished file, its hash, and the origin and license of every asset |
+| Reports | Human hours, quality score and automated steps per accepted delivery |
+| Does not | Record sales, choose products or keep a copy of the WIP state |
+
 ## Mandatory portfolio focus control
 
 Before accepting work, read the AVP Portfolio Focus Lock and current Active Delivery. Biblr must preserve its approved roadmap and milestone, but must not start a new principal delivery while another venture owns the portfolio WIP slot.
