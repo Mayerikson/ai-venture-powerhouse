@@ -1,3 +1,4 @@
+from datetime import date
 import importlib.util
 from pathlib import Path
 import unittest
@@ -42,6 +43,49 @@ class PortfolioGovernanceTests(unittest.TestCase):
         self.assertEqual(previous["previous_active_snapshot"]["id"], "BIBLR-MVP2-MOTION-001")
         self.assertIn("M2-01B", previous["previous_active_snapshot"]["status_reason"])
         self.assertEqual(self.state["reprioritization_history"][-1]["new_delivery"], "ICS-AFFILIATE-001")
+
+    def assertRejected(self, text):
+        self.assertTrue(any(text in e for e in MODULE.validate_state(self.state)), MODULE.validate_state(self.state))
+
+    def test_rejects_second_project_marked_active(self):
+        self.state["portfolio_states"][0]["status"] = "ACTIVE"
+        self.assertRejected("must be paused, frozen or control plane")
+
+    def test_rejects_active_project_also_listed_as_idle(self):
+        self.state["portfolio_states"].append({"project": "ICS", "status": "PAUSED_NOT_ACTIVE"})
+        self.assertRejected("portfolio_states must list exactly")
+
+    def test_rejects_switch_without_recorded_transition(self):
+        self.state["active_deliveries"][0]["id"] = "OTHER-001"
+        self.assertRejected("does not point to the active delivery")
+
+    def test_rejects_transition_without_owner_approval(self):
+        self.state["reprioritization_history"][-1]["owner_approved"] = False
+        self.assertRejected("requires owner approval")
+
+    def test_rejects_active_delivery_also_paused(self):
+        self.state["paused_deliveries"][0]["id"] = self.state["active_deliveries"][0]["id"]
+        self.assertRejected("also listed as paused")
+
+    def test_rejects_history_out_of_order(self):
+        self.state["reprioritization_history"].reverse()
+        self.assertRejected("date order")
+
+    def test_board_must_match_exactly(self):
+        board = MODULE.render_board(self.state)
+        self.assertEqual(MODULE.validate_board(self.state, board), [])
+        self.assertTrue(MODULE.validate_board(self.state, board.replace("NOT_STARTED", "DONE", 1)))
+        self.assertIn("## Paused deliveries", board)
+
+    def test_overdue_window_warns_but_does_not_fail(self):
+        self.assertTrue(any("passed its window" in n for n in MODULE.warnings_for(self.state, date(2100, 1, 1))))
+        self.assertEqual(MODULE.validate_state(self.state), [])
+
+    def test_activity_flags_only_work_outside_the_slot(self):
+        _, drift = MODULE.activity_report(self.state, lambda repo, day: 5 if repo.endswith("Biblr") else 0)
+        self.assertTrue(drift)
+        _, drift = MODULE.activity_report(self.state, lambda repo, day: 5 if repo.endswith(("studio", "powerhouse")) else 0)
+        self.assertFalse(drift)
 
 if __name__ == "__main__":
     unittest.main()
