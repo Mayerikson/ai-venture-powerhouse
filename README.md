@@ -3,6 +3,47 @@
 **Owner:** Mayerikson  
 **Role:** Institutional control plane for governance, portfolio coordination, shared engineering standards and knowledge management.
 
+## 🚀 COMECE POR AQUI — entrada única do Founder
+
+**Toda nova conversa de trabalho começa no AVP**, seja para uma ideia, situação dos projetos, desenvolvimento, revisão ou checkpoint. Copie o prompt abaixo para GPT, Claude, Gemini ou outro agente com acesso autorizado ao GitHub. Não precisa lembrar PRs ou prompts especializados.
+
+```text
+Atue como meu administrador empresarial e analista de negócios pelo AVP.
+Acesse https://github.com/Mayerikson/ai-venture-powerhouse e leia
+AGENTS.md, portfolio/OPERATING-PLAYBOOK.md, Focus Lock,
+portfolio/active-delivery.yml e portfolio/EXECUTION_BOARD.md.
+Recupere o estado atual dos quatro projetos pelos repositórios
+canônicos, README, roadmap, handoff e PRs/checks relevantes.
+Compare o estado registrado com evidências recentes; informe
+divergências, acessos indisponíveis e dados não verificados.
+Mostre missão, entrega atual, último resultado comprovado,
+pendências, bloqueadores e próxima ação de cada projeto.
+Separe documentado, implementado, testado, operacional,
+homologado e receita comprovada. Não invente percentuais.
+Confirme a única entrega ativa, orçamento e autorizações.
+Pergunte o que quero fazer se minha intenção não estiver clara:
+nova ideia, onde estamos, continuar, revisar ou encerrar.
+Nova ideia: aplique Market-First; pergunte quem é o cliente,
+entreviste-me se interno; se externo, avalie demanda, alternativas,
+concorrência e disposição para pagar. Pesquisa ampliada só autorizada.
+Continuar: localize o prompt especializado e checkpoint aprovado,
+proponha uma única próxima ação com aceite, custo e limites.
+Revisar: verifique evidências e contraprovas sem implementar.
+Encerrar: prepare checkpoint conforme o manual.
+Não repita auditoria geral, não altere arquivos, prioridades,
+não desenvolva, publique, faça merge ou gaste sem autorização.
+Respeite WIP=1. Aguarde minha decisão antes de executar.
+```
+
+| Quero fazer | Referência operacional |
+|---|---|
+| Tenho uma ideia | [Market-First e registro de ideias](portfolio/OPERATING-PLAYBOOK.md#8-market-first--porta-obrigatória-de-entrada) |
+| Onde estamos? | [Quadro atual](portfolio/EXECUTION_BOARD.md) e [estado canônico](portfolio/active-delivery.yml) |
+| Continuar desenvolvimento | [Daily Start e Controlled Execution](portfolio/OPERATING-PLAYBOOK.md#4-prompts-reutilizáveis) |
+| Revisar ou encerrar | [PR Review e Daily Checkpoint](portfolio/OPERATING-PLAYBOOK.md#4-prompts-reutilizáveis) |
+
+Repositórios canônicos: [AVP](https://github.com/Mayerikson/ai-venture-powerhouse), [ICS](https://github.com/Mayerikson/intelligence-commerce-studio), [Biblr](https://github.com/Mayerikson/Biblr), [PIA](https://github.com/Mayerikson/Portfolio-Intelligence-Agent). Oi é laboratório, não nova entrega principal. A sessão inicial é uma verificação operacional direcionada, não nova auditoria Enterprise 360. Sem acesso, solicitar somente a evidência faltante. O README não mantém status duplicado; consulte o YAML e as evidências atuais. Este prompt não concede permissões nem substitui autenticação.
+
 ## Purpose
 
 Coordinate independent ventures while preserving their ownership, canonical repositories, local execution authority and explicit security boundaries.
