@@ -7,6 +7,16 @@
 
 Provide current commercial hypothesis, experiment status, evidence, funnel metrics, actual revenue, cost, risks, blockers and next actions.
 
+## Contract
+
+| | |
+|---|---|
+| Owns | Product, offer, affiliate program, channel and commercial result |
+| Receives | Finished media from Biblr, ready to publish |
+| Delivers | A brief with product, claim, source and disclosure; one link per publication |
+| Reports | Clicks, orders and commissions, separating pending, approved and paid. Only paid counts as revenue |
+| Does not | Build a second video engine or treat test fixtures as offers |
+
 ## Mandatory portfolio focus control
 
 Before accepting work, read the AVP Portfolio Focus Lock and current Active Delivery. The current delivery is whatever `portfolio/active-delivery.yml` records; do not copy it here.
