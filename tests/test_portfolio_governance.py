@@ -87,5 +87,17 @@ class PortfolioGovernanceTests(unittest.TestCase):
         _, drift = MODULE.activity_report(self.state, lambda repo, day: 5 if repo.endswith(("studio", "powerhouse")) else 0)
         self.assertFalse(drift)
 
+    def test_decision_log_requires_source_and_unique_ids(self):
+        self.state["portfolio_decisions"][0]["source"] = ""
+        self.assertRejected("is missing source")
+        self.state = MODULE.load_state()
+        self.state["pending_founder_decisions"][0]["id"] = "FD-001"
+        self.assertRejected("unique ids")
+
+    def test_board_shows_decisions_and_open_questions(self):
+        board = MODULE.render_board(self.state)
+        for item in self.state["portfolio_decisions"] + self.state["pending_founder_decisions"]:
+            self.assertIn(item["id"], board)
+
 if __name__ == "__main__":
     unittest.main()

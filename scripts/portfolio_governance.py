@@ -51,7 +51,25 @@ def validate_state(state):
         errors.append("supporting governance must not change active delivery")
     if support.get("does_not_authorize_merges") is not True:
         errors.append("supporting governance must not authorize merges")
-    return errors + validate_wip(state, delivery)
+    return errors + validate_wip(state, delivery) + validate_decisions(state)
+
+def validate_decisions(state):
+    """One log of Founder decisions: unique ids, date order and a source for each."""
+    errors = []
+    log, pending = state.get("portfolio_decisions", []), state.get("pending_founder_decisions", [])
+    ids = [x.get("id") for x in log + pending]
+    if None in ids or len(ids) != len(set(ids)):
+        errors.append("Founder decisions require unique ids")
+    for item in log:
+        missing = [k for k in ("date", "decision", "status", "source") if not str(item.get(k, "")).strip()]
+        if missing:
+            errors.append(f"{item.get('id')} is missing {', '.join(missing)}")
+    dates = [str(x.get("date", "")) for x in log]
+    if dates != sorted(dates):
+        errors.append("portfolio_decisions must be in date order")
+    if any(not str(x.get("question", "")).strip() for x in pending):
+        errors.append("pending decisions require a question")
+    return errors
 
 def validate_wip(state, delivery):
     """The WIP slot must read the same everywhere it is recorded in the file."""
@@ -155,6 +173,14 @@ def render_board(state):
         lines.extend(["", "## Paused deliveries", "", "| Delivery | Project | Status | Reason |", "|---|---|---|---|"])
         for item in state["paused_deliveries"]:
             lines.append("| " + " | ".join(item[k] for k in ("id", "project", "status", "reason")) + " |")
+    if state.get("pending_founder_decisions"):
+        lines.extend(["", "## Waiting for the Founder", ""])
+        lines.extend(f"- **{x['id']}:** {x['question']}" for x in state["pending_founder_decisions"])
+    if state.get("portfolio_decisions"):
+        lines.extend(["", "## Founder decisions", "", "| ID | Date | Decision | Status | Source |", "|---|---|---|---|---|"])
+        for x in state["portfolio_decisions"]:
+            source = f"[link]({x['source']})" if x["source"].startswith("https://") else x["source"]
+            lines.append(f"| {x['id']} | {x['date']} | {x['decision']} | {x['status']} | {source} |")
     lines.extend(["", "## Governance maintenance", "",
         "The portfolio governance board is the control plane for the active delivery. It does not authorize merges, spending, external activation or actions outside the recorded scope.", "",
         "## Update protocol", "",

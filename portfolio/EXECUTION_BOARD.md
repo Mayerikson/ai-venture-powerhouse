@@ -69,7 +69,7 @@
 
 ### Not authorized
 
-- No merge of PR #44 or #49 without separate explicit Founder approval.
+- PR #44 and #49 were merged on 2026-12-15 without a recorded approval (PFD-4). No revert or further change without a Founder decision.
 - Do not modify PR #44 as part of PR #49 remediation.
 - No paid services, APIs, hosting, ads, contractors or incremental cash spending without new explicit approval; target incremental budget remains R$ 0.
 - No autonomous publication, DMs, purchases, account changes or financial transactions.
@@ -90,6 +90,28 @@
 | Delivery | Project | Status | Reason |
 |---|---|---|---|
 | BIBLR-MVP2-MOTION-001 | BIBLR | PAUSED_BY_OWNER | Founder explicitly reprioritized the sole principal delivery to ICS-AFFILIATE-001 on 2026-12-22. Biblr MVP 2 is paused, not completed; preserve its checkpoints, branches, evidence and unresolved M2-01B dependency. |
+
+## Waiting for the Founder
+
+- **PFD-1:** Which delivery is active? This file records ICS-AFFILIATE-001 active and Biblr paused since 2026-12-22, while Biblr CURRENT.md records later owner-approved work and asks for reconciliation.
+- **PFD-2:** Is the Home, Kitchen and Practical Organization niche approved? ICS records an owner approval on 2026-12-17 and no approved niche on 2026-12-22.
+- **PFD-3:** Are the six campaign entries a real campaign or test fixtures? ICS Issue #51 contains both versions.
+- **PFD-4:** Are the merges of ICS PR #44 and #49 ratified?
+- **PFD-5:** Which stop rule applies to the active delivery? The 2026-12-16 reassessment proposed review points on 2027-01-12 and 2027-01-26; they were never adopted here.
+
+## Founder decisions
+
+| ID | Date | Decision | Status | Source |
+|---|---|---|---|---|
+| FD-001 | 2026-12-09 | Bounded autonomy with exception-based human approval. | IN_FORCE | portfolio/ROADMAP-2027.md |
+| FD-002 | 2026-12-15 | ICS-AFFILIATE-001 replaces ICS-OR-001-HOMOLOGATION as the single delivery. | SUPERSEDED by FD-004 | [link](https://github.com/Mayerikson/intelligence-commerce-studio/issues/51) |
+| FD-003 | 2026-12-17 | Home, Kitchen and Practical Organization is the first pilot niche of ICS. | DISPUTED, see PFD-2 | [link](https://github.com/Mayerikson/intelligence-commerce-studio/issues/51#issuecomment-7824122617) |
+| FD-004 | 2026-12-18 | Biblr MVP 1 is closed as a proof of concept and MVP 2 becomes the single delivery. | SUPERSEDED by FD-006 | [link](https://github.com/Mayerikson/ai-venture-powerhouse/pull/39) |
+| FD-005 | 2026-12-18 | PIA becomes independent assurance only. | IN_FORCE | [link](https://github.com/Mayerikson/Portfolio-Intelligence-Agent/blob/main/docs/decisions/ADR-013-PIA-INDEPENDENT-ASSURANCE.md) |
+| FD-006 | 2026-12-22 | ICS-AFFILIATE-001 resumes as the single delivery and Biblr MVP 2 is paused. | IN_FORCE, see PFD-1 | [link](https://github.com/Mayerikson/ai-venture-powerhouse/pull/47) |
+| FD-007 | 2026-12-24 | Keep the four repositories and the original mission of each; no fifth project; WIP=1 for development deliveries. | IN_FORCE | [link](https://github.com/Mayerikson/ai-venture-powerhouse/pull/67) |
+| FD-008 | 2026-12-24 | Proven revenue, recurrence, margin and automation come first. A first sale does not define the strategy, and products do not become permanent manual operations. | IN_FORCE | Founder instruction, Enterprise Transformation Program |
+| FD-009 | 2026-12-24 | AVP receives bounded operational work through small pull requests. The AVC runtime is preserved and frozen until a benefit is proven. | IN_FORCE | Founder instruction, AVP operational transformation |
 
 ## Governance maintenance
 

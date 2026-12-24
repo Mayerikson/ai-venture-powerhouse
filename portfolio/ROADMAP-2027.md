@@ -2,12 +2,25 @@
 
 Planning baseline; checkboxes indicate documentation decisions, not deployed capabilities.
 
+## Current order
+
+Decisions and the active delivery live in [active-delivery.yml](active-delivery.yml); this page does not repeat them.
+
+| Order | Goal | Advances when |
+|--:|---|---|
+| 1 | One canonical state, boundaries and Founder decision log in AVP | The governance check passes and `--activity` shows no work outside the slot |
+| 2 | One proven sale or commission received | Money received, delivery accepted and hours recorded |
+| 3 | Repeat with a second paying customer or cycle | Margin and hours measured in both |
+| 4 | Automate what was repeated | The same manual step happened in three paid deliveries |
+
+**Phases 1 to 5 below are on hold (FD-009).** They resume only when two ventures need real coordination that a file exchange cannot serve.
+
 ## Phase 0 — Governance baseline
 - [x] Independent centralized AVC architecture.
 - [x] Bounded autonomy and exception-based human approval selected by Founder (2026-12-09).
 - [x] Authorization policy, approval matrix, delegation policy and technical implementation plan documented.
-- [ ] Verify private repository visibility and publish reviewed documentation.
-- [ ] Confirm canonical venture repositories, owners, branches and supervisor baselines.
+- [x] Repository visibility verified on 2026-12-23: the four repositories are public. Commercial, financial and personal data stay out of them.
+- [x] Canonical repositories confirmed in [PORTFOLIO-REGISTER.md](PORTFOLIO-REGISTER.md). Supervisor agents remain specifications.
 
 ## Phase 1 — Read-only connectivity
 - [ ] Register supervisor identities and capabilities.
