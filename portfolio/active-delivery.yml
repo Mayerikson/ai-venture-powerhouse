@@ -57,11 +57,12 @@
           "B1: a generated image without a recorded license, or an episode report with a critical failure, blocks live publication.",
           "B2: optional burned-in captions and a choice between cropping and showing the whole picture, both off by default.",
           "Tests, evidence and handoff for B1 and B2 in small pull requests; align the Biblr documents that still describe an older active delivery.",
-          "One real vertical episode on the Founder computer, with the local voice, measuring time and human effort.",
+          "One real vertical episode of up to 60 seconds on the Founder computer, narrated by Charon through the unpaid Gemini tier, measuring time and human effort. Original text only, without personal, confidential or client data.",
           "Human assessment by the Founder of story, picture, voice and rhythm."
         ],
         "prohibited": [
-          "No paid API, new provider, credential, deployment, publication or incremental spending; the budget stays at R$ 0.",
+          "No paid API, new provider, deployment, publication or incremental spending; the budget stays at R$ 0. Exception: the existing Charon gateway may be updated and enabled only for the authorized episode, then disabled.",
+          "No client text in the unpaid Gemini tier, and no use beyond the authorized episode without a new Founder decision.",
           "No automatic merge. The Founder merges each pull request.",
           "No second pipeline, new database, dashboard or agent. Do not connect the unused modules without a demonstrated need.",
           "No client material in GitHub or GitHub Actions. Client scripts and photos enter only if a commercial offer is selected by a separate Founder decision.",
@@ -74,6 +75,10 @@
         {
           "date": "2026-12-24",
           "decision": "Pause ICS-AFFILIATE-001, make Biblr the active delivery, record the switch in this repository and, after that merge, open the B1 and B2 pull requests in Biblr."
+        },
+        {
+          "date": "2026-12-24",
+          "decision": "Use the Charon voice through the unpaid Gemini tier for one original vertical episode of up to 60 seconds, knowing that Google may read and use the submitted text. Replaces the local voice for this episode."
         }
       ],
       "evidence": [
@@ -101,30 +106,56 @@
           "item": "Commercial rights of FLUX through Cloudflare",
           "state": "OPEN; commercial use blocked.",
           "url": "https://github.com/Mayerikson/Biblr/issues/160"
+        },
+        {
+          "item": "B1 — rights and quality gates",
+          "state": "MERGED; Biblr main 30fc7b4, CI SUCCESS.",
+          "url": "https://github.com/Mayerikson/Biblr/pull/347"
+        },
+        {
+          "item": "B2 — visible captions and framing",
+          "state": "MERGED on 2026-12-24 as 381ddbe; CI SUCCESS on the pull request.",
+          "url": "https://github.com/Mayerikson/Biblr/pull/348"
+        },
+        {
+          "item": "Local voice on the Founder computer",
+          "state": "Technical PASS on Windows with Python 3.13. Founder scores 3, 3 and 3 of 5: below the acceptance level of 4.",
+          "url": null
+        },
+        {
+          "item": "Charon voice",
+          "state": "Founder score 4 of 5. Commercial rights pending; internal assessment only.",
+          "url": "https://github.com/Mayerikson/Biblr/blob/main/video-biblico-pipeline/docs/VOICE-PROFILE-CHARON.md"
+        },
+        {
+          "item": "B3 — unpaid Charon route",
+          "state": "OPEN; off by default; waiting for the Founder.",
+          "url": "https://github.com/Mayerikson/Biblr/pull/349"
         }
       ],
       "pending_verification": [
-        "Founder score, from 1 to 5, for the voice and picture of the three existing shorts.",
-        "Local voice installation and rendering time on the Founder Windows computer."
+        "Founder score, from 1 to 5, for the picture of the three existing shorts.",
+        "Unpaid Gemini quota on the Founder account, and what changes on 2027-01-01.",
+        "Rendering time on the Founder Windows computer."
       ],
       "linked_pull_requests": [],
       "next_action": {
-        "description": "Open B1 in Biblr: rights and quality gates before live publication, with tests, evidence and rollback.",
+        "description": "Merge Biblr B3 (PR #349), then choose the story of the vertical episode and approve its script.",
         "owner": "Implementation agent under Founder authorization",
         "status": "READY"
       },
       "acceptance_gates": [
         {
           "gate": "Reprioritization recorded and WIP=1 preserved",
-          "status": "PENDING — complete when the Founder merges the pull request that carries this change."
+          "status": "PASS — PR #73 merged on 2026-12-24."
         },
         {
           "gate": "B1 — rights and quality gates",
-          "status": "NOT_STARTED"
+          "status": "PASS — Biblr PR #347 merged, CI SUCCESS."
         },
         {
           "gate": "B2 — visible captions and framing",
-          "status": "NOT_STARTED"
+          "status": "PASS — Biblr PR #348 merged, CI SUCCESS."
         },
         {
           "gate": "Real vertical episode on the Founder computer",
@@ -234,6 +265,13 @@
       "id": "FD-010",
       "date": "2026-12-24",
       "decision": "BIBLR-ENGINE-HOMOLOGATION-001 becomes the single delivery and ICS-AFFILIATE-001 is paused. Answers PFD-1.",
+      "status": "IN_FORCE",
+      "source": "Founder instruction, Biblr operational transformation"
+    },
+    {
+      "id": "FD-011",
+      "date": "2026-12-24",
+      "decision": "Charon through the unpaid Gemini tier narrates one original vertical episode of up to 60 seconds in BIBLR-ENGINE-HOMOLOGATION-001.",
       "status": "IN_FORCE",
       "source": "Founder instruction, Biblr operational transformation"
     }

@@ -14,7 +14,7 @@
 - **Objective:** Homologate the existing Biblr audiovisual engine for short narrated videos: rights and quality gates that hold before publication, captions visible in the picture, vertical framing without unwanted cropping, and one real episode assessed by the Founder.
 - **Approved calendar window:** 2026-12-24 through 2027-01-07; operational readiness target 2027-01-07.
 - **Repository:** https://github.com/Mayerikson/Biblr
-- **Next action:** Open B1 in Biblr: rights and quality gates before live publication, with tests, evidence and rollback.
+- **Next action:** Merge Biblr B3 (PR #349), then choose the story of the vertical episode and approve its script.
 
 ## Evidence and linked PRs
 
@@ -25,14 +25,19 @@
 | Captions | FAIL against this objective: captions exist only as a separate track, not in the picture. | Not linked |
 | Three horizontal shorts | Produced in the cloud and technically checked by the project itself. Artistic assessment NOT_ASSESSED. | [link](https://github.com/Mayerikson/Biblr/pull/345) |
 | Commercial rights of FLUX through Cloudflare | OPEN; commercial use blocked. | [link](https://github.com/Mayerikson/Biblr/issues/160) |
+| B1 — rights and quality gates | MERGED; Biblr main 30fc7b4, CI SUCCESS. | [link](https://github.com/Mayerikson/Biblr/pull/347) |
+| B2 — visible captions and framing | MERGED on 2026-12-24 as 381ddbe; CI SUCCESS on the pull request. | [link](https://github.com/Mayerikson/Biblr/pull/348) |
+| Local voice on the Founder computer | Technical PASS on Windows with Python 3.13. Founder scores 3, 3 and 3 of 5: below the acceptance level of 4. | Not linked |
+| Charon voice | Founder score 4 of 5. Commercial rights pending; internal assessment only. | [link](https://github.com/Mayerikson/Biblr/blob/main/video-biblico-pipeline/docs/VOICE-PROFILE-CHARON.md) |
+| B3 — unpaid Charon route | OPEN; off by default; waiting for the Founder. | [link](https://github.com/Mayerikson/Biblr/pull/349) |
 
 ## Acceptance gates
 
 | Gate | Status |
 |---|---|
-| Reprioritization recorded and WIP=1 preserved | PENDING — complete when the Founder merges the pull request that carries this change. |
-| B1 — rights and quality gates | NOT_STARTED |
-| B2 — visible captions and framing | NOT_STARTED |
+| Reprioritization recorded and WIP=1 preserved | PASS — PR #73 merged on 2026-12-24. |
+| B1 — rights and quality gates | PASS — Biblr PR #347 merged, CI SUCCESS. |
+| B2 — visible captions and framing | PASS — Biblr PR #348 merged, CI SUCCESS. |
 | Real vertical episode on the Founder computer | NOT_STARTED |
 | Artistic assessment by the Founder, at least 4 of 5 in story, picture, voice and rhythm | NOT_ASSESSED |
 | Commercial validation | NOT_APPLICABLE to this delivery; a commercial offer needs its own Founder decision. |
@@ -44,12 +49,13 @@
 - B1: a generated image without a recorded license, or an episode report with a critical failure, blocks live publication.
 - B2: optional burned-in captions and a choice between cropping and showing the whole picture, both off by default.
 - Tests, evidence and handoff for B1 and B2 in small pull requests; align the Biblr documents that still describe an older active delivery.
-- One real vertical episode on the Founder computer, with the local voice, measuring time and human effort.
+- One real vertical episode of up to 60 seconds on the Founder computer, narrated by Charon through the unpaid Gemini tier, measuring time and human effort. Original text only, without personal, confidential or client data.
 - Human assessment by the Founder of story, picture, voice and rhythm.
 
 ### Not authorized
 
-- No paid API, new provider, credential, deployment, publication or incremental spending; the budget stays at R$ 0.
+- No paid API, new provider, deployment, publication or incremental spending; the budget stays at R$ 0. Exception: the existing Charon gateway may be updated and enabled only for the authorized episode, then disabled.
+- No client text in the unpaid Gemini tier, and no use beyond the authorized episode without a new Founder decision.
 - No automatic merge. The Founder merges each pull request.
 - No second pipeline, new database, dashboard or agent. Do not connect the unused modules without a demonstrated need.
 - No client material in GitHub or GitHub Actions. Client scripts and photos enter only if a commercial offer is selected by a separate Founder decision.
@@ -93,6 +99,7 @@
 | FD-008 | 2026-12-24 | Proven revenue, recurrence, margin and automation come first. A first sale does not define the strategy, and products do not become permanent manual operations. | IN_FORCE | Founder instruction, Enterprise Transformation Program |
 | FD-009 | 2026-12-24 | AVP receives bounded operational work through small pull requests. The AVC runtime is preserved and frozen until a benefit is proven. | IN_FORCE | Founder instruction, AVP operational transformation |
 | FD-010 | 2026-12-24 | BIBLR-ENGINE-HOMOLOGATION-001 becomes the single delivery and ICS-AFFILIATE-001 is paused. Answers PFD-1. | IN_FORCE | Founder instruction, Biblr operational transformation |
+| FD-011 | 2026-12-24 | Charon through the unpaid Gemini tier narrates one original vertical episode of up to 60 seconds in BIBLR-ENGINE-HOMOLOGATION-001. | IN_FORCE | Founder instruction, Biblr operational transformation |
 
 ## Governance maintenance
 
