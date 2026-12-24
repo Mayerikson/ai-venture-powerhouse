@@ -107,35 +107,59 @@
           "item": "Commercial revenue",
           "state": "R$ 0 proven.",
           "url": null
+        },
+        {
+          "item": "C1 — trustworthy commercial results",
+          "state": "MERGED on 2026-12-24.",
+          "url": "https://github.com/Mayerikson/intelligence-commerce-studio/pull/222"
+        },
+        {
+          "item": "C2 — data minimization in campaign records",
+          "state": "MERGED on 2026-12-24.",
+          "url": "https://github.com/Mayerikson/intelligence-commerce-studio/pull/223"
+        },
+        {
+          "item": "C3 — official short affiliate links",
+          "state": "OPEN; CI SUCCESS.",
+          "url": "https://github.com/Mayerikson/intelligence-commerce-studio/pull/224"
+        },
+        {
+          "item": "Niche record and ten product candidates",
+          "state": "OPEN; no product approved.",
+          "url": "https://github.com/Mayerikson/intelligence-commerce-studio/pull/225"
         }
       ],
       "pending_verification": [
-        "Answers to PFD-2, PFD-3 and PFD-4.",
-        "Whether each channel in use is public and registered in the affiliate program.",
-        "Whether any post was published since 2026-12-15, with real clicks and orders."
+        "Answer to PFD-4.",
+        "Whether the profile that will publish is public, owned by the Founder and registered in the affiliate program.",
+        "Price, seller and commission of the first three candidates in the Founder panel."
       ],
       "linked_pull_requests": [],
       "next_action": {
-        "description": "Open the C1 pull request in ICS: trustworthy commercial results.",
-        "owner": "Implementation agent under Founder authorization",
+        "description": "Check candidates 1, 2 and 3 in the affiliate panel and approve or refuse each one.",
+        "owner": "Founder",
         "status": "READY"
       },
       "acceptance_gates": [
         {
           "gate": "Reprioritization recorded and WIP=1 preserved",
-          "status": "PENDING — effective when the Founder merges this change."
+          "status": "PASS — PR #75 merged on 2026-12-24."
         },
         {
           "gate": "C1 — trustworthy commercial results",
-          "status": "NOT_STARTED"
+          "status": "PASS — ICS PR #222 merged, CI SUCCESS. Demonstrated with synthetic data only."
         },
         {
           "gate": "C2 — data minimization in campaign records",
-          "status": "NOT_STARTED"
+          "status": "PASS — ICS PR #223 merged, CI SUCCESS."
+        },
+        {
+          "gate": "C3 — official short affiliate links",
+          "status": "OPEN — ICS PR #224."
         },
         {
           "gate": "Issue #6 — niche decision",
-          "status": "DISPUTED — see PFD-2."
+          "status": "PASS — approved by the Founder on 2026-12-24 (FD-013)."
         },
         {
           "gate": "Issue #7 — one eligible program and one eligible public channel",
@@ -143,7 +167,7 @@
         },
         {
           "gate": "Issue #8 — ten-product shortlist",
-          "status": "BLOCKED_BY_6_AND_7"
+          "status": "IN_PROGRESS — ten candidates listed in ICS PR #225, all on hold; none approved."
         },
         {
           "gate": "One real report imported and traced end to end",
@@ -205,7 +229,7 @@
       "id": "FD-003",
       "date": "2026-12-17",
       "decision": "Home, Kitchen and Practical Organization is the first pilot niche of ICS.",
-      "status": "DISPUTED, see PFD-2",
+      "status": "CONFIRMED by FD-013",
       "source": "https://github.com/Mayerikson/intelligence-commerce-studio/issues/51#issuecomment-7824122617"
     },
     {
@@ -270,17 +294,23 @@
       "decision": "Biblr MVP 2 is closed without the intended video result, and ICS-AFFILIATE-001 resumes as the single delivery for commercial operation. Answers PFD-5 with the review on 2027-01-12 and the pause on 2027-01-26.",
       "status": "IN_FORCE",
       "source": "Founder instruction, ICS operational transformation"
+    },
+    {
+      "id": "FD-013",
+      "date": "2026-12-24",
+      "decision": "Home, Kitchen and Organization is the niche of ICS. Answers PFD-2. It approves no product, channel or publication.",
+      "status": "IN_FORCE",
+      "source": "Founder instruction, ICS operational transformation"
+    },
+    {
+      "id": "FD-014",
+      "date": "2026-12-24",
+      "decision": "The December campaign is a personal test run by the Founder, outside ICS. Its links are real, but its results are not collected or counted. Answers PFD-3.",
+      "status": "IN_FORCE",
+      "source": "Founder instruction, ICS operational transformation"
     }
   ],
   "pending_founder_decisions": [
-    {
-      "id": "PFD-2",
-      "question": "Is the Home, Kitchen and Practical Organization niche approved? ICS records an owner approval on 2026-12-17 and no approved niche on 2026-12-22."
-    },
-    {
-      "id": "PFD-3",
-      "question": "Are the six campaign entries a real campaign or test fixtures? ICS Issue #51 contains both versions."
-    },
     {
       "id": "PFD-4",
       "question": "Are the merges of ICS PR #44 and #49 ratified?"

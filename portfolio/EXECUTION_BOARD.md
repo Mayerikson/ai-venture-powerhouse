@@ -14,7 +14,7 @@
 - **Objective:** Make ICS able to show one traceable commercial cycle, from product and link to publication, click, order and commission, keeping synthetic data, reported data and money received apart. Then complete the niche, program, channel and product gates with evidence.
 - **Approved calendar window:** 2026-12-24 through 2027-01-12; operational readiness target 2027-01-12.
 - **Repository:** https://github.com/Mayerikson/intelligence-commerce-studio
-- **Next action:** Open the C1 pull request in ICS: trustworthy commercial results.
+- **Next action:** Check candidates 1, 2 and 3 in the affiliate panel and approve or refuse each one.
 
 ## Evidence and linked PRs
 
@@ -24,17 +24,22 @@
 | Baseline | ICS main bf6da23. | [link](https://github.com/Mayerikson/intelligence-commerce-studio/commit/bf6da23) |
 | Affiliate account | OWNER_REPORTED: Mercado Livre panel on 2026-12-17 showed 35 clicks, 0 orders and R$ 0 in seven days. It does not prove channel or product eligibility. | [link](https://github.com/Mayerikson/intelligence-commerce-studio/issues/7) |
 | Commercial revenue | R$ 0 proven. | Not linked |
+| C1 — trustworthy commercial results | MERGED on 2026-12-24. | [link](https://github.com/Mayerikson/intelligence-commerce-studio/pull/222) |
+| C2 — data minimization in campaign records | MERGED on 2026-12-24. | [link](https://github.com/Mayerikson/intelligence-commerce-studio/pull/223) |
+| C3 — official short affiliate links | OPEN; CI SUCCESS. | [link](https://github.com/Mayerikson/intelligence-commerce-studio/pull/224) |
+| Niche record and ten product candidates | OPEN; no product approved. | [link](https://github.com/Mayerikson/intelligence-commerce-studio/pull/225) |
 
 ## Acceptance gates
 
 | Gate | Status |
 |---|---|
-| Reprioritization recorded and WIP=1 preserved | PENDING — effective when the Founder merges this change. |
-| C1 — trustworthy commercial results | NOT_STARTED |
-| C2 — data minimization in campaign records | NOT_STARTED |
-| Issue #6 — niche decision | DISPUTED — see PFD-2. |
+| Reprioritization recorded and WIP=1 preserved | PASS — PR #75 merged on 2026-12-24. |
+| C1 — trustworthy commercial results | PASS — ICS PR #222 merged, CI SUCCESS. Demonstrated with synthetic data only. |
+| C2 — data minimization in campaign records | PASS — ICS PR #223 merged, CI SUCCESS. |
+| C3 — official short affiliate links | OPEN — ICS PR #224. |
+| Issue #6 — niche decision | PASS — approved by the Founder on 2026-12-24 (FD-013). |
 | Issue #7 — one eligible program and one eligible public channel | PARTIAL — public rules known; account evidence pending. |
-| Issue #8 — ten-product shortlist | BLOCKED_BY_6_AND_7 |
+| Issue #8 — ten-product shortlist | IN_PROGRESS — ten candidates listed in ICS PR #225, all on hold; none approved. |
 | One real report imported and traced end to end | NOT_STARTED |
 | Money received | NOT_PROVEN |
 
@@ -75,8 +80,6 @@
 
 ## Waiting for the Founder
 
-- **PFD-2:** Is the Home, Kitchen and Practical Organization niche approved? ICS records an owner approval on 2026-12-17 and no approved niche on 2026-12-22.
-- **PFD-3:** Are the six campaign entries a real campaign or test fixtures? ICS Issue #51 contains both versions.
 - **PFD-4:** Are the merges of ICS PR #44 and #49 ratified?
 
 ## Founder decisions
@@ -85,7 +88,7 @@
 |---|---|---|---|---|
 | FD-001 | 2026-12-09 | Bounded autonomy with exception-based human approval. | IN_FORCE | portfolio/ROADMAP-2027.md |
 | FD-002 | 2026-12-15 | ICS-AFFILIATE-001 replaces ICS-OR-001-HOMOLOGATION as the single delivery. | SUPERSEDED by FD-004 | [link](https://github.com/Mayerikson/intelligence-commerce-studio/issues/51) |
-| FD-003 | 2026-12-17 | Home, Kitchen and Practical Organization is the first pilot niche of ICS. | DISPUTED, see PFD-2 | [link](https://github.com/Mayerikson/intelligence-commerce-studio/issues/51#issuecomment-7824122617) |
+| FD-003 | 2026-12-17 | Home, Kitchen and Practical Organization is the first pilot niche of ICS. | CONFIRMED by FD-013 | [link](https://github.com/Mayerikson/intelligence-commerce-studio/issues/51#issuecomment-7824122617) |
 | FD-004 | 2026-12-18 | Biblr MVP 1 is closed as a proof of concept and MVP 2 becomes the single delivery. | SUPERSEDED by FD-006 | [link](https://github.com/Mayerikson/ai-venture-powerhouse/pull/39) |
 | FD-005 | 2026-12-18 | PIA becomes independent assurance only. | IN_FORCE | [link](https://github.com/Mayerikson/Portfolio-Intelligence-Agent/blob/main/docs/decisions/ADR-013-PIA-INDEPENDENT-ASSURANCE.md) |
 | FD-006 | 2026-12-22 | ICS-AFFILIATE-001 resumes as the single delivery and Biblr MVP 2 is paused. | SUPERSEDED by FD-010 | [link](https://github.com/Mayerikson/ai-venture-powerhouse/pull/47) |
@@ -95,6 +98,8 @@
 | FD-010 | 2026-12-24 | BIBLR-ENGINE-HOMOLOGATION-001 becomes the single delivery and ICS-AFFILIATE-001 is paused. Answers PFD-1. | SUPERSEDED by FD-012 | Founder instruction, Biblr operational transformation |
 | FD-011 | 2026-12-24 | Charon through the unpaid Gemini tier narrates one original vertical episode of up to 60 seconds in BIBLR-ENGINE-HOMOLOGATION-001. | SUPERSEDED by FD-012; never used | Founder instruction, Biblr operational transformation |
 | FD-012 | 2026-12-24 | Biblr MVP 2 is closed without the intended video result, and ICS-AFFILIATE-001 resumes as the single delivery for commercial operation. Answers PFD-5 with the review on 2027-01-12 and the pause on 2027-01-26. | IN_FORCE | Founder instruction, ICS operational transformation |
+| FD-013 | 2026-12-24 | Home, Kitchen and Organization is the niche of ICS. Answers PFD-2. It approves no product, channel or publication. | IN_FORCE | Founder instruction, ICS operational transformation |
+| FD-014 | 2026-12-24 | The December campaign is a personal test run by the Founder, outside ICS. Its links are real, but its results are not collected or counted. Answers PFD-3. | IN_FORCE | Founder instruction, ICS operational transformation |
 
 ## Governance maintenance
 
