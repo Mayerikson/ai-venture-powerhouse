@@ -36,13 +36,18 @@ class PortfolioGovernanceTests(unittest.TestCase):
         self.assertIn("PAUSED_NOT_ACTIVE", board)
 
     def test_reprioritization_preserves_previous_delivery(self):
-        self.assertEqual(self.state["reprioritization"]["previous_delivery"], "BIBLR-MVP2-MOTION-001")
-        self.assertEqual(self.state["reprioritization"]["new_delivery"], "ICS-AFFILIATE-001")
-        previous = next(x for x in self.state["paused_deliveries"] if x["id"] == "BIBLR-MVP2-MOTION-001")
+        last = self.state["reprioritization"]
+        self.assertEqual(last["new_delivery"], self.state["active_deliveries"][0]["id"])
+        self.assertEqual(self.state["reprioritization_history"][-1], last)
+        previous = next(x for x in self.state["paused_deliveries"] if x["id"] == last["previous_delivery"])
         self.assertEqual(previous["status"], "PAUSED_BY_OWNER")
-        self.assertEqual(previous["previous_active_snapshot"]["id"], "BIBLR-MVP2-MOTION-001")
-        self.assertIn("M2-01B", previous["previous_active_snapshot"]["status_reason"])
-        self.assertEqual(self.state["reprioritization_history"][-1]["new_delivery"], "ICS-AFFILIATE-001")
+        for paused in self.state["paused_deliveries"]:
+            self.assertEqual(paused["previous_active_snapshot"]["id"], paused["id"])
+            self.assertTrue(paused["previous_active_snapshot"]["acceptance_gates"])
+
+    def test_biblr_cinematic_scope_stays_paused_with_its_blocker(self):
+        motion = next(x for x in self.state["paused_deliveries"] if x["id"] == "BIBLR-MVP2-MOTION-001")
+        self.assertIn("M2-01B", motion["previous_active_snapshot"]["status_reason"])
 
     def assertRejected(self, text):
         self.assertTrue(any(text in e for e in MODULE.validate_state(self.state)), MODULE.validate_state(self.state))
@@ -52,7 +57,8 @@ class PortfolioGovernanceTests(unittest.TestCase):
         self.assertRejected("must be paused, frozen or control plane")
 
     def test_rejects_active_project_also_listed_as_idle(self):
-        self.state["portfolio_states"].append({"project": "ICS", "status": "PAUSED_NOT_ACTIVE"})
+        active = self.state["active_deliveries"][0]["project"]
+        self.state["portfolio_states"].append({"project": active, "status": "PAUSED_NOT_ACTIVE"})
         self.assertRejected("portfolio_states must list exactly")
 
     def test_rejects_switch_without_recorded_transition(self):
@@ -82,10 +88,11 @@ class PortfolioGovernanceTests(unittest.TestCase):
         self.assertEqual(MODULE.validate_state(self.state), [])
 
     def test_activity_flags_only_work_outside_the_slot(self):
-        _, drift = MODULE.activity_report(self.state, lambda repo, day: 5 if repo.endswith("Biblr") else 0)
-        self.assertTrue(drift)
-        _, drift = MODULE.activity_report(self.state, lambda repo, day: 5 if repo.endswith(("studio", "powerhouse")) else 0)
-        self.assertFalse(drift)
+        control = {x["project"] for x in self.state["portfolio_states"] if x["status"] == "GOVERNANCE_CONTROL_PLANE"}
+        allowed = control | {self.state["active_deliveries"][0]["project"]}
+        for repo in self.state["portfolio"]["repositories"]:
+            _, drift = MODULE.activity_report(self.state, lambda name, day: 5 if name == repo["repository"] else 0)
+            self.assertEqual(drift, repo["id"] not in allowed, repo["id"])
 
     def test_decision_log_requires_source_and_unique_ids(self):
         self.state["portfolio_decisions"][0]["source"] = ""
