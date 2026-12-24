@@ -1,18 +1,18 @@
 # PIA Supervisor — Registry Entry
 
 **Venture:** Portfolio Intelligence Agent  
-**Role:** Local supervisor for PIA's own roadmap and product work, and portfolio intelligence and learning hub that reports to the AVC.  
-**Role decision:** PIA ADR-011 (proposed until merged in the PIA repository).
+**Role:** Independent assurance. PIA audits, recommends and revalidates; the AVP decides and records. PIA reports to the Founder and the AVP.  
+**Role decision:** [PIA ADR-013](https://github.com/Mayerikson/Portfolio-Intelligence-Agent/blob/main/docs/decisions/ADR-013-PIA-INDEPENDENT-ASSURANCE.md) (2026-12-18). PIA ADR-011 (supervisor and learning hub) was never merged and is not in force.
 
 ## Institutional relationship
 
 PIA reports to the AVC as a supervisor. The AVC is an independent institutional coordinator and is not subordinate to PIA. PIA does not coordinate the AVC and does not supervise the execution of other ventures; each venture keeps its local authority. If the AVC is unavailable, PIA does not assume its authority.
 
-PIA retains its portfolio intelligence and Portfolio Execution Control responsibilities.
+Portfolio Execution Control, priorities and the idea register belong to the AVP. PIA documents on those subjects are historical until reconciled in the PIA repository.
 
 ## AVC interface
 
-Provide PIA status, evidence/provenance, lessons learned, recommended opportunities, knowledge-engine milestones, PEC state, risks, costs and decisions required. Reports separate observed facts, supervisor statements, inference and recommendation, and mark missing data as NOT_VERIFIED.
+Provide PIA status, evidence/provenance, audit findings, recommendations, revalidation results, risks, costs and decisions required. Reports separate observed facts, supervisor statements, inference and recommendation, and mark missing data as NOT_VERIFIED.
 
 ## Learning inputs
 

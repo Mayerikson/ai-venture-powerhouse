@@ -5,7 +5,7 @@
 Before accepting, planning, delegating or starting any work, the supervisor MUST read:
 
 1. `portfolio/FOCUS-LOCK-AND-DELIVERY-CONTROL.md`
-2. `portfolio/ACTIVE-DELIVERY.md`
+2. `portfolio/active-delivery.yml`
 3. the latest owner-approved priority record and target venture's canonical roadmap.
 
 Portfolio delivery WIP is **1**. The active delivery retains the slot when ACTIVE, WAITING_EXTERNAL or BLOCKED. A new idea, research result, request for an assessment or agent recommendation does not change focus.

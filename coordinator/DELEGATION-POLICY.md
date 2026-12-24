@@ -4,7 +4,7 @@
 
 The AVC operates under bounded autonomy with human approval by exception. It may execute only task classes explicitly pre-authorized by the Founder and accepted by the target venture supervisor. Default decision is **deny** when scope or risk is unclear.
 
-Portfolio delivery WIP is **1 principal delivery**. Every delegated task must belong to the active delivery in `portfolio/ACTIVE-DELIVERY.md`. A task outside that delivery is capture-only unless it is an urgent exception or the Founder explicitly reprioritizes.
+Portfolio delivery WIP is **1 principal delivery**. Every delegated task must belong to the active delivery in `portfolio/active-delivery.yml`. A task outside that delivery is capture-only unless it is an urgent exception or the Founder explicitly reprioritizes.
 
 ## Mandatory task envelope
 
