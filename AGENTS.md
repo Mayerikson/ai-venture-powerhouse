@@ -22,3 +22,6 @@ Only the Founder may reprioritize. Before switching, state what will be paused a
 At session end, update the canonical state only when supported by evidence and leave a handoff with changed files/PRs/commits, tests, limitations, approvals and exactly one next action.
 
 Do not claim the AVC runtime or Markdown instructions technically enforce this policy. Actual merge controls require repository permissions, branch protection, required checks and human approvals.
+
+## Mandatory initiative intake
+Before any new product, major feature or new development initiative, apply the Market-First gate in portfolio/OPERATING-PLAYBOOK.md. Ask who the customer is; do not equate Founder need with external demand. No implementation until evidence, alternatives, economic case, Founder decision and canonical WIP authorization exist. Existing approved delivery increments do not repeat discovery unless assumptions materially change. While WIP is occupied, new ideas remain CAPTURE-ONLY; no research campaign or implementation without bounded authorization. This is procedural, not technical enforcement.
