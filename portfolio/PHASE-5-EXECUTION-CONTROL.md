@@ -1,5 +1,7 @@
 # Fase 5 — Quadro central de execução e controle
 
+> **Registro histórico de 12/12/2026.** Não define mais prioridade nem próxima ação. O estado vigente está em [active-delivery.yml](active-delivery.yml) e no [quadro](EXECUTION_BOARD.md). O conteúdo abaixo foi preservado sem alteração.
+
 **Corte de 12/12/2026 UTC · Responsável pelas decisões: proprietário do portfólio.** Este quadro acompanha o [veredito da Fase 5](https://github.com/Mayerikson/Portfolio-Intelligence-Agent/blob/8db55a96e785889244c5c8f9750e4b528c4b04a2/docs/audits/2026-12-12-FASE-5-PORTFOLIO-VERDICT.md) e o [contrato de execução do PIA](https://github.com/Mayerikson/Portfolio-Intelligence-Agent/blob/8db55a96e785889244c5c8f9750e4b528c4b04a2/docs/portfolio/PORTFOLIO-EXECUTION-CONTROL.md). O [registro institucional](PORTFOLIO-REGISTER.md), o [roadmap AVP](ROADMAP-2027.md) e os planos de cada projeto permanecem canônicos. A fase de expansão de permissões do roadmap AVP tem escopo próprio. Este quadro não concede permissões.
 
 > **Próxima ação única — ICS-04.** Confirmar a lista original P01–P10 do Pacote 003 na ficha de decisão abaixo. Ranking e piloto bloqueados.

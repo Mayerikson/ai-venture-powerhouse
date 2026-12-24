@@ -64,7 +64,7 @@
           "Complete the existing approved P0 sequence: Issue #6 niche comparison and owner decision, Issue #7 one program/channel eligibility, then Issue #8 fresh ten-product shortlist; preserve six WhatsApp test fixtures as tests only."
         ],
         "prohibited": [
-          "No merge of PR #44 or #49 without separate explicit Founder approval.",
+          "PR #44 and #49 were merged on 2026-12-15 without a recorded approval (PFD-4). No revert or further change without a Founder decision.",
           "Do not modify PR #44 as part of PR #49 remediation.",
           "No paid services, APIs, hosting, ads, contractors or incremental cash spending without new explicit approval; target incremental budget remains R$ 0.",
           "No autonomous publication, DMs, purchases, account changes or financial transactions.",
@@ -287,7 +287,7 @@
   ],
   "supporting_governance_change": {
     "authorized": true,
-    "scope": "The previously approved portfolio governance-board implementation remains bounded supporting control-plane work only. On 2026-12-24 the Founder also authorized documentary governance reconciliation in this repository, through branch and PR, without automatic merge.",
+    "scope": "The previously approved portfolio governance-board implementation remains bounded supporting control-plane work only. On 2026-12-24 the Founder also authorized documentary governance reconciliation in this repository, through branch and PR, without automatic merge, and bounded operational work on AVP controls (FD-009).",
     "does_not_change_active_delivery": true,
     "does_not_release_wip_slot": true,
     "does_not_authorize_merges": true,
@@ -295,8 +295,67 @@
   },
   "portfolio_decisions": [
     {
+      "id": "FD-001",
+      "date": "2026-12-09",
+      "decision": "Bounded autonomy with exception-based human approval.",
+      "status": "IN_FORCE",
+      "source": "portfolio/ROADMAP-2027.md"
+    },
+    {
+      "id": "FD-002",
+      "date": "2026-12-15",
+      "decision": "ICS-AFFILIATE-001 replaces ICS-OR-001-HOMOLOGATION as the single delivery.",
+      "status": "SUPERSEDED by FD-004",
+      "source": "https://github.com/Mayerikson/intelligence-commerce-studio/issues/51"
+    },
+    {
+      "id": "FD-003",
+      "date": "2026-12-17",
+      "decision": "Home, Kitchen and Practical Organization is the first pilot niche of ICS.",
+      "status": "DISPUTED, see PFD-2",
+      "source": "https://github.com/Mayerikson/intelligence-commerce-studio/issues/51#issuecomment-7824122617"
+    },
+    {
+      "id": "FD-004",
+      "date": "2026-12-18",
+      "decision": "Biblr MVP 1 is closed as a proof of concept and MVP 2 becomes the single delivery.",
+      "status": "SUPERSEDED by FD-006",
+      "source": "https://github.com/Mayerikson/ai-venture-powerhouse/pull/39"
+    },
+    {
+      "id": "FD-005",
+      "date": "2026-12-18",
+      "decision": "PIA becomes independent assurance only.",
+      "status": "IN_FORCE",
+      "source": "https://github.com/Mayerikson/Portfolio-Intelligence-Agent/blob/main/docs/decisions/ADR-013-PIA-INDEPENDENT-ASSURANCE.md"
+    },
+    {
+      "id": "FD-006",
+      "date": "2026-12-22",
+      "decision": "ICS-AFFILIATE-001 resumes as the single delivery and Biblr MVP 2 is paused.",
+      "status": "IN_FORCE, see PFD-1",
+      "source": "https://github.com/Mayerikson/ai-venture-powerhouse/pull/47"
+    },
+    {
+      "id": "FD-007",
       "date": "2026-12-24",
-      "decision": "Keep the four repositories and the original mission of each; create no fifth project; keep WIP=1 for development deliveries. The active delivery is unchanged by this decision."
+      "decision": "Keep the four repositories and the original mission of each; no fifth project; WIP=1 for development deliveries.",
+      "status": "IN_FORCE",
+      "source": "https://github.com/Mayerikson/ai-venture-powerhouse/pull/67"
+    },
+    {
+      "id": "FD-008",
+      "date": "2026-12-24",
+      "decision": "Proven revenue, recurrence, margin and automation come first. A first sale does not define the strategy, and products do not become permanent manual operations.",
+      "status": "IN_FORCE",
+      "source": "Founder instruction, Enterprise Transformation Program"
+    },
+    {
+      "id": "FD-009",
+      "date": "2026-12-24",
+      "decision": "AVP receives bounded operational work through small pull requests. The AVC runtime is preserved and frozen until a benefit is proven.",
+      "status": "IN_FORCE",
+      "source": "Founder instruction, AVP operational transformation"
     }
   ],
   "pending_founder_decisions": [
@@ -315,6 +374,10 @@
     {
       "id": "PFD-4",
       "question": "Are the merges of ICS PR #44 and #49 ratified?"
+    },
+    {
+      "id": "PFD-5",
+      "question": "Which stop rule applies to the active delivery? The 2026-12-16 reassessment proposed review points on 2027-01-12 and 2027-01-26; they were never adopted here."
     }
   ],
   "transitions": {

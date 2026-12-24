@@ -27,7 +27,7 @@ This page is the navigation entry point for the AI Venture Powerhouse documentat
 - [Portfolio Focus Lock — WIP 1](../portfolio/FOCUS-LOCK-AND-DELIVERY-CONTROL.md) — mandatory one-delivery-at-a-time policy and supervisor response to scope drift.
 - [Active delivery (canonical YAML)](../portfolio/active-delivery.yml) and [generated board](../portfolio/EXECUTION_BOARD.md) — the single delivery currently holding the portfolio WIP slot.
 - [Future Idea Register](../portfolio/FUTURE-IDEA-REGISTER.md) — parking lot for ideas; not an implementation backlog.
-- [Phase 5 execution control](../portfolio/PHASE-5-EXECUTION-CONTROL.md) — existing priorities, evidence, owner decisions and handoff.
+- [Phase 5 execution control](../portfolio/PHASE-5-EXECUTION-CONTROL.md) — historical record of 2026-12-12; superseded by the canonical YAML.
 - [`portfolio/PORTFOLIO-REGISTER.md`](../portfolio/PORTFOLIO-REGISTER.md) — canonical venture register.
 - [`portfolio/ROADMAP-2027.md`](../portfolio/ROADMAP-2027.md) — institutional implementation roadmap.
 - [`knowledge/KNOWLEDGE-GOVERNANCE.md`](../knowledge/KNOWLEDGE-GOVERNANCE.md) — knowledge lifecycle and governance.
