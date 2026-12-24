@@ -6,6 +6,7 @@ import uuid
 from contextlib import contextmanager
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
+from .registry import PROJECTS
 
 def now():
     return datetime.now(timezone.utc)
@@ -125,4 +126,4 @@ def portfolio_summary():
         pending = conn.execute("SELECT COUNT(*) n FROM tasks WHERE status='PENDING_APPROVAL'").fetchone()["n"]
         denied = conn.execute("SELECT COUNT(*) n FROM tasks WHERE status='DENIED'").fetchone()["n"]
         approved = conn.execute("SELECT COUNT(*) n FROM tasks WHERE status='APPROVED_NOT_EXECUTED'").fetchone()["n"]
-    return {"projects_registered":3,"tasks_total":total,"tasks_pending_approval":pending,"tasks_denied":denied,"tasks_approved_not_executed":approved,"external_actions_executed":0}
+    return {"projects_registered":len(PROJECTS),"tasks_total":total,"tasks_pending_approval":pending,"tasks_denied":denied,"tasks_approved_not_executed":approved,"external_actions_executed":0}
