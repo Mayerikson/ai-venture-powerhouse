@@ -35,148 +35,137 @@
   },
   "active_deliveries": [
     {
-      "id": "BIBLR-ENGINE-HOMOLOGATION-001",
-      "project": "BIBLR",
-      "repository": "Mayerikson/Biblr",
+      "id": "ICS-AFFILIATE-001",
+      "project": "ICS",
+      "repository": "Mayerikson/intelligence-commerce-studio",
       "priority": "P0",
       "status": "ACTIVE",
-      "status_reason": "On 2026-12-24 the Founder paused ICS-AFFILIATE-001 and made Biblr the single active delivery. This is a bounded delivery on the existing engine; the cinematic scope of BIBLR-MVP2-MOTION-001 stays paused.",
-      "objective": "Homologate the existing Biblr audiovisual engine for short narrated videos: rights and quality gates that hold before publication, captions visible in the picture, vertical framing without unwanted cropping, and one real episode assessed by the Founder.",
+      "status_reason": "On 2026-12-24 the Founder ended the Biblr delivery without the video result he wanted and asked for the operational transformation of ICS. Development resumes in small increments, starting with results that can be trusted.",
+      "objective": "Make ICS able to show one traceable commercial cycle, from product and link to publication, click, order and commission, keeping synthetic data, reported data and money received apart. Then complete the niche, program, channel and product gates with evidence.",
       "deadline": {
         "type": "calendar_window",
         "target_hours": 10,
-        "target_days": 14,
+        "target_days": 20,
         "calendar_start_date": "2026-12-24",
-        "calendar_due_date": "2027-01-07",
-        "operational_readiness_date": "2027-01-07",
-        "note": "Ceiling proposed by the implementation agent: 10 Founder hours and 14 calendar days. The Founder accepts it by merging the pull request, or changes it there. Target, not a guarantee."
+        "calendar_due_date": "2027-01-12",
+        "operational_readiness_date": "2027-01-12",
+        "note": "Ceiling proposed by the implementation agent: 10 Founder hours, until 2027-01-12. The Founder accepts it by merging the pull request, or changes it there. Target, not a guarantee."
       },
-      "stop_rule": "Stop and return the slot to the Founder when any of these happens: 10 Founder hours or 2027-01-07 reached without an accepted episode; the Founder rejects the voice or the picture twice after one correction; the increment needs a paid service, a second pipeline or an unlicensed asset.",
       "scope": {
         "allowed": [
-          "B1: a generated image without a recorded license, or an episode report with a critical failure, blocks live publication.",
-          "B2: optional burned-in captions and a choice between cropping and showing the whole picture, both off by default.",
-          "Tests, evidence and handoff for B1 and B2 in small pull requests; align the Biblr documents that still describe an older active delivery.",
-          "One real vertical episode of up to 60 seconds on the Founder computer, narrated by Charon through the unpaid Gemini tier, measuring time and human effort. Original text only, without personal, confidential or client data.",
-          "Human assessment by the Founder of story, picture, voice and rhythm."
+          "C1: trustworthy results. No double counting of report revisions, a commission that moves through its real states, synthetic data kept apart, and results linked to publication, content, offer and affiliate link.",
+          "C2: data minimization in campaign records.",
+          "Reconcile niche, campaign and program records with official sources; ask the Founder only for what cannot be proven technically.",
+          "Complete Issues #6, #7 and #8 with evidence, reusing the existing scorecard, Product Intelligence and Content Engine.",
+          "Fix execution configuration only when an approved and free path exists."
         ],
         "prohibited": [
-          "No paid API, new provider, deployment, publication or incremental spending; the budget stays at R$ 0. Exception: the existing Charon gateway may be updated and enabled only for the authorized episode, then disabled.",
-          "No client text in the unpaid Gemini tier, and no use beyond the authorized episode without a new Founder decision.",
-          "No automatic merge. The Founder merges each pull request.",
-          "No second pipeline, new database, dashboard or agent. Do not connect the unused modules without a demonstrated need.",
-          "No client material in GitHub or GitHub Actions. Client scripts and photos enter only if a commercial offer is selected by a separate Founder decision.",
-          "Do not use Piper as an approved voice, or FLUX through Cloudflare for commercial work while Biblr issue #160 is open.",
-          "Do not choose a niche, claim demand or declare artistic approval without evidence and a human assessment.",
-          "No ICS or PIA development while this delivery holds the slot."
+          "No publication, message, account change, deployment, paid service or automatic merge. Incremental budget stays at R$ 0.",
+          "No affiliate link in a channel that the program does not allow or that is not registered in it.",
+          "No approved niche, product or channel may be presumed.",
+          "No invented clicks, orders, commissions or revenue. A test fixture is never reported as a sale.",
+          "No second video engine: audiovisual work stays in Biblr.",
+          "Do not turn ICS into a permanent manual operation, and do not implement the recovered ideas in bulk.",
+          "No Biblr or PIA development while this delivery holds the slot."
         ]
       },
       "owner_decisions": [
         {
-          "date": "2026-12-24",
-          "decision": "Pause ICS-AFFILIATE-001, make Biblr the active delivery, record the switch in this repository and, after that merge, open the B1 and B2 pull requests in Biblr."
+          "date": "2026-12-15",
+          "decision": "Approved replacing ICS-OR-001-HOMOLOGATION as the sole principal delivery with ICS-AFFILIATE-001 for 2026-12-16 to 2026-12-30; target operational readiness 2027-01-02."
+        },
+        {
+          "date": "2026-12-15",
+          "decision": "Confirmed the three-day emergency commercial preparation is already launched as a bounded manual experiment; preserve the existing selected products and the 15-day WhatsApp test, do not restart selection."
+        },
+        {
+          "date": "2026-12-15",
+          "decision": "Approved 15-day phased delivery: foundation/reconciliation; Product Intelligence; Content Engine; Approval/Distribution; Commerce Intelligence and readiness."
         },
         {
           "date": "2026-12-24",
-          "decision": "Use the Charon voice through the unpaid Gemini tier for one original vertical episode of up to 60 seconds, knowing that Google may read and use the submitted text. Replaces the local voice for this episode."
+          "decision": "Resume ICS as the single delivery for commercial operation, after this registry confirms it. Only the first operational increment is authorized; no merge, publication, deployment or commercial account change without a specific authorization."
         }
       ],
       "evidence": [
         {
-          "item": "Baseline of the engine",
-          "state": "Biblr main 3eb95fd9. Full test suite passed locally on 2026-12-24 in an isolated Linux copy (2,044 tests collected).",
-          "url": "https://github.com/Mayerikson/Biblr/commit/3eb95fd950b4c50e42608ae002b5c0c3ba2718e7"
+          "item": "Approved delivery issue",
+          "state": "OPEN.",
+          "url": "https://github.com/Mayerikson/intelligence-commerce-studio/issues/51"
         },
         {
-          "item": "Vertical rendering",
-          "state": "SYNTHETIC PASS: 30 s at 1080x1920 from generated pictures and tones. No real vertical episode located.",
+          "item": "Baseline",
+          "state": "ICS main bf6da23.",
+          "url": "https://github.com/Mayerikson/intelligence-commerce-studio/commit/bf6da23"
+        },
+        {
+          "item": "Affiliate account",
+          "state": "OWNER_REPORTED: Mercado Livre panel on 2026-12-17 showed 35 clicks, 0 orders and R$ 0 in seven days. It does not prove channel or product eligibility.",
+          "url": "https://github.com/Mayerikson/intelligence-commerce-studio/issues/7"
+        },
+        {
+          "item": "Commercial revenue",
+          "state": "R$ 0 proven.",
           "url": null
-        },
-        {
-          "item": "Captions",
-          "state": "FAIL against this objective: captions exist only as a separate track, not in the picture.",
-          "url": null
-        },
-        {
-          "item": "Three horizontal shorts",
-          "state": "Produced in the cloud and technically checked by the project itself. Artistic assessment NOT_ASSESSED.",
-          "url": "https://github.com/Mayerikson/Biblr/pull/345"
-        },
-        {
-          "item": "Commercial rights of FLUX through Cloudflare",
-          "state": "OPEN; commercial use blocked.",
-          "url": "https://github.com/Mayerikson/Biblr/issues/160"
-        },
-        {
-          "item": "B1 — rights and quality gates",
-          "state": "MERGED; Biblr main 30fc7b4, CI SUCCESS.",
-          "url": "https://github.com/Mayerikson/Biblr/pull/347"
-        },
-        {
-          "item": "B2 — visible captions and framing",
-          "state": "MERGED on 2026-12-24 as 381ddbe; CI SUCCESS on the pull request.",
-          "url": "https://github.com/Mayerikson/Biblr/pull/348"
-        },
-        {
-          "item": "Local voice on the Founder computer",
-          "state": "Technical PASS on Windows with Python 3.13. Founder scores 3, 3 and 3 of 5: below the acceptance level of 4.",
-          "url": null
-        },
-        {
-          "item": "Charon voice",
-          "state": "Founder score 4 of 5. Commercial rights pending; internal assessment only.",
-          "url": "https://github.com/Mayerikson/Biblr/blob/main/video-biblico-pipeline/docs/VOICE-PROFILE-CHARON.md"
-        },
-        {
-          "item": "B3 — unpaid Charon route",
-          "state": "OPEN; off by default; waiting for the Founder.",
-          "url": "https://github.com/Mayerikson/Biblr/pull/349"
         }
       ],
       "pending_verification": [
-        "Founder score, from 1 to 5, for the picture of the three existing shorts.",
-        "Unpaid Gemini quota on the Founder account, and what changes on 2027-01-01.",
-        "Rendering time on the Founder Windows computer."
+        "Answers to PFD-2, PFD-3 and PFD-4.",
+        "Whether each channel in use is public and registered in the affiliate program.",
+        "Whether any post was published since 2026-12-15, with real clicks and orders."
       ],
       "linked_pull_requests": [],
       "next_action": {
-        "description": "Merge Biblr B3 (PR #349), then choose the story of the vertical episode and approve its script.",
+        "description": "Open the C1 pull request in ICS: trustworthy commercial results.",
         "owner": "Implementation agent under Founder authorization",
         "status": "READY"
       },
       "acceptance_gates": [
         {
           "gate": "Reprioritization recorded and WIP=1 preserved",
-          "status": "PASS — PR #73 merged on 2026-12-24."
+          "status": "PENDING — effective when the Founder merges this change."
         },
         {
-          "gate": "B1 — rights and quality gates",
-          "status": "PASS — Biblr PR #347 merged, CI SUCCESS."
-        },
-        {
-          "gate": "B2 — visible captions and framing",
-          "status": "PASS — Biblr PR #348 merged, CI SUCCESS."
-        },
-        {
-          "gate": "Real vertical episode on the Founder computer",
+          "gate": "C1 — trustworthy commercial results",
           "status": "NOT_STARTED"
         },
         {
-          "gate": "Artistic assessment by the Founder, at least 4 of 5 in story, picture, voice and rhythm",
-          "status": "NOT_ASSESSED"
+          "gate": "C2 — data minimization in campaign records",
+          "status": "NOT_STARTED"
         },
         {
-          "gate": "Commercial validation",
-          "status": "NOT_APPLICABLE to this delivery; a commercial offer needs its own Founder decision."
+          "gate": "Issue #6 — niche decision",
+          "status": "DISPUTED — see PFD-2."
+        },
+        {
+          "gate": "Issue #7 — one eligible program and one eligible public channel",
+          "status": "PARTIAL — public rules known; account evidence pending."
+        },
+        {
+          "gate": "Issue #8 — ten-product shortlist",
+          "status": "BLOCKED_BY_6_AND_7"
+        },
+        {
+          "gate": "One real report imported and traced end to end",
+          "status": "NOT_STARTED"
+        },
+        {
+          "gate": "Money received",
+          "status": "NOT_PROVEN"
         }
-      ]
+      ],
+      "affiliate_operation": {
+        "status": "BOUNDED_MANUAL_EXPERIMENT_RUNNING",
+        "note": "Owner reports product selection/checks completed and WhatsApp experiment running for 15 days. Preserve the existing test and reconcile its actual results; it is not a second software-development delivery."
+      },
+      "stop_rule": "Review on 2027-01-12 and pause on 2027-01-26 if there is no approved niche, no eligible program and channel, or no real report imported. Stop at once if the increment needs a paid service, a deployment, a second pipeline or a publication without authorization."
     }
   ],
   "portfolio_states": [
     {
-      "project": "ICS",
+      "project": "BIBLR",
       "status": "PAUSED_NOT_ACTIVE",
-      "rule": "ICS-AFFILIATE-001 is PAUSED_BY_OWNER, not DONE. No software work. The bounded manual WhatsApp experiment already authorized may finish; record its result, even if zero."
+      "rule": "MVP 2 is closed by the Founder without the intended result. Documentation only. The closing record is in Biblr PR #351."
     },
     {
       "project": "PIA",
@@ -265,15 +254,22 @@
       "id": "FD-010",
       "date": "2026-12-24",
       "decision": "BIBLR-ENGINE-HOMOLOGATION-001 becomes the single delivery and ICS-AFFILIATE-001 is paused. Answers PFD-1.",
-      "status": "IN_FORCE",
+      "status": "SUPERSEDED by FD-012",
       "source": "Founder instruction, Biblr operational transformation"
     },
     {
       "id": "FD-011",
       "date": "2026-12-24",
       "decision": "Charon through the unpaid Gemini tier narrates one original vertical episode of up to 60 seconds in BIBLR-ENGINE-HOMOLOGATION-001.",
-      "status": "IN_FORCE",
+      "status": "SUPERSEDED by FD-012; never used",
       "source": "Founder instruction, Biblr operational transformation"
+    },
+    {
+      "id": "FD-012",
+      "date": "2026-12-24",
+      "decision": "Biblr MVP 2 is closed without the intended video result, and ICS-AFFILIATE-001 resumes as the single delivery for commercial operation. Answers PFD-5 with the review on 2027-01-12 and the pause on 2027-01-26.",
+      "status": "IN_FORCE",
+      "source": "Founder instruction, ICS operational transformation"
     }
   ],
   "pending_founder_decisions": [
@@ -288,10 +284,6 @@
     {
       "id": "PFD-4",
       "question": "Are the merges of ICS PR #44 and #49 ratified?"
-    },
-    {
-      "id": "PFD-5",
-      "question": "Which stop rule applies to ICS-AFFILIATE-001 when it resumes? The 2026-12-16 reassessment proposed review points on 2027-01-12 and 2027-01-26; they were never adopted here."
     }
   ],
   "transitions": {
@@ -315,252 +307,166 @@
   "reprioritization": {
     "date": "2026-12-24",
     "owner_approved": true,
-    "previous_delivery": "ICS-AFFILIATE-001",
-    "new_delivery": "BIBLR-ENGINE-HOMOLOGATION-001",
-    "reason": "The Founder chose to homologate the existing Biblr engine first, starting with rights and quality gates and visible captions.",
-    "tradeoff": "ICS-AFFILIATE-001 pauses six days before its window ends, without an approved niche or shortlist. BIBLR-MVP2-MOTION-001 stays paused. No spending, deployment, publication or automatic merge is authorized.",
+    "previous_delivery": "BIBLR-ENGINE-HOMOLOGATION-001",
+    "new_delivery": "ICS-AFFILIATE-001",
+    "reason": "The Founder ended the Biblr delivery and asked for the operational transformation of ICS.",
+    "tradeoff": "Biblr stops without a vertical episode. The script defect stays documented and unfixed. No spending, deployment, publication or automatic merge is authorized.",
     "canonical_issue": "https://github.com/Mayerikson/ai-venture-powerhouse/blob/main/portfolio/active-delivery.yml"
   },
   "paused_deliveries": [
     {
-      "id": "ICS-AFFILIATE-001",
-      "project": "ICS",
+      "id": "BIBLR-ENGINE-HOMOLOGATION-001",
+      "project": "BIBLR",
       "status": "PAUSED_BY_OWNER",
       "paused_at": "2026-12-24",
-      "reason": "The Founder moved the single slot to BIBLR-ENGINE-HOMOLOGATION-001 on 2026-12-24, six days before the end of the approved window. Not DONE: Issue #6 in progress, Issue #7 partial, Issue #8 blocked by both.",
-      "resume_condition": "Explicit Founder reprioritization. On resume, set a new window, answer PFD-2 to PFD-5 and continue from Issue #6.",
+      "reason": "The Founder closed Biblr MVP 2 on 2026-12-24: the engine delivers pictures with camera movement, not the video he wanted. Not DONE: no vertical episode was produced and no artistic score was given.",
+      "resume_condition": "Explicit Founder decision, after he scores at least 4 of 5 a clip with real movement. Do not resume the current scope.",
       "previous_active_snapshot": {
-        "id": "ICS-AFFILIATE-001",
-        "project": "ICS",
-        "repository": "Mayerikson/intelligence-commerce-studio",
+        "id": "BIBLR-ENGINE-HOMOLOGATION-001",
+        "project": "BIBLR",
+        "repository": "Mayerikson/Biblr",
         "priority": "P0",
         "status": "ACTIVE",
-        "status_reason": "Founder reprioritized ICS-AFFILIATE-001 as sole WIP delivery on 2026-12-22. Rodada 4.5 PR #206/#207 are merged. Latest owner checkpoint: no niche is approved in the current comparison; prior 17-Dec niche approval is superseded by the 22-Dec checkpoint. Six WhatsApp workbook entries are demo/test fixtures, not commercial candidates. Follow Issues #6, #7 and #8 in sequence.",
-        "objective": "Resume the existing ICS-AFFILIATE-001 delivery from Rodada 4.5 and complete the evidence-backed niche, affiliate-program/channel eligibility and fresh product-shortlist gates, then demonstrate the existing agent-operated affiliate workflow, preserving R$ 0 incremental budget and owner controls.",
+        "status_reason": "On 2026-12-24 the Founder paused ICS-AFFILIATE-001 and made Biblr the single active delivery. This is a bounded delivery on the existing engine; the cinematic scope of BIBLR-MVP2-MOTION-001 stays paused.",
+        "objective": "Homologate the existing Biblr audiovisual engine for short narrated videos: rights and quality gates that hold before publication, captions visible in the picture, vertical framing without unwanted cropping, and one real episode assessed by the Founder.",
         "deadline": {
           "type": "calendar_window",
-          "target_hours": 15,
-          "target_days": 15,
-          "calendar_start_date": "2026-12-16",
-          "calendar_due_date": "2026-12-30",
-          "operational_readiness_date": "2027-01-02",
-          "note": "15 calendar days approved by the Founder; target, not a guarantee. Dec 31 and Jan 1 are contingency days. The 15 target_hours field represents the 15-day window for compatibility with the current validator, not an effort estimate."
+          "target_hours": 10,
+          "target_days": 14,
+          "calendar_start_date": "2026-12-24",
+          "calendar_due_date": "2027-01-07",
+          "operational_readiness_date": "2027-01-07",
+          "note": "Ceiling proposed by the implementation agent: 10 Founder hours and 14 calendar days. The Founder accepts it by merging the pull request, or changes it there. Target, not a guarantee."
         },
+        "stop_rule": "Stop and return the slot to the Founder when any of these happens: 10 Founder hours or 2027-01-07 reached without an accepted episode; the Founder rejects the voice or the picture twice after one correction; the increment needs a paid service, a second pipeline or an unlicensed asset.",
         "scope": {
           "allowed": [
-            "Preserve and reconcile existing Opportunity Radar and Gate Hardening work; verify the four previously authorized Manus corrections in PR #49 without modifying PR #44.",
-            "Implement Product Intelligence intake, evidence/provenance, deterministic scoring and history using existing ICS domain services.",
-            "Implement assisted, sourced Content Engine outputs with claims, asset provenance, disclosure and human review.",
-            "Implement auditable Approval Engine bound to content version/hash and destination.",
-            "Prepare OpenPost draft integration only if documented API, deployment, license, security and zero-cost gates pass; otherwise deliver a documented manual publishing fallback.",
-            "Implement authorized affiliate result import/reconciliation and a dashboard distinguishing clicks, attributed orders, approved/cancelled orders and pending/approved/paid commissions.",
-            "Preserve SQLite and validate any PostgreSQL adapter before cloud use; deliver regression, backup/restore, end-to-end evidence and handoff.",
-            "Continue the already-running 15-day WhatsApp commercial experiment separately and use its actual results as evidence; do not interrupt it.",
-            "Complete the existing approved P0 sequence: Issue #6 niche comparison and owner decision, Issue #7 one program/channel eligibility, then Issue #8 fresh ten-product shortlist; preserve six WhatsApp test fixtures as tests only."
+            "B1: a generated image without a recorded license, or an episode report with a critical failure, blocks live publication.",
+            "B2: optional burned-in captions and a choice between cropping and showing the whole picture, both off by default.",
+            "Tests, evidence and handoff for B1 and B2 in small pull requests; align the Biblr documents that still describe an older active delivery.",
+            "One real vertical episode of up to 60 seconds on the Founder computer, narrated by Charon through the unpaid Gemini tier, measuring time and human effort. Original text only, without personal, confidential or client data.",
+            "Human assessment by the Founder of story, picture, voice and rhythm."
           ],
           "prohibited": [
-            "PR #44 and #49 were merged on 2026-12-15 without a recorded approval (PFD-4). No revert or further change without a Founder decision.",
-            "Do not modify PR #44 as part of PR #49 remediation.",
-            "No paid services, APIs, hosting, ads, contractors or incremental cash spending without new explicit approval; target incremental budget remains R$ 0.",
-            "No autonomous publication, DMs, purchases, account changes or financial transactions.",
-            "No unauthorized scraping, fabricated demand/claims/reviews, unlicensed media or credentials in GitHub.",
-            "Do not claim LIVE01, marketplace integration or commercial success without direct evidence.",
-            "Do not treat the six WhatsApp/workbook fixture entries as real commercial offers or restart the niche/product workflow from scratch."
+            "No paid API, new provider, deployment, publication or incremental spending; the budget stays at R$ 0. Exception: the existing Charon gateway may be updated and enabled only for the authorized episode, then disabled.",
+            "No client text in the unpaid Gemini tier, and no use beyond the authorized episode without a new Founder decision.",
+            "No automatic merge. The Founder merges each pull request.",
+            "No second pipeline, new database, dashboard or agent. Do not connect the unused modules without a demonstrated need.",
+            "No client material in GitHub or GitHub Actions. Client scripts and photos enter only if a commercial offer is selected by a separate Founder decision.",
+            "Do not use Piper as an approved voice, or FLUX through Cloudflare for commercial work while Biblr issue #160 is open.",
+            "Do not choose a niche, claim demand or declare artistic approval without evidence and a human assessment.",
+            "No ICS or PIA development while this delivery holds the slot."
           ]
         },
         "owner_decisions": [
           {
-            "date": "2026-12-15",
-            "decision": "Approved replacing ICS-OR-001-HOMOLOGATION as the sole principal delivery with ICS-AFFILIATE-001 for 2026-12-16 to 2026-12-30; target operational readiness 2027-01-02."
+            "date": "2026-12-24",
+            "decision": "Pause ICS-AFFILIATE-001, make Biblr the active delivery, record the switch in this repository and, after that merge, open the B1 and B2 pull requests in Biblr."
           },
           {
-            "date": "2026-12-15",
-            "decision": "Confirmed the three-day emergency commercial preparation is already launched as a bounded manual experiment; preserve the existing selected products and the 15-day WhatsApp test, do not restart selection."
-          },
-          {
-            "date": "2026-12-15",
-            "decision": "Approved 15-day phased delivery: foundation/reconciliation; Product Intelligence; Content Engine; Approval/Distribution; Commerce Intelligence and readiness."
+            "date": "2026-12-24",
+            "decision": "Use the Charon voice through the unpaid Gemini tier for one original vertical episode of up to 60 seconds, knowing that Google may read and use the submitted text. Replaces the local voice for this episode."
           }
         ],
         "evidence": [
           {
-            "item": "ICS-AFFILIATE-001 approved delivery issue",
-            "url": "https://github.com/Mayerikson/intelligence-commerce-studio/issues/51",
-            "state": "OPEN_P0_OWNER_APPROVED; sole principal delivery 2026-12-16 to 2026-12-30; readiness target 2027-01-02."
+            "item": "Baseline of the engine",
+            "state": "Biblr main 3eb95fd9. Full test suite passed locally on 2026-12-24 in an isolated Linux copy (2,044 tests collected).",
+            "url": "https://github.com/Mayerikson/Biblr/commit/3eb95fd950b4c50e42608ae002b5c0c3ba2718e7"
           },
           {
-            "item": "Opportunity Radar PR #49",
-            "url": "https://github.com/Mayerikson/intelligence-commerce-studio/pull/49",
-            "state": "CLOSED_MERGED in current GitHub state; conflicts with Issue #51 instruction to keep Draft/no merge without separate approval. No merge performed in this session. Audit trail/authorization discrepancy to reconcile."
+            "item": "Vertical rendering",
+            "state": "SYNTHETIC PASS: 30 s at 1080x1920 from generated pictures and tones. No real vertical episode located.",
+            "url": null
           },
           {
-            "item": "Gate Hardening PR #44",
-            "url": "https://github.com/Mayerikson/intelligence-commerce-studio/pull/44",
-            "state": "CLOSED_MERGED in current GitHub state; conflicts with Issue #51 instruction to keep independent/no merge without explicit approval. No merge performed in this session. Audit trail/authorization discrepancy to reconcile."
+            "item": "Captions",
+            "state": "FAIL against this objective: captions exist only as a separate track, not in the picture.",
+            "url": null
           },
           {
-            "item": "Campaign Source Intake PR #56",
-            "url": "https://github.com/Mayerikson/intelligence-commerce-studio/pull/56",
-            "state": "CLOSED_MERGED; four hosted Linux/Windows CI jobs PASS; original workbook still not imported into operational runtime."
+            "item": "Three horizontal shorts",
+            "state": "Produced in the cloud and technically checked by the project itself. Artistic assessment NOT_ASSESSED.",
+            "url": "https://github.com/Mayerikson/Biblr/pull/345"
           },
           {
-            "item": "Product Intelligence intake PR #53",
-            "url": "https://github.com/Mayerikson/intelligence-commerce-studio/pull/53",
-            "state": "Feature work is present in integrated mainline; strict CSV/XLSX intake, preview/confirmation and candidate-only import are available."
+            "item": "Commercial rights of FLUX through Cloudflare",
+            "state": "OPEN; commercial use blocked.",
+            "url": "https://github.com/Mayerikson/Biblr/issues/160"
           },
           {
-            "item": "Superseded campaign intake PR #54",
-            "url": "https://github.com/Mayerikson/intelligence-commerce-studio/pull/54",
-            "state": "CLOSED_NOT_MERGED 2026-12-16 (BRT); superseded by PR #56."
+            "item": "B1 — rights and quality gates",
+            "state": "MERGED; Biblr main 30fc7b4, CI SUCCESS.",
+            "url": "https://github.com/Mayerikson/Biblr/pull/347"
           },
           {
-            "item": "ICS documentation/operating model PR #52",
-            "url": "https://github.com/Mayerikson/intelligence-commerce-studio/pull/52",
-            "state": "CLOSED_NOT_MERGED 2026-12-16; documentation only. The ICS main branch carries the operating model documents."
+            "item": "B2 — visible captions and framing",
+            "state": "MERGED on 2026-12-24 as 381ddbe; CI SUCCESS on the pull request.",
+            "url": "https://github.com/Mayerikson/Biblr/pull/348"
           },
           {
-            "item": "AVP reprioritization PR #19",
-            "url": "https://github.com/Mayerikson/ai-venture-powerhouse/pull/19",
-            "state": "CLOSED_NOT_MERGED 2026-12-15 (BRT); the current transition is recorded by PR #47."
+            "item": "Local voice on the Founder computer",
+            "state": "Technical PASS on Windows with Python 3.13. Founder scores 3, 3 and 3 of 5: below the acceptance level of 4.",
+            "url": null
           },
           {
-            "item": "Manus audit",
-            "url": null,
-            "state": "Original report recovered in Library; P2 authorization documentation PASS; P2 partial re-import PASS; P2 Windows ACL PARTIAL; P3 smoke evidence PARTIAL."
+            "item": "Charon voice",
+            "state": "Founder score 4 of 5. Commercial rights pending; internal assessment only.",
+            "url": "https://github.com/Mayerikson/Biblr/blob/main/video-biblico-pipeline/docs/VOICE-PROFILE-CHARON.md"
           },
           {
-            "item": "Windows 10 native evidence",
-            "url": "https://github.com/Mayerikson/intelligence-commerce-studio/blob/feat/opportunity-radar-001-local-mvp/docs/validation/evidence/ics-affiliate-001/windows-10-2026-12-15.md",
-            "state": "175/175 tests, MVP/Research integration and smoke PASS; ACL verifier TRUE. Tested SHA 0297fe90... is DIVERGED from main snapshot 0dfe646... (3 commits ahead, 39 behind, 54 changed paths); cannot attribute to integrated tree. Windows 11 NOT_RUN."
+            "item": "B3 — unpaid Charon route",
+            "state": "MERGED on 2026-12-24; off by default. No Gemini call was made.",
+            "url": "https://github.com/Mayerikson/Biblr/pull/349"
           },
           {
-            "item": "Owner-reported WhatsApp experiment",
-            "url": null,
-            "state": "RUNNING_15_DAY_MANUAL_EXPERIMENT; preserve; exact dates/results not independently verified."
+            "item": "B4 — vertical Studio with a stop for script review",
+            "state": "MERGED on 2026-12-24; Biblr main aaecec4.",
+            "url": "https://github.com/Mayerikson/Biblr/pull/350"
           },
           {
-            "item": "Original ICS campaign workbook — source intake verified",
-            "url": null,
-            "state": "FOUND_IN_LIBRARY; ICS_Campanha_Afiliados_15-31_Dez_2026.xlsx; SHA-256 d7eaf58ca04f943a868ca55a5b795620e0b310d30bd9af9ec48658cc93a7ac31; 18,547 bytes; six tabs; six affiliate source links (4 Mercado Livre, 2 Amazon); 17 schedule rows; 1 Amazon Beauty ranking reference (not a product). All six product names, prices, commission percentages and sellers blank; category is provisional 'Beleza (confirmar)'. No product identities resolved and no catalog promotion authorized. A second 'Plano Simples' workbook has a different 3-post/week schedule and same six short links; preserve both schedules as conflicting source artifacts pending owner decision."
-          },
-          {
-            "item": "Original workbook parser validation + PR #56 CI",
-            "url": "https://github.com/Mayerikson/intelligence-commerce-studio/pull/56",
-            "state": "PASS — exact original XLSX bytes parsed: 6 tabs, 6 source links, 17 schedule rows, 1 ranking reference, 8 scripts, 3 partner messages; six product names/prices/commissions UNKNOWN; zero catalog promotions. PR #56 hosted CI: Ubuntu + Windows Python 3.12 jobs both PASS. Persistent local runtime import remains NOT RUN because it requires operator session/upload/confirmation."
-          },
-          {
-            "item": "Rodada 4.5 — PR #206 market evidence update",
-            "state": "MERGED 2026-12-22; exact head 52fc2341d19abbe3d21eaf4196a850bf2a6877db; four required checks SUCCESS.",
-            "url": "https://github.com/Mayerikson/intelligence-commerce-studio/pull/206"
-          },
-          {
-            "item": "Rodada 4.5 — PR #207 scorecard method",
-            "state": "MERGED 2026-12-22; method documented; four required checks SUCCESS.",
-            "url": "https://github.com/Mayerikson/intelligence-commerce-studio/pull/207"
-          },
-          {
-            "item": "Issue #51 current scope correction and execution control",
-            "state": "LATEST OWNER CHECKPOINT — six WhatsApp entries are test fixtures, not commercial shortlist; sequence is Issue #6 niche decision, #7 program/channel eligibility, #8 fresh ten-product shortlist. No niche/profile/SKU approval implied.",
-            "url": "https://github.com/Mayerikson/intelligence-commerce-studio/issues/51"
-          },
-          {
-            "item": "Issue #6 Rodada 4.5 decision checkpoint",
-            "state": "2026-12-22 — no category winner approved; three categories remain under comparison; #206/#207 merged; proposed public sample is exploratory only and does not replace owner-account SKU evidence.",
-            "url": "https://github.com/Mayerikson/intelligence-commerce-studio/issues/6"
-          },
-          {
-            "item": "AVP portfolio transition PR #47",
-            "state": "MERGED 2026-12-22 as 39838b9a4c57dccc9c6006e87731b25df3091c9d; exact-HEAD governance check SUCCESS; ICS is sole ACTIVE delivery and Biblr is PAUSED_BY_OWNER.",
-            "url": "https://github.com/Mayerikson/ai-venture-powerhouse/pull/47"
+            "item": "Vertical episode",
+            "state": "NOT_PRODUCED. Three scripts of the same story were generated and none was recommended.",
+            "url": "https://github.com/Mayerikson/Biblr/pull/351"
           }
         ],
         "pending_verification": [
-          "Close Issue #6 only with comparable native-marketplace demand, dated competitor sample and actual owner-account SKU commission evidence; preserve UNKNOWN and do not score incomplete categories as winners.",
-          "Close Issue #7 with current authenticated evidence for one eligible affiliate program, payout conditions and one eligible public social channel; public policy pages do not prove account status.",
-          "After #6/#7, create the fresh ten-product shortlist in Issue #8 with SKU-level URL, seller, price/date, commission, demand/reviews, delivery/returns, rights and risk; at least three viable candidates.",
-          "Preserve the six WhatsApp and campaign-workbook fixtures as test/provenance artifacts; do not promote them into commercial candidates.",
-          "Continue existing 15-day manual experiment only as an existing bounded experiment; do not infer results or restart it.",
-          "Reuse existing Product Intelligence, Market Intelligence, Content Engine, Voice Governance and OpenPost draft-only modules; no rebuild or public publication."
+          "Founder score, from 1 to 5, for the picture of the three existing shorts.",
+          "Unpaid Gemini quota on the Founder account, and what changes on 2027-01-01.",
+          "Rendering time on the Founder Windows computer."
         ],
-        "linked_pull_requests": [
-          {
-            "repository": "Mayerikson/intelligence-commerce-studio",
-            "number": 49,
-            "role": "Opportunity Radar local/offline MVP and authorized remediation",
-            "required_state": "Current GitHub state CLOSED_MERGED; this conflicts with Issue #51's no-merge instruction; reconcile audit trail, no additional merge/revert without approval."
-          },
-          {
-            "repository": "Mayerikson/intelligence-commerce-studio",
-            "number": 44,
-            "role": "Independent Gate Hardening",
-            "required_state": "Current GitHub state CLOSED_MERGED; this conflicts with Issue #51's no-merge instruction; preserve independence and reconcile audit trail."
-          },
-          {
-            "repository": "Mayerikson/intelligence-commerce-studio",
-            "number": 56,
-            "role": "Campaign Source Intake mainline integration",
-            "required_state": "CLOSED_MERGED; original workbook runtime import remains NOT_RUN."
-          },
-          {
-            "repository": "Mayerikson/intelligence-commerce-studio",
-            "number": 52,
-            "role": "Affiliate 001 agentic operating model and delivery plan",
-            "required_state": "CLOSED_NOT_MERGED; no action."
-          },
-          {
-            "repository": "Mayerikson/ai-venture-powerhouse",
-            "number": 19,
-            "role": "Canonical portfolio reprioritization",
-            "required_state": "CLOSED_NOT_MERGED; no action."
-          }
-        ],
+        "linked_pull_requests": [],
         "next_action": {
-          "description": "Execute the existing P0 sequence without restarting prior work: (1) reconcile Issue #6's 22-Dec no-winner checkpoint with public evidence refresh PRs #206/#207 and the 17-Dec owner screenshots already recorded in comments; identify remaining comparable native-marketplace, competitor and SKU-commission evidence, retaining UNKNOWN where absent; (2) close Issue #7 only after current owner-account program and channel eligibility are evidenced; (3) only then create the fresh ten-product shortlist in Issue #8. The six WhatsApp entries and campaign workbook rows are demo/test fixtures, not commercial offers. Do not treat the proposed 30–60 public product sample as approved or as a replacement for the owner-approved sequence.",
-          "owner": "Implementation agent under Founder authorization; owner supplies authenticated account-only evidence when required",
-          "status": "READY"
+          "description": "None. See the closing record in Biblr PR #351.",
+          "owner": "Founder",
+          "status": "STOPPED"
         },
         "acceptance_gates": [
           {
-            "gate": "Portfolio reprioritization and WIP=1 transition",
-            "status": "PASS — PR #47 merged 2026-12-22 after exact-HEAD governance CI success; WIP=1 transition is canonical on main."
+            "gate": "Reprioritization recorded and WIP=1 preserved",
+            "status": "PASS — PR #73 merged on 2026-12-24."
           },
           {
-            "gate": "Rodada 4.5 documentary homologation",
-            "status": "PASS — PR #206 and #207 merged; four required checks passed on each."
+            "gate": "B1 — rights and quality gates",
+            "status": "PASS — Biblr PR #347 merged, CI SUCCESS."
           },
           {
-            "gate": "Historical record reconciliation",
-            "status": "PASS WITH CORRECTION — six WhatsApp/workbook entries are test fixtures, not commercial candidates; preserve unchanged. Latest 22-Dec checkpoint supersedes 17-Dec niche approval; no current winner approved."
+            "gate": "B2 — visible captions and framing",
+            "status": "PASS — Biblr PR #348 merged, CI SUCCESS."
           },
           {
-            "gate": "Issue #6 — comparable niche decision",
-            "status": "IN PROGRESS — public evidence refreshed and scorecard method merged; owner screenshots from 17-Dec recorded. Remaining comparable native-marketplace demand, competitor sample and current SKU-level commission evidence must be resolved; no numerical total while critical UNKNOWNs remain."
+            "gate": "Real vertical episode on the Founder computer",
+            "status": "NOT_STARTED"
           },
           {
-            "gate": "Issue #7 — program and channel eligibility",
-            "status": "PARTIAL — public-policy matrix exists; current owner-account approval, payout conditions and eligible public channel require authenticated evidence."
+            "gate": "Artistic assessment by the Founder, at least 4 of 5 in story, picture, voice and rhythm",
+            "status": "NOT_ASSESSED"
           },
           {
-            "gate": "Issue #8 — fresh ten-product shortlist",
-            "status": "BLOCKED_BY_6_AND_7 — only after niche and one program/channel are approved; six WhatsApp fixtures must not be reused."
-          },
-          {
-            "gate": "Sourced faceless content, rights, approval and draft/distribution path",
-            "status": "NOT_STARTED — reuse existing modules; no public publishing."
-          },
-          {
-            "gate": "Affiliate results reconciliation and commercial outcome",
-            "status": "NOT_STARTED — no sales or earnings claimed."
-          },
-          {
-            "gate": "Operational readiness, security, persistence/recovery and owner acceptance",
-            "status": "PENDING"
+            "gate": "Commercial validation",
+            "status": "NOT_APPLICABLE to this delivery; a commercial offer needs its own Founder decision."
           }
-        ],
-        "affiliate_operation": {
-          "status": "BOUNDED_MANUAL_EXPERIMENT_RUNNING",
-          "note": "Owner reports product selection/checks completed and WhatsApp experiment running for 15 days. Preserve the existing test and reconcile its actual results; it is not a second software-development delivery."
-        }
+        ]
       }
     },
     {
@@ -569,7 +475,7 @@
       "status": "PAUSED_BY_OWNER",
       "paused_at": "2026-12-22",
       "reason": "Founder explicitly reprioritized the sole principal delivery to ICS-AFFILIATE-001 on 2026-12-22. Biblr MVP 2 is paused, not completed; preserve its checkpoints, branches, evidence and unresolved M2-01B dependency.",
-      "resume_condition": "Founder explicitly reprioritizes Biblr after ICS delivery acceptance or another explicit portfolio decision.",
+      "resume_condition": "MVP 2 closed by the Founder on 2026-12-24. A new phase needs a new decision, after he scores at least 4 of 5 a clip with real movement.",
       "previous_active_snapshot": {
         "id": "BIBLR-MVP2-MOTION-001",
         "project": "BIBLR",
@@ -744,6 +650,15 @@
       "new_delivery": "BIBLR-ENGINE-HOMOLOGATION-001",
       "reason": "The Founder chose to homologate the existing Biblr engine first, starting with rights and quality gates and visible captions.",
       "tradeoff": "ICS-AFFILIATE-001 pauses six days before its window ends, without an approved niche or shortlist. BIBLR-MVP2-MOTION-001 stays paused. No spending, deployment, publication or automatic merge is authorized.",
+      "canonical_issue": "https://github.com/Mayerikson/ai-venture-powerhouse/blob/main/portfolio/active-delivery.yml"
+    },
+    {
+      "date": "2026-12-24",
+      "owner_approved": true,
+      "previous_delivery": "BIBLR-ENGINE-HOMOLOGATION-001",
+      "new_delivery": "ICS-AFFILIATE-001",
+      "reason": "The Founder ended the Biblr delivery and asked for the operational transformation of ICS.",
+      "tradeoff": "Biblr stops without a vertical episode. The script defect stays documented and unfixed. No spending, deployment, publication or automatic merge is authorized.",
       "canonical_issue": "https://github.com/Mayerikson/ai-venture-powerhouse/blob/main/portfolio/active-delivery.yml"
     }
   ]
