@@ -29,7 +29,7 @@ The single source of truth is portfolio/active-delivery.yml. The Markdown board 
 
     python scripts/portfolio_governance.py --check
     python scripts/portfolio_governance.py --write
-    python -m unittest discover -s tests -p "test_portfolio_governance.py" -v
+    python -m unittest discover -s tests -v
 
 Before accepting work, every supervisor reads this policy, the YAML, the generated board and the target venture's canonical README, roadmap and latest handoff.
 
@@ -72,6 +72,8 @@ Every agent/session reads the canonical YAML before work and leaves a handoff up
 ## 7. Progressive enforcement and limitations
 
 GitHub Actions in this repository validates the machine-readable state, the WIP invariant and generated-board synchronization. This first rollout does not technically enforce the policy across every external repository or agent runtime.
+
+To compare the recorded slot with real work, run `python scripts/portfolio_governance.py --activity` in the weekly review. It counts merges on the four `main` branches since the last transition, needs no credential and fails when a paused or frozen project received any.
 
 Repository-level AGENTS.md files point agents to this policy. Branch protections, required checks, CODEOWNERS and human approval remain effective merge controls. Prompts and Markdown alone are not security boundaries.
 

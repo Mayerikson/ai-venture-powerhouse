@@ -5,14 +5,18 @@ only the Python standard library and is deterministic in GitHub Actions.
 """
 from __future__ import annotations
 import argparse
+from datetime import date, timedelta
 import json
 from pathlib import Path
+import subprocess
 import sys
+import tempfile
 
 ROOT = Path(__file__).resolve().parents[1]
 SOURCE = ROOT / "portfolio" / "active-delivery.yml"
 BOARD = ROOT / "portfolio" / "EXECUTION_BOARD.md"
 ALLOWED = {"ACTIVE", "WAITING_EXTERNAL", "BLOCKED", "DONE", "CANCELLED"}
+IDLE = {"PAUSED_NOT_ACTIVE", "FROZEN_NOT_ACTIVE", "GOVERNANCE_CONTROL_PLANE"}
 
 def load_state(path=SOURCE):
     return json.loads(Path(path).read_text(encoding="utf-8"))
@@ -47,7 +51,73 @@ def validate_state(state):
         errors.append("supporting governance must not change active delivery")
     if support.get("does_not_authorize_merges") is not True:
         errors.append("supporting governance must not authorize merges")
+    return errors + validate_wip(state, delivery)
+
+def validate_wip(state, delivery):
+    """The WIP slot must read the same everywhere it is recorded in the file."""
+    errors = []
+    states = {x.get("project"): x.get("status") for x in state.get("portfolio_states", [])}
+    others = {r.get("id") for r in state["portfolio"].get("repositories", [])} - {delivery.get("project")}
+    if set(states) != others:
+        errors.append("portfolio_states must list exactly the projects without the active delivery")
+    for project, status in states.items():
+        if status not in IDLE:
+            errors.append(f"{project} must be paused, frozen or control plane while another delivery is active")
+    if delivery.get("id") in {x.get("id") for x in state.get("paused_deliveries", [])}:
+        errors.append("the active delivery is also listed as paused")
+    history = state.get("reprioritization_history") or [{}]
+    for name, entry in (("reprioritization", state.get("reprioritization", {})), ("reprioritization_history", history[-1])):
+        if entry.get("new_delivery") != delivery.get("id"):
+            errors.append(f"last {name} does not point to the active delivery")
+        if entry.get("owner_approved") is not True:
+            errors.append(f"last {name} requires owner approval")
+    try:
+        dates = [date.fromisoformat(x["date"]) for x in history]
+        if dates != sorted(dates):
+            errors.append("reprioritization_history must be in date order")
+        if date.fromisoformat(state["portfolio"]["last_reconciled_at"]) < dates[-1]:
+            errors.append("last_reconciled_at is older than the last reprioritization")
+    except (KeyError, TypeError, ValueError):
+        errors.append("reprioritization_history and last_reconciled_at require ISO dates")
     return errors
+
+def warnings_for(state, today):
+    """Date-dependent notices. Never fail CI on the calendar alone."""
+    delivery, notes = state["active_deliveries"][0], []
+    due = delivery.get("deadline", {}).get("calendar_due_date")
+    if due and delivery["status"] != "DONE" and today > date.fromisoformat(due):
+        notes.append(f"{delivery['id']} passed its window ({due}); the Founder must accept, extend or stop it")
+    if not delivery.get("stop_rule"):
+        notes.append(f"{delivery['id']} has no stop_rule")
+    return notes
+
+def merges_since(repository, day):
+    """First-parent commits on main from the given day, from a throwaway history-only clone."""
+    with tempfile.TemporaryDirectory() as tmp:
+        subprocess.run(["git", "clone", "-q", "--bare", "--filter=tree:0", "--single-branch", "--branch", "main",
+                        f"https://github.com/{repository}.git", tmp], check=True, timeout=300)
+        out = subprocess.run(["git", "-C", tmp, "log", "--first-parent", "--format=%H",
+                              f"--since={day}T00:00:00-03:00", "main"], check=True, capture_output=True, text=True)
+    return len(out.stdout.split())
+
+def activity_report(state, count=merges_since):
+    """Compare the recorded WIP slot with real activity, from the day after the last transition."""
+    day = date.fromisoformat(state["reprioritization"]["date"]) + timedelta(days=1)
+    active = state["active_deliveries"][0]["project"]
+    states = {x["project"]: x["status"] for x in state["portfolio_states"]}
+    lines, drift = [f"Integrations on main since {day}:"], False
+    for repo in state["portfolio"]["repositories"]:
+        status = "ACTIVE" if repo["id"] == active else states[repo["id"]]
+        total = count(repo["repository"], day)
+        off = total > 0 and status in {"PAUSED_NOT_ACTIVE", "FROZEN_NOT_ACTIVE"}
+        drift = drift or off
+        lines.append(f"  {repo['id']:<6} {status:<25} {total:>4}{'  <- outside the WIP slot' if off else ''}")
+    return lines, drift
+
+def validate_board(state, current):
+    if current.strip() != render_board(state).strip():
+        return ["execution board differs from the canonical render; run --write"]
+    return []
 
 def render_board(state):
     d = state["active_deliveries"][0]
@@ -81,6 +151,10 @@ def render_board(state):
     lines.extend(["", "## Other ventures", "", "| Venture | State | Rule |", "|---|---|---|"])
     for item in state.get("portfolio_states", []):
         lines.append("| " + item["project"] + " | " + item["status"] + " | " + item["rule"] + " |")
+    if state.get("paused_deliveries"):
+        lines.extend(["", "## Paused deliveries", "", "| Delivery | Project | Status | Reason |", "|---|---|---|---|"])
+        for item in state["paused_deliveries"]:
+            lines.append("| " + " | ".join(item[k] for k in ("id", "project", "status", "reason")) + " |")
     lines.extend(["", "## Governance maintenance", "",
         "The portfolio governance board is the control plane for the active delivery. It does not authorize merges, spending, external activation or actions outside the recorded scope.", "",
         "## Update protocol", "",
@@ -94,6 +168,8 @@ def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--write", action="store_true")
     parser.add_argument("--check", action="store_true")
+    parser.add_argument("--activity", action="store_true",
+                        help="compare the WIP slot with merges in the four repositories (network, read-only)")
     args = parser.parse_args()
     try:
         state = load_state()
@@ -107,23 +183,23 @@ def main():
             print("WROTE portfolio/EXECUTION_BOARD.md")
         elif args.check:
             current = BOARD.read_text(encoding="utf-8") if BOARD.exists() else ""
-            delivery = state["active_deliveries"][0]
-            required = [
-                "Generated from portfolio/active-delivery.yml",
-                delivery["id"],
-                "**Status:** " + delivery["status"],
-                delivery["next_action"]["description"],
-                *[item["id"] for item in state.get("paused_deliveries", [])],
-            ]
-            missing = [marker for marker in required if marker not in current]
-            if missing:
-                print("ERROR: execution board is stale; missing markers: " + repr(missing), file=sys.stderr)
+            errors = validate_board(state, current)
+            if errors:
+                print("\n".join("ERROR: " + e for e in errors), file=sys.stderr)
                 return 1
-            print("PASS: canonical state valid and board reflects the active delivery")
+            print("PASS: canonical state valid and board matches the canonical render")
+        elif args.activity:
+            lines, drift = activity_report(state)
+            print("\n".join(lines))
+            if drift:
+                print("DRIFT: record a Founder decision or stop the work outside the slot", file=sys.stderr)
+                return 1
         else:
             print("PASS: canonical state valid")
+        for note in warnings_for(state, date.today()):
+            print("WARNING: " + note)
         return 0
-    except (OSError, json.JSONDecodeError, KeyError, TypeError) as exc:
+    except (OSError, json.JSONDecodeError, KeyError, TypeError, subprocess.SubprocessError) as exc:
         print("ERROR: " + str(exc), file=sys.stderr)
         return 1
 
