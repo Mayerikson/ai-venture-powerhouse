@@ -3,7 +3,7 @@
 **Baseline:** Institutional documentation and AVC Runtime Foundation 001  
 **AVC architecture:** Approved — centralized and independent  
 **AVC authority:** Supervision and delegation subject to approval  
-**Runtime:** Local foundation implemented; not an externally connected or autonomous runtime  
+**Runtime:** Frozen since 2026-12-24. Local foundation preserved; not connected or autonomous  
 **Integrations:** Biblr, PIA and ICS remain `NOT_CONNECTED`  
 **GitHub repository creation:** Not performed by this package
 

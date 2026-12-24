@@ -1,7 +1,7 @@
 from dataclasses import dataclass
 from .registry import get_project
 
-POLICY_VERSION = "avc-policy-0.1.0"
+POLICY_VERSION = "avc-policy-0.1.1"
 READ_ONLY_ACTIONS = {"read_status", "read_metadata", "draft_plan"}
 APPROVAL_ACTIONS = {
     "create_branch", "create_issue", "open_pull_request", "merge_pull_request",
@@ -32,6 +32,8 @@ def evaluate_action(project_id, action, risk_level="low", resource="*"):
         return PolicyResult("DENY", "Prohibited privilege escalation or restricted data access.")
     if risk_level not in {"low", "medium", "high", "critical"}:
         return PolicyResult("DENY", "Unknown risk classification; fail closed.")
+    if resource == "*" and (action in APPROVAL_ACTIONS or risk_level in {"high", "critical"}):
+        return PolicyResult("DENY", "Approval must name the exact repository; a wildcard cannot be approved.")
     if action in APPROVAL_ACTIONS:
         return PolicyResult("REQUIRE_APPROVAL", "Explicit Founder approval required; no executor is enabled.")
     if risk_level in {"high", "critical"}:
