@@ -169,7 +169,7 @@
   ],
   "supporting_governance_change": {
     "authorized": true,
-    "scope": "The previously approved portfolio governance-board implementation remains bounded supporting control-plane work only. On 2026-12-24 the Founder also authorized documentary governance reconciliation in this repository, through branch and PR, without automatic merge, and bounded operational work on AVP controls (FD-009).",
+    "scope": "The previously approved portfolio governance-board implementation remains bounded supporting control-plane work only. On 2026-12-24 the Founder also authorized documentary governance reconciliation in this repository, through branch and PR, without automatic merge, and bounded operational work on AVP controls (FD-009). On 2026-12-25 the Founder explicitly authorized AVP Enterprise Governance & Capital Allocation Framework V1.0 as bounded supporting work in AVP only: transversal analysis, documentary reconciliation, policy drafting, branches, PRs and pertinent tests; first reconcile governance and record this authorization. Preserve BIBLR-MVP3-ENGINE-001 as sole active delivery, WIP=1, R$0 incremental, no automatic merge, new project or priority change. No ICS, Biblr or PIA implementation under this authorization. Subsequent increments require review under existing controls.",
     "does_not_change_active_delivery": true,
     "does_not_release_wip_slot": true,
     "does_not_authorize_merges": true,
