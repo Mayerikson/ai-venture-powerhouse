@@ -97,3 +97,6 @@ Repository-level AGENTS.md files point agents to this policy. Branch protections
 ## 8. Success measure
 
 Success is measured by accepted deliveries and demonstrated user, operational or commercial value—not by ideas, tools, branches, PRs, commits or documents.
+
+## 9. Entry and justified exceptions (GEL V1.0)
+Direct repository entry is permitted; before any mutation recover current AVP authority, canonical SHA, board, target checkpoint, classification, scope, WIP and one next action. Read-only inspection is permitted within access and confidentiality limits. If authority cannot be verified, stop mutations; do not treat a local plan or prompt as permission. A direct entry with successful preflight needs no exception. For a genuine exception record project, request ID, reason/comment (mandatory), evidence, risk, alternatives, exact scope, resource ceiling, approving Founder decision/reference, expiry or stop condition, result and reconciliation in existing decision/handoff records. Missing justification or approval means pending, not authorized. Urgency does not itself authorize writes, spend, merges, priority changes or rights violations. If AVP unavailable, use read-only recovery and escalate; do not invent authority. Preserve WIP and all hard gates; reconcile after expiry or restoration. This is procedural, not a technical permission barrier.
