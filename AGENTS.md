@@ -31,3 +31,6 @@ Apply [Investment & Innovation Committee](portfolio/INVESTMENT-AND-INNOVATION-CO
 
 ## Unified entry and continuity
 Use [COMECE POR AQUI](README.md), including [Opportunity Radar](portfolio/ENTERPRISE-OPPORTUNITY-RADAR.md), [Dynamic Prioritization](portfolio/DYNAMIC-PRIORITIZATION-AND-ENTERPRISE-BACKLOG.md) and [Session Continuity](portfolio/SESSION-CONTINUITY-PROTOCOL.md). Default to bounded read-only Daily Start when no specific request exists; no new collector or automatic priority change. End with an exact portable prompt and existing handoff when authorized, or NOT_PERSISTED fallback. Current canonical authority prevails.
+
+## GEL V1.0 project launcher
+Apply Focus Lock section 9 before mutations even on direct entry. For a selected project, use the README launcher and Session Continuity to resolve current authority, integrated checkpoint and exactly one permitted action, then generate its portable prompt without executing. Genuine exceptions require mandatory justification and explicit approval; no prompt grants authority. No technical enforcement implied.
