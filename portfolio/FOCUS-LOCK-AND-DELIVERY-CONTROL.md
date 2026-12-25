@@ -84,6 +84,8 @@ A technical initiative needs a demonstrated blocker or risk. A new tool, agent, 
 
 Every agent/session reads the canonical YAML before work and leaves a handoff update before stopping. Record active delivery ID/status, task classification, changed files/PRs/commits, exact tests and evidence, approvals, remaining blockers, limitations and exactly one next action. Update the YAML and regenerate the board only when actual portfolio state changes. Never infer hours worked from commits.
 
+Apply [Session Continuity Protocol](SESSION-CONTINUITY-PROTOCOL.md) at every start and close. The existing handoff and final response must include an exact portable next-session prompt, positive and negative results, learning, opportunities, evidence, current authorization and stop conditions. If persistence is unavailable, mark NOT_PERSISTED and reconcile before resuming. A prompt never grants authority.
+
 ## 7. Progressive enforcement and limitations
 
 GitHub Actions in this repository validates the machine-readable state, the WIP invariant and generated-board synchronization. This first rollout does not technically enforce the policy across every external repository or agent runtime.
