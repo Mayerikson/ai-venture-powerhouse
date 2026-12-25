@@ -1,0 +1,8 @@
+# AVP-GOV-V1-05 — reinvestment gate
+2026-12-25. Base a76f57558d72305c9bfb71b2117779ac70111dc8. PR #85 integrated, CI 51849680318 and 51849723953 SUCCESS. Biblr MVP3 remains ACTIVE, WIP=1, R$0 authorized. Canonical state unchanged.
+## Technical contract
+Existing validator --base-ref compares trusted Git base state to candidate. CI supplies PR base SHA or push before SHA. New occupied delivery ID or reactivation after terminal status requires fresh top-level reinvestment_review: previous_delivery, next_delivery, date, closure_evidence, comparison_evidence, alternatives (BIBLR, ICS, GOVERNANCE, NO_INVESTMENT), hard_gates PASS, actionable recommendation, decision_id. New portfolio_decisions entry must be IN_FORCE, authorized_delivery equal target, with date between review and transition. Existing validation still applies, including reprioritization and WIP. Terminal record retained while no investment is chosen; no new slot automatically activated. Existing ongoing delivery grandfathered; no current review fabricated.
+## Limits
+Structural check, not authentication or proof of truth of evidence; Founder review required. No branch protection changes or cross-repository enforcement. Same-ID occupied scope changes remain subject to existing procedural review. Same-day ordering cannot be proven by dates alone. CI must be required by repository settings to block merge; not verified. Tests exercise transition function with synthetic states, not actual Founder decisions. No actual resource audit or new external service. Existing activity report same-day gap remains separate.
+## Next
+Review PR and CI, then Founder integration before session 06. No automatic merge.
