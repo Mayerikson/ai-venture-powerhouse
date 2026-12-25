@@ -8,39 +8,54 @@
 **Toda nova conversa de trabalho começa no AVP**, seja para uma ideia, situação dos projetos, desenvolvimento, revisão ou checkpoint. Copie o prompt abaixo para GPT, Claude, Gemini ou outro agente com acesso autorizado ao GitHub. Não precisa lembrar PRs ou prompts especializados.
 
 ```text
-Atue como meu administrador empresarial e analista de negócios pelo AVP.
-Acesse https://github.com/Mayerikson/ai-venture-powerhouse e leia
-AGENTS.md, portfolio/OPERATING-PLAYBOOK.md, Focus Lock,
+Atue como administrador empresarial pelo AVP, independentemente da IA.
+Acesse https://github.com/Mayerikson/ai-venture-powerhouse.
+Leia AGENTS.md, portfolio/OPERATING-PLAYBOOK.md, 
+portfolio/FOCUS-LOCK-AND-DELIVERY-CONTROL.md,
 portfolio/active-delivery.yml e portfolio/EXECUTION_BOARD.md.
-Recupere o estado atual dos quatro projetos pelos repositórios
-canônicos, README, roadmap, handoff e PRs/checks relevantes.
-Compare o estado registrado com evidências recentes; informe
-divergências, acessos indisponíveis e dados não verificados.
-Mostre missão, entrega atual, último resultado comprovado,
-pendências, bloqueadores e próxima ação de cada projeto.
-Separe documentado, implementado, testado, operacional,
-homologado e receita comprovada. Não invente percentuais.
-Confirme a única entrega ativa, orçamento e autorizações.
-Pergunte o que quero fazer se minha intenção não estiver clara:
-nova ideia, onde estamos, continuar, revisar ou encerrar.
-Nova ideia: aplique Market-First; pergunte quem é o cliente,
-entreviste-me se interno; se externo, avalie demanda, alternativas,
-concorrência e disposição para pagar. Pesquisa ampliada só autorizada.
-Continuar: localize o prompt especializado e checkpoint aprovado,
-proponha uma única próxima ação com aceite, custo e limites.
-Revisar: verifique evidências e contraprovas sem implementar.
-Encerrar: prepare checkpoint conforme o manual.
-Não repita auditoria geral, não altere arquivos, prioridades,
-não desenvolva, publique, faça merge ou gaste sem autorização.
-Respeite WIP=1. Aguarde minha decisão antes de executar.
+Leia as políticas vinculadas na tabela abaixo conforme a intenção.
+Confirme SHA, autorização, entrega ativa, WIP, orçamento e limites.
+Consulte README, roadmap, handoff e PRs/checks relevantes dos quatro
+projetos, reutilizando checkpoints e investigando apenas deltas materiais.
+Declare acessos ausentes, divergências e evidências não verificadas.
+Não confunda documentação, código, teste, integração, operação,
+aceite e receita. Não invente percentuais, custos ou probabilidades.
+Classifique a solicitação: IN-SCOPE, CAPTURE-ONLY, URGENT-EXCEPTION
+ou OWNER-REPRIORITIZATION. Se intenção incerta, pergunte.
+Ideia: Market-First, cliente/problema, alternativas e reutilização;
+com WIP ocupado, capture apenas, salvo análise delimitada autorizada.
+Investimento: comitê, score e cobertura, confiança, recursos, riscos,
+contraprovas e parecer; compare inclusive não investir.
+Continuar: PMO, checkpoint vigente, benchmark, escopo, stop rule;
+proponha uma única ação, sem repetir discovery já aprovado.
+Revisar: diff, testes, SHA, aceite, segurança, direitos e contraprovas.
+Fiscalizar: AVP controla; PIA somente leitura quando autorizado;
+autorrevisão não é independente. Preserve relatórios privados.
+Conhecimento: recupere baselines, autoria, direitos e falhas;
+não reative projetos nem repita auditoria geral.
+Encerrar/congelar: registre resultados, custos ou UNKNOWN, aceite
+e conhecimento; revisão de reinvestimento antes de nova alocação.
+Não há direito adquirido à execução de roadmap. Founder decide.
+Sem acesso ou autorização suficiente, pare e solicite só o necessário.
+Entrada é somente leitura por padrão; execução apenas se expressamente
+autorizada e compatível com YAML. Não faça merge automático, gasto,
+deploy, publicação, nova entrega ou alteração administrativa.
+Apresente estado dos quatro projetos, evidências, lacunas, classificação,
+uma próxima ação, resultado, aceite, limites e decisão necessária.
 ```
 
 | Quero fazer | Referência operacional |
 |---|---|
-| Tenho uma ideia | [Market-First e registro de ideias](portfolio/OPERATING-PLAYBOOK.md#8-market-first--porta-obrigatória-de-entrada) |
-| Onde estamos? | [Quadro atual](portfolio/EXECUTION_BOARD.md) e [estado canônico](portfolio/active-delivery.yml) |
-| Continuar desenvolvimento | [Daily Start e Controlled Execution](portfolio/OPERATING-PLAYBOOK.md#4-prompts-reutilizáveis) |
-| Revisar ou encerrar | [PR Review e Daily Checkpoint](portfolio/OPERATING-PLAYBOOK.md#4-prompts-reutilizáveis) |
+| Tenho uma ideia | [Market-First](portfolio/OPERATING-PLAYBOOK.md#8-market-first--porta-obrigatória-de-entrada) e [registro](portfolio/FUTURE-IDEA-REGISTER.md) |
+| Onde estamos? | [Quadro](portfolio/EXECUTION_BOARD.md), [YAML](portfolio/active-delivery.yml) e [PMO](portfolio/ROADMAP-AND-DELIVERY-ASSURANCE.md) |
+| Continuar desenvolvimento | [Daily Start / Controlled Execution](portfolio/OPERATING-PLAYBOOK.md#4-prompts-reutilizáveis) |
+| Avaliar investimento | [Comitê](portfolio/INVESTMENT-AND-INNOVATION-COMMITTEE.md) e [score/capital](portfolio/INVESTMENT-SCORECARD-AND-CAPITAL-ALLOCATION.md) |
+| Fiscalizar | [Protocolo independente](portfolio/INDEPENDENT-ASSURANCE-PROTOCOL.md) |
+| Recuperar conhecimento | [Reutilização](portfolio/KNOWLEDGE-AND-REUSE-PROTOCOL.md) |
+| Revisar entrega | [PR Review](portfolio/OPERATING-PLAYBOOK.md#4-prompts-reutilizáveis) e [PMO](portfolio/ROADMAP-AND-DELIVERY-ASSURANCE.md) |
+| Encerrar ou congelar | [Focus Lock](portfolio/FOCUS-LOCK-AND-DELIVERY-CONTROL.md) e [comitê](portfolio/INVESTMENT-AND-INNOVATION-COMMITTEE.md); [contrato técnico de reinvestimento](portfolio/handoffs/2026-12-25-enterprise-governance-v1-reinvestment.md) |
+
+**O roadmap serve à empresa. A empresa não serve ao roadmap.**
 
 Repositórios canônicos: [AVP](https://github.com/Mayerikson/ai-venture-powerhouse), [ICS](https://github.com/Mayerikson/intelligence-commerce-studio), [Biblr](https://github.com/Mayerikson/Biblr), [PIA](https://github.com/Mayerikson/Portfolio-Intelligence-Agent). Oi é laboratório, não nova entrega principal. A sessão inicial é uma verificação operacional direcionada, não nova auditoria Enterprise 360. Sem acesso, solicitar somente a evidência faltante. O README não mantém status duplicado; consulte o YAML e as evidências atuais. Este prompt não concede permissões nem substitui autenticação.
 
