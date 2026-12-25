@@ -14,7 +14,7 @@
 - **Objective:** Make the Biblr engine produce one short horizontal video from a theme, in the approved Atlas style and with the Charon voice, stopping only for the Founder to approve the script and the final video.
 - **Approved calendar window:** 2026-12-25 through 2027-01-24; operational readiness target 2027-01-24.
 - **Repository:** https://github.com/Mayerikson/Biblr
-- **Next action:** Merge the G0 record in Biblr, then open a new conversation for Session 01.
+- **Next action:** In a new Biblr conversation, propose manifesto differences for scenes 2–9 from checkpoint #372; wait for Founder approval before editing, preserve script, prove scene-data equivalence without rendering. Stop for review; Session 09 audio only after integration and authorization clarification.
 
 ## Evidence and linked PRs
 
@@ -22,20 +22,24 @@
 |---|---|---|
 | Baseline | Biblr main bee6886. | [link](https://github.com/Mayerikson/Biblr/commit/bee6886) |
 | Session 00 | MERGED on 2026-12-25; revision 2. | [link](https://github.com/Mayerikson/Biblr/pull/355) |
-| G0 — score 4 for the Atlas style | RECORDED; the link works after the Founder merges the Biblr record. The scenes were directed by hand, so it does not prove the engine. | [link](https://github.com/Mayerikson/Biblr/blob/main/video-biblico-pipeline/docs/mvp3/G0-DECISION-2026-12-25.md) |
+| G0 — score 4 for the Atlas style | MERGED in PR #356; Founder score 4/5. Hand-directed scenes do not prove the complete engine. | [link](https://github.com/Mayerikson/Biblr/blob/main/video-biblico-pipeline/docs/mvp3/G0-DECISION-2026-12-25.md) |
 | Charon voice | Selected in the Voice Lab with score 4. Commercial rights pending. | [link](https://github.com/Mayerikson/Biblr/blob/main/video-biblico-pipeline/docs/VOICE-PROFILE-CHARON.md) |
 | Market-First opinion | Internal customer: the Founder. External demand not proven. | [link](https://github.com/Mayerikson/ai-venture-powerhouse/blob/main/portfolio/handoffs/2026-12-25-biblr-mvp3-market-first.md) |
+| Session 01 | MERGED in PR #357; routing demonstrated per checkpoint. | [link](https://github.com/Mayerikson/Biblr/pull/357) |
+| Session 08 visual clips | PRs #370–371 integrated; checkpoint reports nine scenes scored 4/5 and 55 seconds silent. Media not independently inspected. | [link](https://github.com/Mayerikson/Biblr/blob/4a764996d097ee443f47e1172f9f493cd327dcd2/video-biblico-pipeline/docs/mvp3/sessions/CHECKPOINT-SESSAO-08.md) |
+| Session 08 checkpoint | PR #372 integrated; Biblr main 4a764996. Sessions 09–14 NOT_STARTED. | [link](https://github.com/Mayerikson/Biblr/pull/372) |
+| Charon authorization discrepancy | FD-016 in force; scope references superseded FD-011 and checkpoint requests horizontal episode confirmation. No permission expanded; resolve before voice call. | [link](https://github.com/Mayerikson/Biblr/blob/4a764996d097ee443f47e1172f9f493cd327dcd2/video-biblico-pipeline/docs/mvp3/sessions/CHECKPOINT-SESSAO-08.md) |
 
 ## Acceptance gates
 
 | Gate | Status |
 |---|---|
-| Reprioritization recorded and WIP=1 preserved | PASS when the Founder merges this record. |
-| G0 — a test with real movement scores 4 or more | PASS PROPOSED — effective when the Founder merges the Biblr record. |
-| Session 01 — tasks qualified and routing shown | NOT_STARTED |
-| Atlas style produced by the engine from scene data | NOT_STARTED |
-| Charon called by the engine without manual audio work | NOT_STARTED |
-| One full video from a theme, scored 4 or more by the Founder | NOT_STARTED |
+| Reprioritization recorded and WIP=1 preserved | PASS — FD-015 integrated; WIP=1 retained. |
+| G0 — a test with real movement scores 4 or more | PASS — PR #356 integrated; recorded Founder score 4/5. |
+| Session 01 — tasks qualified and routing shown | PASS — PR #357 integrated; checkpoint records routing. |
+| Atlas style produced by the engine from scene data | PARTIAL — nine silent scenes recorded; manifesto reconciliation and full engine acceptance pending. |
+| Charon called by the engine without manual audio work | NOT_STARTED — authorization discrepancy and quota verification pending. |
+| One full video from a theme, scored 4 or more by the Founder | NOT_STARTED — final narrated video not accepted. |
 
 ## Scope lock
 
@@ -76,6 +80,7 @@
 ## Waiting for the Founder
 
 - **PFD-4:** Are the merges of ICS PR #44 and #49 ratified?
+- **PFD-CHARON-MVP3:** Before Session 09 voice call, reconcile FD-016 horizontal episode with superseded FD-011 reference and checkpoint; confirm applicable limits without expanding permissions.
 
 ## Founder decisions
 
