@@ -63,7 +63,7 @@ A delivery is not DONE merely because code was written, tests passed, a PR was o
 7. Owner/reviewer acceptance.
 8. Commercial validation, or explicit NOT APPLICABLE.
 
-After acceptance, update the YAML to DONE and propose the next already-approved delivery. Do not start it until the Founder records the transition.
+After acceptance, update the YAML to DONE. Before proposing or activating any next delivery, including one already planned or previously approved, apply the [Investment & Innovation Committee](INVESTMENT-AND-INNOVATION-COMMITTEE.md) comparative reinvestment review. A freeze or cancellation also requires review before a new allocation. Do not start another delivery until the Founder records the transition. Existing canonical state and WIP validation remain in force; this procedural gate does not automatically release the slot.
 
 ### 5.1 Start, continue, pause or close
 
