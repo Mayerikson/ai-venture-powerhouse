@@ -21,6 +21,45 @@ IDLE = {"PAUSED_NOT_ACTIVE", "FROZEN_NOT_ACTIVE", "GOVERNANCE_CONTROL_PLANE"}
 def load_state(path=SOURCE):
     return json.loads(Path(path).read_text(encoding="utf-8"))
 
+OCCUPIED = {"ACTIVE", "WAITING_EXTERNAL", "BLOCKED"}
+
+def validate_reinvestment(previous, current):
+    """Compare trusted base with proposed state; records are not authentication."""
+    old, new = previous["active_deliveries"][0], current["active_deliveries"][0]
+    if new["status"] not in OCCUPIED:
+        return []
+    if old["id"] == new["id"] and old["status"] in OCCUPIED:
+        return []
+    review = current.get("reinvestment_review")
+    if not isinstance(review, dict) or review == previous.get("reinvestment_review"):
+        return ["new allocation requires a fresh reinvestment_review"]
+    errors = []
+    if (review.get("previous_delivery"), review.get("next_delivery")) != (old["id"], new["id"]):
+        errors.append("review must bind previous and next delivery")
+    for key in ("closure_evidence", "comparison_evidence", "decision_id"):
+        if not isinstance(review.get(key), str) or not review[key].strip():
+            errors.append("review requires " + key)
+    if review.get("hard_gates") != "PASS":
+        errors.append("review hard gates must PASS")
+    if review.get("recommendation") not in {"INVEST", "EXPERIMENT", "CONTINUE", "PIVOT", "BUY", "REUSE", "INTEGRATE"}:
+        errors.append("review requires an actionable recommendation")
+    options = review.get("alternatives", [])
+    if not isinstance(options, list) or not {"BIBLR", "ICS", "GOVERNANCE", "NO_INVESTMENT"}.issubset({v for v in options if isinstance(v, str)}):
+        errors.append("review must compare BIBLR, ICS, GOVERNANCE and NO_INVESTMENT")
+    prior_ids = {d.get("id") for d in previous.get("portfolio_decisions", [])}
+    decision = next((d for d in current.get("portfolio_decisions", []) if d.get("id") == review.get("decision_id")), {})
+    if not decision or decision.get("id") in prior_ids or decision.get("status") != "IN_FORCE" or decision.get("authorized_delivery") != new["id"]:
+        errors.append("review requires a new in-force Founder decision bound to delivery")
+    try:
+        reviewed = date.fromisoformat(review["date"])
+        decided = date.fromisoformat(decision["date"])
+        transitioned = date.fromisoformat(current["reprioritization"]["date"])
+        if not date.fromisoformat(previous["reprioritization"]["date"]) <= reviewed <= decided <= transitioned:
+            errors.append("review, decision and transition dates out of order")
+    except (KeyError, TypeError, ValueError):
+        errors.append("review requires valid ISO dates")
+    return errors
+
 def validate_state(state):
     errors = []
     portfolio = state.get("portfolio", {})
@@ -192,6 +231,7 @@ def render_board(state):
 
 def main():
     parser = argparse.ArgumentParser()
+    parser.add_argument("--base-ref", help="trusted Git base for reinvestment comparison")
     parser.add_argument("--write", action="store_true")
     parser.add_argument("--check", action="store_true")
     parser.add_argument("--activity", action="store_true",
@@ -200,6 +240,9 @@ def main():
     try:
         state = load_state()
         errors = validate_state(state)
+        if not errors and args.base_ref:
+            previous = json.loads(subprocess.run(["git", "show", args.base_ref + ":portfolio/active-delivery.yml"], cwd=ROOT, check=True, capture_output=True, text=True).stdout)
+            errors = validate_reinvestment(previous, state)
         if errors:
             print("\n".join("ERROR: " + e for e in errors), file=sys.stderr)
             return 1
