@@ -16,3 +16,6 @@ PR #87 head and integrated CI each show 15 reinvestment tests and 45 total passi
 
 ## Acceptance scenarios
 Original author reviews own PR -> self-review. Missing private evidence -> qualified or unable to conclude. PIA recommends correction -> AVP proposes authorized action, PIA does not implement. Green CI with missing authorization evidence -> no assurance of authorization. Frozen PIA -> read-only authorized review using existing kit, no software development.
+
+## Mandatory mandate details
+PIA reports directly to Founder; AVP never edits auditor opinion. Critical risk goes immediately to Founder privately. R$0 and at most two hours per cycle; reduce scope at ceiling. Read-only; no target code execution without authorization and isolation. Every three cycles reperform one closed finding from scratch; after two consecutive cycles without decision or correction switch to on-demand. For PIA revalidation use Founder or separate reviewer, another model when possible, blinded to prior opinion initially. Apply mandate project-specific questions for AVP, Biblr, ICS and PIA. Exploitable vulnerabilities only to Founder, not public handoffs. References: https://github.com/Mayerikson/Portfolio-Intelligence-Agent/blob/main/docs/audits/enterprise-360/MANDATE.md and ADR-013.
