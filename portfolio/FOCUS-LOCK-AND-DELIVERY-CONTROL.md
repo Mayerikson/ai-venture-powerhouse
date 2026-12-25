@@ -71,7 +71,7 @@ An initiative is any delivery that asks for the WIP slot. Limits are written **b
 
 | Decision | Objective criteria |
 |---|---|
-| **Start** | All of them: the slot is free or the Founder recorded the switch; the problem has evidence outside the portfolio, or the initiative is the cheapest test to obtain it; one measurable acceptance result; ceilings of hours, days and cost; a written stop rule; existing capabilities checked first |
+| **Start** | All of them: the slot is free or the Founder recorded the switch; the problem has evidence appropriate to its customer and investment class (external demand for commercial claims; measured internal need or documented risk for internal investments), or the initiative is the cheapest authorized test to obtain it; one measurable acceptance result; ceilings of hours, days and cost; a written stop rule; existing capabilities checked first |
 | **Continue** | At each review point: within every ceiling, and the last period produced new evidence toward the acceptance result. Commits, documents and merged PRs are not evidence |
 | **Pause** | Any of them: a ceiling was reached without the acceptance result; it waits on a third party with no useful work left; the Founder prioritized another delivery. Record the checkpoint and the condition to resume |
 | **Close** | Any of them: the stop rule was met twice or after one correction; the result was accepted; a legal, safety or rights gate cannot be met; the Founder decides to end it. Preserve the assets and record what was learned |
