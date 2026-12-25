@@ -61,3 +61,6 @@ Atue como analista de mercado e administrador do AVP. Leia governança e entrega
 
 ## 9. Comitê de investimentos e inovação
 Aplique a [política do comitê](INVESTMENT-AND-INNOVATION-COMMITTEE.md) na entrada Market-First e nas revisões de transição. O Daily Start identifica necessidade de reavaliação; não inicia pesquisa ampliada ou desenvolvimento. Use os papéis analíticos proporcionais ao risco, registre dissenso, evidências, alternativas, limites e parecer no handoff existente. Na conclusão ou congelamento, compare oportunidades atuais antes de propor nova entrega, inclusive não investir. Founder decide e o YAML continua canônico. A política é procedimental; fiscalização técnica será avaliada em incremento posterior.
+
+## 10. PMO e fiscalização dos roadmaps
+Aplicar [Roadmap and Delivery Assurance](ROADMAP-AND-DELIVERY-ASSURANCE.md) no Daily Start, PR Review, Daily Checkpoint e revisão semanal. Distinguir planejamento de autorização, registrar desvios com evidências e preservar histórico. Não inferir aceite por merge, nem progresso por quantidade de PRs. O YAML permanece canônico; nenhuma revisão libera WIP ou autoriza nova entrega.
