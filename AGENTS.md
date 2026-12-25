@@ -28,3 +28,6 @@ Before any new product, major feature or new development initiative, apply the M
 
 ## Investment committee
 Apply [Investment & Innovation Committee](portfolio/INVESTMENT-AND-INNOVATION-COMMITTEE.md) within Market-First and Focus Lock. Capture-only remains the default for new ideas during occupied WIP. Before any new principal delivery or material reinvestment, require a fresh comparative recommendation and explicit Founder decision; a roadmap is not authorization. No committee opinion overrides canonical authorization or hard gates.
+
+## Unified entry and continuity
+Use [COMECE POR AQUI](README.md), including [Opportunity Radar](portfolio/ENTERPRISE-OPPORTUNITY-RADAR.md), [Dynamic Prioritization](portfolio/DYNAMIC-PRIORITIZATION-AND-ENTERPRISE-BACKLOG.md) and [Session Continuity](portfolio/SESSION-CONTINUITY-PROTOCOL.md). Default to bounded read-only Daily Start when no specific request exists; no new collector or automatic priority change. End with an exact portable prompt and existing handoff when authorized, or NOT_PERSISTED fallback. Current canonical authority prevails.

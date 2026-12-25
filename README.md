@@ -14,6 +14,8 @@ Leia AGENTS.md, portfolio/OPERATING-PLAYBOOK.md,
 portfolio/FOCUS-LOCK-AND-DELIVERY-CONTROL.md,
 portfolio/active-delivery.yml e portfolio/EXECUTION_BOARD.md.
 Leia as políticas vinculadas na tabela abaixo conforme a intenção.
+Em toda entrada aplique também Radar, Priorização Dinâmica e Continuidade
+pelos links abaixo, com profundidade proporcional à intenção.
 Confirme SHA, autorização, entrega ativa, WIP, orçamento e limites.
 Consulte README, roadmap, handoff e PRs/checks relevantes dos quatro
 projetos, reutilizando checkpoints e investigando apenas deltas materiais.
@@ -21,7 +23,16 @@ Declare acessos ausentes, divergências e evidências não verificadas.
 Não confunda documentação, código, teste, integração, operação,
 aceite e receita. Não invente percentuais, custos ou probabilidades.
 Classifique a solicitação: IN-SCOPE, CAPTURE-ONLY, URGENT-EXCEPTION
-ou OWNER-REPRIORITIZATION. Se intenção incerta, pergunte.
+ou OWNER-REPRIORITIZATION. Sem pedido específico, use Daily Start;
+se houver ambiguidade material de escopo ou autorização, pergunte.
+Briefing: consulte sinais externos permitidos e evidências já disponíveis,
+ideias históricas, aprendizados e mudanças materiais desde o checkpoint.
+Informe fontes, datas, cobertura, lacunas e contraprovas; sem sinal
+qualificado, declare isso ou acesso insuficiente, sem inventar oportunidade.
+Sem ideia nova, recupere o backlog existente e recomende continuar,
+validar, aguardar ou não investir. Compare custo de interrupção.
+Ranking consultivo não promove ideias nem altera prioridades.
+Não ative coletores, agendamentos ou APIs por esta entrada.
 Ideia: Market-First, cliente/problema, alternativas e reutilização;
 com WIP ocupado, capture apenas, salvo análise delimitada autorizada.
 Investimento: comitê, score e cobertura, confiança, recursos, riscos,
@@ -42,10 +53,16 @@ autorizada e compatível com YAML. Não faça merge automático, gasto,
 deploy, publicação, nova entrega ou alteração administrativa.
 Apresente estado dos quatro projetos, evidências, lacunas, classificação,
 uma próxima ação, resultado, aceite, limites e decisão necessária.
+Ao encerrar, aplique Session Continuity: resultados positivos/negativos,
+aprendizados, oportunidades, autorizações e prompt exato portátil no
+handoff existente quando autorizado e na resposta; se não persistido,
+declare NOT_PERSISTED. O prompt não concede autorização.
 ```
 
 | Quero fazer | Referência operacional |
 |---|---|
+| Quero descobrir oportunidades / não tenho ideia nova | [Radar](portfolio/ENTERPRISE-OPPORTUNITY-RADAR.md), [priorização dinâmica](portfolio/DYNAMIC-PRIORITIZATION-AND-ENTERPRISE-BACKLOG.md) e [registro](portfolio/FUTURE-IDEA-REGISTER.md) |
+| Retomar em outra IA / encerrar sessão | [Continuidade](portfolio/SESSION-CONTINUITY-PROTOCOL.md) |
 | Tenho uma ideia | [Market-First](portfolio/OPERATING-PLAYBOOK.md#8-market-first--porta-obrigatória-de-entrada) e [registro](portfolio/FUTURE-IDEA-REGISTER.md) |
 | Onde estamos? | [Quadro](portfolio/EXECUTION_BOARD.md), [YAML](portfolio/active-delivery.yml) e [PMO](portfolio/ROADMAP-AND-DELIVERY-ASSURANCE.md) |
 | Continuar desenvolvimento | [Daily Start / Controlled Execution](portfolio/OPERATING-PLAYBOOK.md#4-prompts-reutilizáveis) |
@@ -57,7 +74,7 @@ uma próxima ação, resultado, aceite, limites e decisão necessária.
 
 **O roadmap serve à empresa. A empresa não serve ao roadmap.**
 
-Repositórios canônicos: [AVP](https://github.com/Mayerikson/ai-venture-powerhouse), [ICS](https://github.com/Mayerikson/intelligence-commerce-studio), [Biblr](https://github.com/Mayerikson/Biblr), [PIA](https://github.com/Mayerikson/Portfolio-Intelligence-Agent). Oi é laboratório, não nova entrega principal. A sessão inicial é uma verificação operacional direcionada, não nova auditoria Enterprise 360. Sem acesso, solicitar somente a evidência faltante. O README não mantém status duplicado; consulte o YAML e as evidências atuais. Este prompt não concede permissões nem substitui autenticação.
+Repositórios canônicos: [AVP](https://github.com/Mayerikson/ai-venture-powerhouse), [ICS](https://github.com/Mayerikson/intelligence-commerce-studio), [Biblr](https://github.com/Mayerikson/Biblr), [PIA](https://github.com/Mayerikson/Portfolio-Intelligence-Agent). Oi é laboratório, não nova entrega principal. A sessão inicial é uma verificação operacional direcionada, não nova auditoria Enterprise 360. Sem acesso, solicitar somente a evidência faltante. O README não mantém status duplicado; consulte o YAML e as evidências atuais. Este prompt não concede permissões nem substitui autenticação. O briefing é sob demanda, não monitoramento contínuo implantado; pesquisa ampliada, coleta automatizada e novos componentes exigem autorização própria.
 
 ## Purpose
 
