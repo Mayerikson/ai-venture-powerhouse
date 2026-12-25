@@ -44,3 +44,6 @@ Completion, freeze, cancellation, stop-rule trigger, material scope/market/techn
 
 ## Opportunity radar reference
 Use [Enterprise Opportunity Radar](ENTERPRISE-OPPORTUNITY-RADAR.md) for external signals and methodological lenses (including Ginkgo Bioworks and Bob Iger). These are references, not actual advisors. Existing gates and Founder authority prevail; no automatic reprioritization.
+
+## Advisory backlog comparison
+Apply [Dynamic Prioritization and Enterprise Backlog](DYNAMIC-PRIORITIZATION-AND-ENTERPRISE-BACKLOG.md) with the existing scorecard, Focus Lock and reinvestment gate. No advisory comparison authorizes a new delivery or changes canonical priorities.
