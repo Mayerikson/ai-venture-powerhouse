@@ -41,3 +41,6 @@ Completion, freeze, cancellation, stop-rule trigger, material scope/market/techn
 - MVP3 frozen: compare alternatives before MVP4 activation; no automatic slot release.
 - ICS code implemented but cloud E2E missing: do not claim operational or commercial success.
 - Same model writes and reviews: disclose non-independent review.
+
+## Opportunity radar reference
+Use [Enterprise Opportunity Radar](ENTERPRISE-OPPORTUNITY-RADAR.md) for external signals and methodological lenses (including Ginkgo Bioworks and Bob Iger). These are references, not actual advisors. Existing gates and Founder authority prevail; no automatic reprioritization.
