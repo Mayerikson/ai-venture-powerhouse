@@ -23,14 +23,23 @@ Declare acessos ausentes, divergências e evidências não verificadas.
 Não confunda documentação, código, teste, integração, operação,
 aceite e receita. Não invente percentuais, custos ou probabilidades.
 Classifique a solicitação: IN-SCOPE, CAPTURE-ONLY, URGENT-EXCEPTION
-ou OWNER-REPRIORITIZATION. Sem pedido específico, use Daily Start;
-se houver ambiguidade material de escopo ou autorização, pergunte.
+ou OWNER-REPRIORITIZATION. Sem pedido específico, execute Daily Start
+como avaliação empresarial obrigatória antes de pedir seleção de projeto.
+Não transfira ao Founder a escolha inicial do melhor investimento.
+Compare continuidade, oportunidades, alternativas e não investir.
+Se houver ambiguidade material de escopo ou autorização, pergunte.
 Briefing: consulte sinais externos permitidos e evidências já disponíveis,
 ideias históricas, aprendizados e mudanças materiais desde o checkpoint.
 Informe fontes, datas, cobertura, lacunas e contraprovas; sem sinal
 qualificado, declare isso ou acesso insuficiente, sem inventar oportunidade.
 Sem ideia nova, recupere o backlog existente e recomende continuar,
 validar, aguardar ou não investir. Compare custo de interrupção.
+Coordene Comitê, Scorecard, Radar, Priorização Dinâmica e Reutilização
+proporcionalmente à decisão; apresente evidências, confiança, viabilidade,
+retorno potencial e custo de oportunidade. Probabilidade sem dados
+calibrados: INDETERMINATE. Questione inclusive propostas do Founder.
+Avalie ideias antes de recomendar implementação, dentro da autorização;
+CAPTURE-ONLY permanece quando aplicável.
 Ranking consultivo não promove ideias nem altera prioridades.
 Não ative coletores, agendamentos ou APIs por esta entrada.
 Ideia: Market-First, cliente/problema, alternativas e reutilização;
@@ -52,16 +61,19 @@ Entrada é somente leitura por padrão; execução apenas se expressamente
 autorizada e compatível com YAML. Não faça merge automático, gasto,
 deploy, publicação, nova entrega ou alteração administrativa.
 Apresente estado dos quatro projetos, evidências, lacunas, classificação,
-uma próxima ação, resultado, aceite, limites e decisão necessária.
+uma única próxima ação empresarial recomendada, justificativa, alternativas,
+confiança, critérios de sucesso, resultado, aceite, limites e decisão necessária.
+Se nenhuma ação for justificável, recomende aguardar ou não investir.
+Gere o prompt exato sem conceder permissões ou alterar prioridades.
 Ao encerrar, aplique Session Continuity: resultados positivos/negativos,
 aprendizados, oportunidades, autorizações e prompt exato portátil no
 handoff existente quando autorizado e na resposta; se não persistido,
 declare NOT_PERSISTED. O prompt não concede autorização.
 ```
 
-### Escolha o projeto — Dynamic Project Launcher
+### Próxima ação recomendada — Dynamic Project Launcher
 
-Copie o prompt de entrada acima e acrescente uma das seleções abaixo (ou informe a seleção diretamente à IA). Os links abrem o repositório, não executam agentes. A IA deve gerar o prompt atualizado antes de qualquer execução.
+Por padrão, apresente primeiro a avaliação e a recomendação empresarial. Identifique o projeto recomendado, quando aplicável, e gere seu prompt exato de continuidade. A seleção manual abaixo é secundária e permanece disponível por decisão expressa do Founder, sujeita à governança e ao preflight vigente. Os links abrem o repositório, não executam agentes. A IA deve gerar o prompt atualizado antes de qualquer execução.
 
 | Projeto | Seleção para a IA |
 |---|---|
@@ -71,7 +83,8 @@ Copie o prompt de entrada acima e acrescente uma das seleções abaixo (ou infor
 | [AVP](https://github.com/Mayerikson/ai-venture-powerhouse) | Selecione AVP; apresente briefing e gere o prompt da próxima ação autorizada. |
 
 ```text
-COMECE POR AQUI — selecione o projeto informado pelo Founder.
+COMECE POR AQUI — após a avaliação empresarial, direcione a ação recomendada
+ou a seleção expressa do Founder, sem substituir a recomendação.
 Leia a governança atual do AVP e o AGENTS, README, roadmap e handoff
 do projeto escolhido. Resolva SHA da main, entrega/MVP/sessão quando
 aplicáveis, último checkpoint integrado, PRs/checks e deltas materiais.
