@@ -67,3 +67,6 @@ Aplicar [Roadmap and Delivery Assurance](ROADMAP-AND-DELIVERY-ASSURANCE.md) no D
 
 ## 11. Fiscalização independente
 Aplicar [Independent Assurance Protocol](INDEPENDENT-ASSURANCE-PROTOCOL.md) em revisões materiais autorizadas. AVP fiscaliza rotineiramente; PIA audita, recomenda e revalida em contexto separado, sem desenvolvimento ou execução operacional. Autorrevisão não é auditoria independente. Preservar evidências privadas fora do GitHub público.
+
+## 12. Patrimônio intelectual e reutilização
+Aplicar [Knowledge and Reuse Protocol](KNOWLEDGE-AND-REUSE-PROTOCOL.md) antes de propor investimento e no encerramento de entregas. Reutilizar baselines e investigar deltas materiais; preservar autoria, direitos, contraprovas e resultados negativos. Lacunas permanecem UNKNOWN. Nenhuma recuperação autoriza implementação ou altera WIP.
