@@ -14,7 +14,7 @@ Capture only a concise note:
 
 Default state: `CAPTURED`.
 
-Do not create estimates, due dates, issues, branches, PRs, implementation plans or dependencies from a captured idea. Do not automatically re-rank the register. Promote at most one idea after the active delivery is accepted and only through an explicit owner decision.
+Do not create estimates, due dates, issues, branches, PRs, implementation plans or dependencies from a captured idea. Do not automatically re-rank the canonical register. Dated advisory comparisons are permitted under [Dynamic Prioritization and Enterprise Backlog](DYNAMIC-PRIORITIZATION-AND-ENTERPRISE-BACKLOG.md), without changing register order, status or execution authorization. Promote at most one idea after the active delivery is accepted and only through an explicit owner decision.
 
 ## Existing research records
 
