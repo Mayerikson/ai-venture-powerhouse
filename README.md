@@ -5,7 +5,7 @@
 
 ## 🚀 COMECE POR AQUI — entrada única do Founder
 
-**Toda nova conversa de trabalho começa no AVP**, seja para uma ideia, situação dos projetos, desenvolvimento, revisão ou checkpoint. Copie o prompt abaixo para GPT, Claude, Gemini ou outro agente com acesso autorizado ao GitHub. Não precisa lembrar PRs ou prompts especializados.
+**Toda nova conversa de trabalho recupera a autoridade do AVP**, seja para uma ideia, situação dos projetos, desenvolvimento, revisão ou checkpoint. Copie o prompt abaixo para GPT, Claude, Gemini ou outro agente com acesso autorizado ao GitHub. Não precisa lembrar PRs ou prompts especializados.
 
 ```text
 Atue como administrador empresarial pelo AVP, independentemente da IA.
@@ -58,6 +58,34 @@ aprendizados, oportunidades, autorizações e prompt exato portátil no
 handoff existente quando autorizado e na resposta; se não persistido,
 declare NOT_PERSISTED. O prompt não concede autorização.
 ```
+
+### Escolha o projeto — Dynamic Project Launcher
+
+Copie o prompt de entrada acima e acrescente uma das seleções abaixo (ou informe a seleção diretamente à IA). Os links abrem o repositório, não executam agentes. A IA deve gerar o prompt atualizado antes de qualquer execução.
+
+| Projeto | Seleção para a IA |
+|---|---|
+| [Biblr](https://github.com/Mayerikson/Biblr) | Selecione Biblr; recupere a próxima ação autorizada e gere o prompt exato. |
+| [ICS](https://github.com/Mayerikson/intelligence-commerce-studio) | Selecione ICS; consulte estado e ações permitidas e gere o prompt correspondente. |
+| [PIA](https://github.com/Mayerikson/Portfolio-Intelligence-Agent) | Selecione PIA; consulte mandato, estado e ações permitidas e gere o prompt correspondente. |
+| [AVP](https://github.com/Mayerikson/ai-venture-powerhouse) | Selecione AVP; apresente briefing e gere o prompt da próxima ação autorizada. |
+
+```text
+COMECE POR AQUI — selecione o projeto informado pelo Founder.
+Leia a governança atual do AVP e o AGENTS, README, roadmap e handoff
+do projeto escolhido. Resolva SHA da main, entrega/MVP/sessão quando
+aplicáveis, último checkpoint integrado, PRs/checks e deltas materiais.
+Informe evidências, lacunas, autorizações, WIP, orçamento, prazo e limites.
+Gere uma única próxima ação válida e seu prompt portátil completo,
+com URLs, checkpoint, SHA, critérios de aceite, stop rules e aprovação.
+Se pausado/congelado, ofereça somente ações permitidas; não reative.
+Se bloqueado, gere prompt de reconciliação ou espera, não execução.
+Não execute nem altere arquivos durante a geração. Revalide autoridade
+ao usar o prompt; ele não concede autorização. Sem acesso, declare lacuna.
+```
+
+Entrada direta é permitida com preflight obrigatório antes de alterações.
+Exceções genuínas exigem justificativa e aprovação conforme [Focus Lock](portfolio/FOCUS-LOCK-AND-DELIVERY-CONTROL.md#9-entry-and-justified-exceptions-gel-v10). Não é uma trava técnica. O launcher é documental, não um serviço ou botão de execução automática.
 
 | Quero fazer | Referência operacional |
 |---|---|
