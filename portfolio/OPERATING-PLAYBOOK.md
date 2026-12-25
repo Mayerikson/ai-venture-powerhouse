@@ -64,3 +64,6 @@ Aplique a [política do comitê](INVESTMENT-AND-INNOVATION-COMMITTEE.md) na entr
 
 ## 10. PMO e fiscalização dos roadmaps
 Aplicar [Roadmap and Delivery Assurance](ROADMAP-AND-DELIVERY-ASSURANCE.md) no Daily Start, PR Review, Daily Checkpoint e revisão semanal. Distinguir planejamento de autorização, registrar desvios com evidências e preservar histórico. Não inferir aceite por merge, nem progresso por quantidade de PRs. O YAML permanece canônico; nenhuma revisão libera WIP ou autoriza nova entrega.
+
+## 11. Fiscalização independente
+Aplicar [Independent Assurance Protocol](INDEPENDENT-ASSURANCE-PROTOCOL.md) em revisões materiais autorizadas. AVP fiscaliza rotineiramente; PIA audita, recomenda e revalida em contexto separado, sem desenvolvimento ou execução operacional. Autorrevisão não é auditoria independente. Preservar evidências privadas fora do GitHub público.
