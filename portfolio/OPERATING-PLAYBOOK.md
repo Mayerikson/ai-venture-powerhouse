@@ -37,6 +37,8 @@ Revise a PR antes do merge: vínculo à entrega ativa, autorização, diff e mud
 ### DAILY CHECKPOINT
 Encerre sem iniciar outra tarefa. Registre data, entrega/status, classificação, repositório, SHAs inicial/final, arquivos, PRs abertas/integradas, testes e evidências, resultados técnicos e comerciais, custos, horas humanas efetivamente informadas, bloqueadores, limitações, aprovações, decisões pendentes e exatamente uma próxima ação com instrução de retomada. Diferencie documentado, implementado, testado, integrado, operacional, homologado e comercialmente validado. Atualize YAML somente quando estado real mudar e regenere quadro; não duplique documentação nem publique dados privados. Quando aplicável, execute os comandos do Focus Lock.
 
+Aplique o [Session Continuity Protocol](SESSION-CONTINUITY-PROTOCOL.md): preserve resultados negativos, aprendizados e oportunidades; encerre com prompt exato e portátil no handoff existente e na resposta. Na retomada, reconcilie SHA, PR, checks e autorização atual pelo COMECE POR AQUI. Se não puder persistir, declare NOT_PERSISTED. Não dependa da memória do fornecedor nem trate o prompt como autorização.
+
 ### CAPTURE ONLY
 Analise material para recuperar conhecimento relevante aos quatro projetos. Identifique ideia, fonte, evidência, problema, benefício, capacidades existentes, duplicação, reutilização, maturidade, custos, riscos e gatilho de reativação. Com autorização documental, registre somente novidade em FUTURE-IDEA-REGISTER.md como CAPTURED. Não abra tarefa, issue, branch ou PR de implementação automaticamente; não altere entrega ativa.
 
