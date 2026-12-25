@@ -25,3 +25,6 @@ Do not claim the AVC runtime or Markdown instructions technically enforce this p
 
 ## Mandatory initiative intake
 Before any new product, major feature or new development initiative, apply the Market-First gate in portfolio/OPERATING-PLAYBOOK.md. Ask who the customer is; do not equate Founder need with external demand. No implementation until evidence, alternatives, economic case, Founder decision and canonical WIP authorization exist. Existing approved delivery increments do not repeat discovery unless assumptions materially change. While WIP is occupied, new ideas remain CAPTURE-ONLY; no research campaign or implementation without bounded authorization. This is procedural, not technical enforcement.
+
+## Investment committee
+Apply [Investment & Innovation Committee](portfolio/INVESTMENT-AND-INNOVATION-COMMITTEE.md) within Market-First and Focus Lock. Capture-only remains the default for new ideas during occupied WIP. Before any new principal delivery or material reinvestment, require a fresh comparative recommendation and explicit Founder decision; a roadmap is not authorization. No committee opinion overrides canonical authorization or hard gates.
