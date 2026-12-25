@@ -27,9 +27,18 @@ def validate_reinvestment(previous, current):
     """Compare trusted base with proposed state; records are not authentication."""
     old, new = previous["active_deliveries"][0], current["active_deliveries"][0]
     if new["status"] not in OCCUPIED:
+        if old["id"] != new["id"]:
+            return ["terminal record must retain previous delivery identity"]
         return []
-    if old["id"] == new["id"] and old["status"] in OCCUPIED:
+    protected = ("project", "repository", "objective", "scope", "deadline", "stop_rule", "priority")
+    material_change = any(old.get(k) != new.get(k) for k in protected)
+    if old["id"] == new["id"] and old["status"] in OCCUPIED and not material_change:
         return []
+    if old["id"] != new["id"]:
+        history = current.get("reprioritization_history", [])
+        prior_history = previous.get("reprioritization_history", [])
+        if len(history) != len(prior_history) + 1 or history[:-1] != prior_history or history[-1] != current.get("reprioritization") or history[-1].get("previous_delivery") != old["id"]:
+            return ["transition must append a consistent reprioritization record"]
     review = current.get("reinvestment_review")
     if not isinstance(review, dict) or review == previous.get("reinvestment_review"):
         return ["new allocation requires a fresh reinvestment_review"]
