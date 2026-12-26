@@ -8,58 +8,48 @@
 
 ## Active delivery
 
-### BIBLR-MVP3-ENGINE-001 — BIBLR
+### BIBLR-MVP4-GENERATIVE-001 — BIBLR
 
 - **Status:** ACTIVE
-- **Objective:** Make the Biblr engine produce one short horizontal video from a theme, in the approved Atlas style and with the Charon voice, stopping only for the Founder to approve the script and the final video.
-- **Approved calendar window:** 2026-12-25 through 2027-01-24; operational readiness target 2027-01-24.
+- **Objective:** Consolidate OI experimental assets into Biblr MVP4 with provenance, reuse and safety; qualify generative/hybrid production progressively, starting with an auditable migration inventory and equivalence plan.
+- **Approved calendar window:** 2026-12-25 through 2026-12-30; operational readiness target 2026-12-30.
 - **Repository:** https://github.com/Mayerikson/Biblr
-- **Next action:** In a new Biblr conversation, propose manifesto differences for scenes 2–9 from checkpoint #372; wait for Founder approval before editing, preserve script, prove scene-data equivalence without rendering. Stop for review; Session 09 audio only after integration and authorization clarification.
+- **Next action:** After Founder merges OI checkpoint #3 and this governance PR, audit pinned OI tree and Biblr destinations; prepare isolated migration inventory and roadmap v1.2 without modifying MVP3.
 
 ## Evidence and linked PRs
 
 | Evidence | State | Reference |
 |---|---|---|
-| Baseline | Biblr main bee6886. | [link](https://github.com/Mayerikson/Biblr/commit/bee6886) |
-| Session 00 | MERGED on 2026-12-25; revision 2. | [link](https://github.com/Mayerikson/Biblr/pull/355) |
-| G0 — score 4 for the Atlas style | MERGED in PR #356; Founder score 4/5. Hand-directed scenes do not prove the complete engine. | [link](https://github.com/Mayerikson/Biblr/blob/main/video-biblico-pipeline/docs/mvp3/G0-DECISION-2026-12-25.md) |
-| Charon voice | Selected in the Voice Lab with score 4. Commercial rights pending. | [link](https://github.com/Mayerikson/Biblr/blob/main/video-biblico-pipeline/docs/VOICE-PROFILE-CHARON.md) |
-| Market-First opinion | Internal customer: the Founder. External demand not proven. | [link](https://github.com/Mayerikson/ai-venture-powerhouse/blob/main/portfolio/handoffs/2026-12-25-biblr-mvp3-market-first.md) |
-| Session 01 | MERGED in PR #357; routing demonstrated per checkpoint. | [link](https://github.com/Mayerikson/Biblr/pull/357) |
-| Session 08 visual clips | PRs #370–371 integrated; checkpoint reports nine scenes scored 4/5 and 55 seconds silent. Media not independently inspected. | [link](https://github.com/Mayerikson/Biblr/blob/4a764996d097ee443f47e1172f9f493cd327dcd2/video-biblico-pipeline/docs/mvp3/sessions/CHECKPOINT-SESSAO-08.md) |
-| Session 08 checkpoint | PR #372 integrated; Biblr main 4a764996. Sessions 09–14 NOT_STARTED. | [link](https://github.com/Mayerikson/Biblr/pull/372) |
-| Charon authorization discrepancy | FD-016 in force; scope references superseded FD-011 and checkpoint requests horizontal episode confirmation. No permission expanded; resolve before voice call. | [link](https://github.com/Mayerikson/Biblr/blob/4a764996d097ee443f47e1172f9f493cd327dcd2/video-biblico-pipeline/docs/mvp3/sessions/CHECKPOINT-SESSAO-08.md) |
+| OI baseline | main a9b0ded18c04c4437e2d94fb5cc87245e1c55c1a; lab and quality assets present; full tree and CI audit pending. | [link](https://github.com/Mayerikson/oi/commit/a9b0ded18c04c4437e2d94fb5cc87245e1c55c1a) |
+| OI checkpoint | PR #3 open; historical Wan004 technical PASS 3/3, integral motion acceptance 0/3; no new GPU. | [link](https://github.com/Mayerikson/oi/pull/3) |
+| MVP3 preserved | Full prior active snapshot retained; #372 checkpoint, 55s silent scenes reported, not full engine acceptance. | [link](https://github.com/Mayerikson/Biblr/pull/372) |
 
 ## Acceptance gates
 
 | Gate | Status |
 |---|---|
-| Reprioritization recorded and WIP=1 preserved | PASS — FD-015 integrated; WIP=1 retained. |
-| G0 — a test with real movement scores 4 or more | PASS — PR #356 integrated; recorded Founder score 4/5. |
-| Session 01 — tasks qualified and routing shown | PASS — PR #357 integrated; checkpoint records routing. |
-| Atlas style produced by the engine from scene data | PARTIAL — nine silent scenes recorded; manifesto reconciliation and full engine acceptance pending. |
-| Charon called by the engine without manual audio work | NOT_STARTED — authorization discrepancy and quota verification pending. |
-| One full video from a theme, scored 4 or more by the Founder | NOT_STARTED — final narrated video not accepted. |
+| Founder decision and single WIP | PENDING integration of this PR |
+| OI checkpoint preserved | PARTIAL — PR #3 open |
+| Migration inventory, rights/security classification and no MVP3 collision | NOT_STARTED |
+| Safe migration equivalence and regression evidence | NOT_STARTED |
+| Founder accepts checkpoint and next allocation | PENDING |
 
 ## Scope lock
 
 ### Allowed
 
-- MVP3 sessions in order, one per conversation, each stopping for Founder review. Session 01 first: qualify only the tasks this video needs and show the routing.
-- Turn the Atlas prototype into an engine style driven by scene data, reusing the existing pipeline, captions, sound and FFmpeg renderer.
-- Let the engine call the Charon voice already selected in the Voice Lab, without manual audio work.
-- One original horizontal episode of up to 60 seconds, narrated by Charon through the unpaid Gemini tier, under the conditions of FD-011: original text only, without personal, confidential or client data.
-- Tests, evidence and handoff in small pull requests.
+- Preserve OI checkpoint and audit pinned trees, historical experiments, licenses, tests and cross-venture reuse in read-only mode.
+- Prepare roadmap v1.2 and isolated OI-to-Biblr MVP4 migration PR after this governance transition integrates; preserve provenance, hashes and negative results.
+- Migrate reviewed safe source/docs/notebooks only after inventory and collision review; validate equivalence and pertinent zero-cost regression; no production activation.
+- Documentary comparison of OmniRouters, 9Router, Lemonade, direct APIs and existing Biblr routing. Progressive hybrid targets 1/5/10/15 min; future 30–120 min feasibility, not current acceptance requirement.
 
 ### Not authorized
 
-- No paid API, deployment, publication or incremental spending; the budget stays at R$ 0. Exception: the existing Charon gateway may be updated and enabled only for the authorized episode, then disabled.
-- No automatic merge. The Founder merges each pull request.
-- No commercial use of the Charon voice until its rights are confirmed.
-- No music, react or dubbing module now. They stay as future expansions of the same base.
-- No second pipeline, new database, dashboard or agent without a demonstrated need.
-- Do not claim external demand without evidence, or artistic approval without a Founder score.
-- No ICS or PIA development while this delivery holds the slot.
+- No automatic merge; Founder merges each PR. No OI deletion or archive before verified migration and specific acceptance.
+- No MVP1, MVP2 or MVP3 implementation or changes to existing runtime; Claude resumes MVP3 only after explicit WIP switch.
+- No paid API, GPU run, external activation, deployment, publication, commercial use, secret/model-weight migration or incremental spending. R$0.
+- No new fifth project, duplicate gateway, new pipeline, database, dashboard or agent; no ICS/PIA development.
+- No Benchmark005 or new generation before evidence-based hypothesis and applicable authorization. No claim of commercial rights or external demand without evidence.
 
 ## Other ventures
 
@@ -76,6 +66,7 @@
 | ICS-AFFILIATE-001 | ICS | PAUSED_BY_OWNER | The Founder made Biblr the priority on 2026-12-25. ICS is paused, not DONE and not cancelled: niche approved, ten candidates on hold, no product approved, R$ 0 proven. |
 | BIBLR-ENGINE-HOMOLOGATION-001 | BIBLR | PAUSED_BY_OWNER | The Founder closed Biblr MVP 2 on 2026-12-24: the engine delivers pictures with camera movement, not the video he wanted. Not DONE: no vertical episode was produced and no artistic score was given. |
 | BIBLR-MVP2-MOTION-001 | BIBLR | PAUSED_BY_OWNER | Founder explicitly reprioritized the sole principal delivery to ICS-AFFILIATE-001 on 2026-12-22. Biblr MVP 2 is paused, not completed; preserve its checkpoints, branches, evidence and unresolved M2-01B dependency. |
+| BIBLR-MVP3-ENGINE-001 | BIBLR | PAUSED_BY_OWNER | Founder temporarily pauses MVP3 because Claude credits are unavailable; preserve checkpoint #372, original deadline and full snapshot. No MVP3 changes by ChatGPT. |
 
 ## Waiting for the Founder
 
@@ -100,8 +91,9 @@
 | FD-012 | 2026-12-24 | Biblr MVP 2 is closed without the intended video result, and ICS-AFFILIATE-001 resumes as the single delivery for commercial operation. Answers PFD-5 with the review on 2027-01-12 and the pause on 2027-01-26. | SUPERSEDED in part by FD-015: MVP 2 stays closed; ICS is paused | Founder instruction, ICS operational transformation |
 | FD-013 | 2026-12-24 | Home, Kitchen and Organization is the niche of ICS. Answers PFD-2. It approves no product, channel or publication. | IN_FORCE | Founder instruction, ICS operational transformation |
 | FD-014 | 2026-12-24 | The December campaign is a personal test run by the Founder, outside ICS. Its links are real, but its results are not collected or counted. Answers PFD-3. | IN_FORCE | Founder instruction, ICS operational transformation |
-| FD-015 | 2026-12-25 | BIBLR-MVP3-ENGINE-001 becomes the single delivery and ICS-AFFILIATE-001 is paused. | IN_FORCE | Founder instruction, Biblr MVP3 activation |
+| FD-015 | 2026-12-25 | BIBLR-MVP3-ENGINE-001 becomes the single delivery and ICS-AFFILIATE-001 is paused. | SUPERSEDED in part by FD-017: MVP3 paused; ICS remains paused | Founder instruction, Biblr MVP3 activation |
 | FD-016 | 2026-12-25 | Atlas is the approved visual style (4 of 5), Charon the preferred voice and horizontal the first format. The unpaid Gemini tier is limited to one original episode of up to 60 seconds. | IN_FORCE | Founder instruction, Biblr MVP3 activation |
+| FD-017 | 2026-12-25 | Temporarily pause MVP3 for Claude and allocate sole WIP to MVP4 OI consolidation; freeze MVP1/2; progressive roadmap targets; no automatic merge or spending. | IN_FORCE | Founder explicit approval 2026-12-25; OI checkpoint PR #3 |
 
 ## Governance maintenance
 
