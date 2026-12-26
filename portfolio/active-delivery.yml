@@ -35,140 +35,99 @@
   },
   "active_deliveries": [
     {
-      "id": "BIBLR-MVP3-ENGINE-001",
+      "id": "BIBLR-MVP4-GENERATIVE-001",
       "project": "BIBLR",
       "repository": "Mayerikson/Biblr",
       "priority": "P0",
       "status": "ACTIVE",
-      "status_reason": "On 2026-12-25 the Founder scored the code-animated Atlas test 4 of 5 and asked to pause ICS and make Biblr active. This is a new delivery; the two older Biblr deliveries stay paused.",
-      "objective": "Make the Biblr engine produce one short horizontal video from a theme, in the approved Atlas style and with the Charon voice, stopping only for the Founder to approve the script and the final video.",
+      "status_reason": "Founder approved temporary MVP4 allocation while MVP3 is paused; first tranche is OI preservation and safe migration planning.",
+      "objective": "Consolidate OI experimental assets into Biblr MVP4 with provenance, reuse and safety; qualify generative/hybrid production progressively, starting with an auditable migration inventory and equivalence plan.",
       "deadline": {
         "type": "calendar_window",
-        "target_hours": 10,
-        "target_days": 30,
+        "target_hours": 5,
+        "target_days": 5,
         "calendar_start_date": "2026-12-25",
-        "calendar_due_date": "2027-01-24",
-        "operational_readiness_date": "2027-01-24",
-        "note": "Ceiling proposed by the implementation agent: 10 Founder hours, until 2027-01-24. The Founder accepts it by merging the pull request, or changes it there. Target, not a guarantee."
+        "calendar_due_date": "2026-12-30",
+        "operational_readiness_date": "2026-12-30",
+        "note": "Proposed conservative ceiling for temporary consolidation tranche, not MVP4 completion; Founder confirms by merging. AI credits and actual Founder hours unknown."
       },
-      "stop_rule": "Stop and return the slot to the Founder when any of these happens: 10 Founder hours or 2027-01-24 reached without an accepted video; the Founder scores the engine video below 4 twice after one correction; the increment needs a paid service or an unlicensed asset.",
+      "stop_rule": "Stop at 5 Founder hours or 2026-12-30, whichever comes first; earlier if Claude returns and Founder records switch, rights/security/cost blocker, or migration cannot preserve MVP3. No automatic extension or GPU run.",
       "scope": {
         "allowed": [
-          "MVP3 sessions in order, one per conversation, each stopping for Founder review. Session 01 first: qualify only the tasks this video needs and show the routing.",
-          "Turn the Atlas prototype into an engine style driven by scene data, reusing the existing pipeline, captions, sound and FFmpeg renderer.",
-          "Let the engine call the Charon voice already selected in the Voice Lab, without manual audio work.",
-          "One original horizontal episode of up to 60 seconds, narrated by Charon through the unpaid Gemini tier, under the conditions of FD-011: original text only, without personal, confidential or client data.",
-          "Tests, evidence and handoff in small pull requests."
+          "Preserve OI checkpoint and audit pinned trees, historical experiments, licenses, tests and cross-venture reuse in read-only mode.",
+          "Prepare roadmap v1.2 and isolated OI-to-Biblr MVP4 migration PR after this governance transition integrates; preserve provenance, hashes and negative results.",
+          "Migrate reviewed safe source/docs/notebooks only after inventory and collision review; validate equivalence and pertinent zero-cost regression; no production activation.",
+          "Documentary comparison of OmniRouters, 9Router, Lemonade, direct APIs and existing Biblr routing. Progressive hybrid targets 1/5/10/15 min; future 30–120 min feasibility, not current acceptance requirement."
         ],
         "prohibited": [
-          "No paid API, deployment, publication or incremental spending; the budget stays at R$ 0. Exception: the existing Charon gateway may be updated and enabled only for the authorized episode, then disabled.",
-          "No automatic merge. The Founder merges each pull request.",
-          "No commercial use of the Charon voice until its rights are confirmed.",
-          "No music, react or dubbing module now. They stay as future expansions of the same base.",
-          "No second pipeline, new database, dashboard or agent without a demonstrated need.",
-          "Do not claim external demand without evidence, or artistic approval without a Founder score.",
-          "No ICS or PIA development while this delivery holds the slot."
+          "No automatic merge; Founder merges each PR. No OI deletion or archive before verified migration and specific acceptance.",
+          "No MVP1, MVP2 or MVP3 implementation or changes to existing runtime; Claude resumes MVP3 only after explicit WIP switch.",
+          "No paid API, GPU run, external activation, deployment, publication, commercial use, secret/model-weight migration or incremental spending. R$0.",
+          "No new fifth project, duplicate gateway, new pipeline, database, dashboard or agent; no ICS/PIA development.",
+          "No Benchmark005 or new generation before evidence-based hypothesis and applicable authorization. No claim of commercial rights or external demand without evidence."
         ]
       },
       "owner_decisions": [
         {
           "date": "2026-12-25",
-          "decision": "Forget ICS for now: Biblr is the priority."
-        },
-        {
-          "date": "2026-12-25",
-          "decision": "Atlas scored 4 of 5 and painting 3 of 5. Charon is the preferred voice. Horizontal comes first, because the Founder watches on a computer."
-        },
-        {
-          "date": "2026-12-25",
-          "decision": "Prepare this switch: pause ICS and make Biblr active."
+          "decision": "Founder approved prior recommendation: freeze MVP1/2, pause MVP3 for Claude, activate MVP4 temporarily with ChatGPT, consolidate OI, progressive durations, preserve WIP=1 and R$0."
         }
       ],
       "evidence": [
         {
-          "item": "Baseline",
-          "state": "Biblr main bee6886.",
-          "url": "https://github.com/Mayerikson/Biblr/commit/bee6886"
+          "item": "OI baseline",
+          "state": "main a9b0ded18c04c4437e2d94fb5cc87245e1c55c1a; lab and quality assets present; full tree and CI audit pending.",
+          "url": "https://github.com/Mayerikson/oi/commit/a9b0ded18c04c4437e2d94fb5cc87245e1c55c1a"
         },
         {
-          "item": "Session 00",
-          "state": "MERGED on 2026-12-25; revision 2.",
-          "url": "https://github.com/Mayerikson/Biblr/pull/355"
+          "item": "OI checkpoint",
+          "state": "PR #3 open; historical Wan004 technical PASS 3/3, integral motion acceptance 0/3; no new GPU.",
+          "url": "https://github.com/Mayerikson/oi/pull/3"
         },
         {
-          "item": "G0 — score 4 for the Atlas style",
-          "state": "MERGED in PR #356; Founder score 4/5. Hand-directed scenes do not prove the complete engine.",
-          "url": "https://github.com/Mayerikson/Biblr/blob/main/video-biblico-pipeline/docs/mvp3/G0-DECISION-2026-12-25.md"
-        },
-        {
-          "item": "Charon voice",
-          "state": "Selected in the Voice Lab with score 4. Commercial rights pending.",
-          "url": "https://github.com/Mayerikson/Biblr/blob/main/video-biblico-pipeline/docs/VOICE-PROFILE-CHARON.md"
-        },
-        {
-          "item": "Market-First opinion",
-          "state": "Internal customer: the Founder. External demand not proven.",
-          "url": "https://github.com/Mayerikson/ai-venture-powerhouse/blob/main/portfolio/handoffs/2026-12-25-biblr-mvp3-market-first.md"
-        },
-        {
-          "item": "Session 01",
-          "state": "MERGED in PR #357; routing demonstrated per checkpoint.",
-          "url": "https://github.com/Mayerikson/Biblr/pull/357"
-        },
-        {
-          "item": "Session 08 visual clips",
-          "state": "PRs #370–371 integrated; checkpoint reports nine scenes scored 4/5 and 55 seconds silent. Media not independently inspected.",
-          "url": "https://github.com/Mayerikson/Biblr/blob/4a764996d097ee443f47e1172f9f493cd327dcd2/video-biblico-pipeline/docs/mvp3/sessions/CHECKPOINT-SESSAO-08.md"
-        },
-        {
-          "item": "Session 08 checkpoint",
-          "state": "PR #372 integrated; Biblr main 4a764996. Sessions 09–14 NOT_STARTED.",
+          "item": "MVP3 preserved",
+          "state": "Full prior active snapshot retained; #372 checkpoint, 55s silent scenes reported, not full engine acceptance.",
           "url": "https://github.com/Mayerikson/Biblr/pull/372"
-        },
-        {
-          "item": "Charon authorization discrepancy",
-          "state": "FD-016 in force; scope references superseded FD-011 and checkpoint requests horizontal episode confirmation. No permission expanded; resolve before voice call.",
-          "url": "https://github.com/Mayerikson/Biblr/blob/4a764996d097ee443f47e1172f9f493cd327dcd2/video-biblico-pipeline/docs/mvp3/sessions/CHECKPOINT-SESSAO-08.md"
         }
       ],
       "pending_verification": [
-        "Commercial rights of the Charon voice.",
-        "Unpaid Gemini quota and absence of billing in the Founder account.",
-        "Time the engine needs to produce one video.",
-        "Clarify FD-016 versus superseded FD-011 and checkpoint before any Charon call; no new authorization granted.",
-        "Manifesto scenes 2–9 reconciliation; media backups, audio, final montage and real-device acceptance.",
-        "Actual Founder hours and AI credits remain UNKNOWN."
+        "Full OI inventory, license/provenance, workflow safety, CI and migration equivalence.",
+        "Recover external benchmark artifacts and roadmap v1.1; no commercial clearance inferred.",
+        "Claude availability and actual Founder hours/credits."
       ],
-      "linked_pull_requests": [],
+      "linked_pull_requests": [
+        {
+          "repository": "Mayerikson/oi",
+          "number": 3,
+          "role": "Checkpoint preservation",
+          "required_state": "Founder merge before migration"
+        }
+      ],
       "next_action": {
-        "description": "In a new Biblr conversation, propose manifesto differences for scenes 2–9 from checkpoint #372; wait for Founder approval before editing, preserve script, prove scene-data equivalence without rendering. Stop for review; Session 09 audio only after integration and authorization clarification.",
-        "owner": "Founder",
+        "description": "After Founder merges OI checkpoint #3 and this governance PR, audit pinned OI tree and Biblr destinations; prepare isolated migration inventory and roadmap v1.2 without modifying MVP3.",
+        "owner": "ChatGPT under Founder authorization",
         "status": "READY"
       },
       "acceptance_gates": [
         {
-          "gate": "Reprioritization recorded and WIP=1 preserved",
-          "status": "PASS — FD-015 integrated; WIP=1 retained."
+          "gate": "Founder decision and single WIP",
+          "status": "PENDING integration of this PR"
         },
         {
-          "gate": "G0 — a test with real movement scores 4 or more",
-          "status": "PASS — PR #356 integrated; recorded Founder score 4/5."
+          "gate": "OI checkpoint preserved",
+          "status": "PARTIAL — PR #3 open"
         },
         {
-          "gate": "Session 01 — tasks qualified and routing shown",
-          "status": "PASS — PR #357 integrated; checkpoint records routing."
+          "gate": "Migration inventory, rights/security classification and no MVP3 collision",
+          "status": "NOT_STARTED"
         },
         {
-          "gate": "Atlas style produced by the engine from scene data",
-          "status": "PARTIAL — nine silent scenes recorded; manifesto reconciliation and full engine acceptance pending."
+          "gate": "Safe migration equivalence and regression evidence",
+          "status": "NOT_STARTED"
         },
         {
-          "gate": "Charon called by the engine without manual audio work",
-          "status": "NOT_STARTED — authorization discrepancy and quota verification pending."
-        },
-        {
-          "gate": "One full video from a theme, scored 4 or more by the Founder",
-          "status": "NOT_STARTED — final narrated video not accepted."
+          "gate": "Founder accepts checkpoint and next allocation",
+          "status": "PENDING"
         }
       ]
     }
@@ -301,7 +260,7 @@
       "id": "FD-015",
       "date": "2026-12-25",
       "decision": "BIBLR-MVP3-ENGINE-001 becomes the single delivery and ICS-AFFILIATE-001 is paused.",
-      "status": "IN_FORCE",
+      "status": "SUPERSEDED in part by FD-017: MVP3 paused; ICS remains paused",
       "source": "Founder instruction, Biblr MVP3 activation"
     },
     {
@@ -310,6 +269,14 @@
       "decision": "Atlas is the approved visual style (4 of 5), Charon the preferred voice and horizontal the first format. The unpaid Gemini tier is limited to one original episode of up to 60 seconds.",
       "status": "IN_FORCE",
       "source": "Founder instruction, Biblr MVP3 activation"
+    },
+    {
+      "id": "FD-017",
+      "date": "2026-12-25",
+      "decision": "Temporarily pause MVP3 for Claude and allocate sole WIP to MVP4 OI consolidation; freeze MVP1/2; progressive roadmap targets; no automatic merge or spending.",
+      "status": "IN_FORCE",
+      "source": "Founder explicit approval 2026-12-25; OI checkpoint PR #3",
+      "authorized_delivery": "BIBLR-MVP4-GENERATIVE-001"
     }
   ],
   "pending_founder_decisions": [
@@ -343,11 +310,11 @@
   "reprioritization": {
     "date": "2026-12-25",
     "owner_approved": true,
-    "previous_delivery": "ICS-AFFILIATE-001",
-    "new_delivery": "BIBLR-MVP3-ENGINE-001",
-    "reason": "The Founder made Biblr the priority and scored the Atlas test 4 of 5.",
-    "tradeoff": "ICS pauses with the niche approved, ten candidates on hold and no revenue proven. The 2027-01-12 review no longer runs. No spending, deployment, publication or automatic merge is authorized.",
-    "canonical_issue": "https://github.com/Mayerikson/ai-venture-powerhouse/blob/main/portfolio/active-delivery.yml"
+    "previous_delivery": "BIBLR-MVP3-ENGINE-001",
+    "new_delivery": "BIBLR-MVP4-GENERATIVE-001",
+    "reason": "Claude temporarily unavailable; Founder explicitly approves reuse and consolidation of OI in Biblr MVP4.",
+    "tradeoff": "MVP3 paused, not completed; original deadline and next action retained. No automatic return on 30/12; preserve WIP=1 and R$0.",
+    "canonical_issue": "https://github.com/Mayerikson/oi/pull/3"
   },
   "paused_deliveries": [
     {
@@ -807,6 +774,152 @@
           }
         ]
       }
+    },
+    {
+      "id": "BIBLR-MVP3-ENGINE-001",
+      "project": "BIBLR",
+      "status": "PAUSED_BY_OWNER",
+      "paused_at": "2026-12-25",
+      "reason": "Founder temporarily pauses MVP3 because Claude credits are unavailable; preserve checkpoint #372, original deadline and full snapshot. No MVP3 changes by ChatGPT.",
+      "resume_condition": "Claude availability expected 2026-12-30, not guaranteed. Founder records explicit WIP switch after MVP4 safe checkpoint; resume original next action and reconcile FD-016 before voice.",
+      "previous_active_snapshot": {
+        "id": "BIBLR-MVP3-ENGINE-001",
+        "project": "BIBLR",
+        "repository": "Mayerikson/Biblr",
+        "priority": "P0",
+        "status": "ACTIVE",
+        "status_reason": "On 2026-12-25 the Founder scored the code-animated Atlas test 4 of 5 and asked to pause ICS and make Biblr active. This is a new delivery; the two older Biblr deliveries stay paused.",
+        "objective": "Make the Biblr engine produce one short horizontal video from a theme, in the approved Atlas style and with the Charon voice, stopping only for the Founder to approve the script and the final video.",
+        "deadline": {
+          "type": "calendar_window",
+          "target_hours": 10,
+          "target_days": 30,
+          "calendar_start_date": "2026-12-25",
+          "calendar_due_date": "2027-01-24",
+          "operational_readiness_date": "2027-01-24",
+          "note": "Ceiling proposed by the implementation agent: 10 Founder hours, until 2027-01-24. The Founder accepts it by merging the pull request, or changes it there. Target, not a guarantee."
+        },
+        "stop_rule": "Stop and return the slot to the Founder when any of these happens: 10 Founder hours or 2027-01-24 reached without an accepted video; the Founder scores the engine video below 4 twice after one correction; the increment needs a paid service or an unlicensed asset.",
+        "scope": {
+          "allowed": [
+            "MVP3 sessions in order, one per conversation, each stopping for Founder review. Session 01 first: qualify only the tasks this video needs and show the routing.",
+            "Turn the Atlas prototype into an engine style driven by scene data, reusing the existing pipeline, captions, sound and FFmpeg renderer.",
+            "Let the engine call the Charon voice already selected in the Voice Lab, without manual audio work.",
+            "One original horizontal episode of up to 60 seconds, narrated by Charon through the unpaid Gemini tier, under the conditions of FD-011: original text only, without personal, confidential or client data.",
+            "Tests, evidence and handoff in small pull requests."
+          ],
+          "prohibited": [
+            "No paid API, deployment, publication or incremental spending; the budget stays at R$ 0. Exception: the existing Charon gateway may be updated and enabled only for the authorized episode, then disabled.",
+            "No automatic merge. The Founder merges each pull request.",
+            "No commercial use of the Charon voice until its rights are confirmed.",
+            "No music, react or dubbing module now. They stay as future expansions of the same base.",
+            "No second pipeline, new database, dashboard or agent without a demonstrated need.",
+            "Do not claim external demand without evidence, or artistic approval without a Founder score.",
+            "No ICS or PIA development while this delivery holds the slot."
+          ]
+        },
+        "owner_decisions": [
+          {
+            "date": "2026-12-25",
+            "decision": "Forget ICS for now: Biblr is the priority."
+          },
+          {
+            "date": "2026-12-25",
+            "decision": "Atlas scored 4 of 5 and painting 3 of 5. Charon is the preferred voice. Horizontal comes first, because the Founder watches on a computer."
+          },
+          {
+            "date": "2026-12-25",
+            "decision": "Prepare this switch: pause ICS and make Biblr active."
+          }
+        ],
+        "evidence": [
+          {
+            "item": "Baseline",
+            "state": "Biblr main bee6886.",
+            "url": "https://github.com/Mayerikson/Biblr/commit/bee6886"
+          },
+          {
+            "item": "Session 00",
+            "state": "MERGED on 2026-12-25; revision 2.",
+            "url": "https://github.com/Mayerikson/Biblr/pull/355"
+          },
+          {
+            "item": "G0 — score 4 for the Atlas style",
+            "state": "MERGED in PR #356; Founder score 4/5. Hand-directed scenes do not prove the complete engine.",
+            "url": "https://github.com/Mayerikson/Biblr/blob/main/video-biblico-pipeline/docs/mvp3/G0-DECISION-2026-12-25.md"
+          },
+          {
+            "item": "Charon voice",
+            "state": "Selected in the Voice Lab with score 4. Commercial rights pending.",
+            "url": "https://github.com/Mayerikson/Biblr/blob/main/video-biblico-pipeline/docs/VOICE-PROFILE-CHARON.md"
+          },
+          {
+            "item": "Market-First opinion",
+            "state": "Internal customer: the Founder. External demand not proven.",
+            "url": "https://github.com/Mayerikson/ai-venture-powerhouse/blob/main/portfolio/handoffs/2026-12-25-biblr-mvp3-market-first.md"
+          },
+          {
+            "item": "Session 01",
+            "state": "MERGED in PR #357; routing demonstrated per checkpoint.",
+            "url": "https://github.com/Mayerikson/Biblr/pull/357"
+          },
+          {
+            "item": "Session 08 visual clips",
+            "state": "PRs #370–371 integrated; checkpoint reports nine scenes scored 4/5 and 55 seconds silent. Media not independently inspected.",
+            "url": "https://github.com/Mayerikson/Biblr/blob/4a764996d097ee443f47e1172f9f493cd327dcd2/video-biblico-pipeline/docs/mvp3/sessions/CHECKPOINT-SESSAO-08.md"
+          },
+          {
+            "item": "Session 08 checkpoint",
+            "state": "PR #372 integrated; Biblr main 4a764996. Sessions 09–14 NOT_STARTED.",
+            "url": "https://github.com/Mayerikson/Biblr/pull/372"
+          },
+          {
+            "item": "Charon authorization discrepancy",
+            "state": "FD-016 in force; scope references superseded FD-011 and checkpoint requests horizontal episode confirmation. No permission expanded; resolve before voice call.",
+            "url": "https://github.com/Mayerikson/Biblr/blob/4a764996d097ee443f47e1172f9f493cd327dcd2/video-biblico-pipeline/docs/mvp3/sessions/CHECKPOINT-SESSAO-08.md"
+          }
+        ],
+        "pending_verification": [
+          "Commercial rights of the Charon voice.",
+          "Unpaid Gemini quota and absence of billing in the Founder account.",
+          "Time the engine needs to produce one video.",
+          "Clarify FD-016 versus superseded FD-011 and checkpoint before any Charon call; no new authorization granted.",
+          "Manifesto scenes 2–9 reconciliation; media backups, audio, final montage and real-device acceptance.",
+          "Actual Founder hours and AI credits remain UNKNOWN."
+        ],
+        "linked_pull_requests": [],
+        "next_action": {
+          "description": "In a new Biblr conversation, propose manifesto differences for scenes 2–9 from checkpoint #372; wait for Founder approval before editing, preserve script, prove scene-data equivalence without rendering. Stop for review; Session 09 audio only after integration and authorization clarification.",
+          "owner": "Founder",
+          "status": "READY"
+        },
+        "acceptance_gates": [
+          {
+            "gate": "Reprioritization recorded and WIP=1 preserved",
+            "status": "PASS — FD-015 integrated; WIP=1 retained."
+          },
+          {
+            "gate": "G0 — a test with real movement scores 4 or more",
+            "status": "PASS — PR #356 integrated; recorded Founder score 4/5."
+          },
+          {
+            "gate": "Session 01 — tasks qualified and routing shown",
+            "status": "PASS — PR #357 integrated; checkpoint records routing."
+          },
+          {
+            "gate": "Atlas style produced by the engine from scene data",
+            "status": "PARTIAL — nine silent scenes recorded; manifesto reconciliation and full engine acceptance pending."
+          },
+          {
+            "gate": "Charon called by the engine without manual audio work",
+            "status": "NOT_STARTED — authorization discrepancy and quota verification pending."
+          },
+          {
+            "gate": "One full video from a theme, scored 4 or more by the Founder",
+            "status": "NOT_STARTED — final narrated video not accepted."
+          }
+        ]
+      }
     }
   ],
   "reprioritization_history": [
@@ -863,6 +976,31 @@
       "reason": "The Founder made Biblr the priority and scored the Atlas test 4 of 5.",
       "tradeoff": "ICS pauses with the niche approved, ten candidates on hold and no revenue proven. The 2027-01-12 review no longer runs. No spending, deployment, publication or automatic merge is authorized.",
       "canonical_issue": "https://github.com/Mayerikson/ai-venture-powerhouse/blob/main/portfolio/active-delivery.yml"
+    },
+    {
+      "date": "2026-12-25",
+      "owner_approved": true,
+      "previous_delivery": "BIBLR-MVP3-ENGINE-001",
+      "new_delivery": "BIBLR-MVP4-GENERATIVE-001",
+      "reason": "Claude temporarily unavailable; Founder explicitly approves reuse and consolidation of OI in Biblr MVP4.",
+      "tradeoff": "MVP3 paused, not completed; original deadline and next action retained. No automatic return on 30/12; preserve WIP=1 and R$0.",
+      "canonical_issue": "https://github.com/Mayerikson/oi/pull/3"
     }
-  ]
+  ],
+  "reinvestment_review": {
+    "date": "2026-12-25",
+    "previous_delivery": "BIBLR-MVP3-ENGINE-001",
+    "next_delivery": "BIBLR-MVP4-GENERATIVE-001",
+    "closure_evidence": "MVP3 paused by Founder, #372 preserved; no acceptance claimed.",
+    "comparison_evidence": "Technological/internal customer: OI already has Wan and QA evidence; reuse/integrate reduces duplication. MVP3 blocked by chosen agent availability; ICS has no proven revenue and is paused; governance alone does not consolidate lab; no investment saves credits but leaves fragmentation. Rights, GPU, commercial demand and ROI unknown; no purchase or new execution. Red team: migration can damage MVP3 or waste scarce time; isolate, inventory, stop at ceiling. Single-model review, not independent; viability/probability indeterminate. Hard gates pass only for documentary/rights-safe bounded consolidation; any unknown critical asset remains blocked. Source OI PR #3 and prior MVP3 #372.",
+    "decision_id": "FD-017",
+    "hard_gates": "PASS",
+    "recommendation": "INTEGRATE",
+    "alternatives": [
+      "BIBLR",
+      "ICS",
+      "GOVERNANCE",
+      "NO_INVESTMENT"
+    ]
+  }
 }
